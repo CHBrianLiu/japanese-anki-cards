@@ -42,6 +42,60 @@ class GuardedCommandTests(unittest.TestCase):
         self.assertNotEqual(stale.returncode, 0)
         self.assertIn("fresh preview", stale.stderr)
 
+    def test_yaml_workflow_ignores_csv_and_converter_remains_optional(self):
+        csv_path = self.entries.with_suffix(".csv")
+        csv_path.write_text("stale CSV must not be read or overwritten\n", encoding="utf-8")
+        injection = self.root / "csv_guard"
+        injection.mkdir()
+        (injection / "sitecustomize.py").write_text(
+            'import os, sys\n'
+            'def guard(event, args):\n'
+            '    if event == "open" and isinstance(args[0], (str, bytes, os.PathLike)) '
+            'and os.fsdecode(args[0]).lower().endswith(".csv"):\n'
+            '        raise RuntimeError("CSV access during YAML workflow")\n'
+            'sys.addaudithook(guard)\n', encoding="utf-8")
+        temporary = self.root / "temporary"
+        temporary.mkdir()
+        env = {**os.environ, "PYTHONPATH": str(injection), "TMPDIR": str(temporary)}
+
+        def other_sandbox_files():
+            return {path.relative_to(self.collection.parent): path.read_bytes()
+                    for path in self.collection.parent.rglob("*") if path.is_file()
+                    and path.name not in {"collection.anki2", "collection.anki2-wal",
+                                          "collection.anki2-shm", ".import.lock"}}
+
+        files_before = other_sandbox_files()
+        before = self.state()
+        preview = self.command(env=env)
+        self.assertEqual(preview.returncode, 0, preview.stderr)
+        self.assertEqual(self.state(), before)
+        self.assertEqual(list(temporary.iterdir()), [])
+        self.assertEqual(other_sandbox_files(), files_before)
+        proposal = json.loads(preview.stdout)
+        applied = self.command("--approve", proposal["approval"], "--approve-deck-links", env=env)
+        self.assertEqual(applied.returncode, 0, applied.stderr)
+        self.assertEqual(self.state()["notes"]["001_0001"]["fields"][1], "Changed")
+        self.assertEqual(csv_path.read_text(encoding="utf-8"), "stale CSV must not be read or overwritten\n")
+        self.assertEqual(list(temporary.iterdir()), [])
+        self.assertEqual(other_sandbox_files(), files_before)
+        self.assertFalse(list(self.collection.parent.glob("before-*")))
+        self.assertFalse(list(self.root.rglob("*.zip")))
+
+        converter_dir = self.root / "tools/yaml_to_csv"
+        converter_dir.mkdir()
+        converter = converter_dir / "yaml_to_csv.py"
+        shutil.copy2(Path(__file__).resolve().parents[1] / "yaml_to_csv/yaml_to_csv.py", converter)
+        result = subprocess.run([sys.executable, str(converter), "--file", str(self.entries)],
+                                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        converted = csv_path.read_text(encoding="utf-8")
+        self.assertIn("#notetype:Headless_Preview_Fixture", converted)
+        self.assertIn("#tags column:4", converted)
+        self.assertIn("001_0001,Changed,,REPO_DELETE", converted)
+        link = self.root / "entries/Headless_Preview_Fixture__fixture.csv"
+        self.assertTrue(link.is_symlink())
+        self.assertEqual(link.resolve(), csv_path.resolve())
+
     def test_changed_sources_media_and_unrelated_history_invalidate_approval(self):
         media = self.collection.parent / "collection.media" / "fixture.mp3"
         media.write_bytes(b"first")

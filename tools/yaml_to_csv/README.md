@@ -2,8 +2,11 @@
 
 Converts Anki entry YAML files into Anki-importable CSV files.
 
-YAML is the human-editable source of truth. CSV files are generated artifacts
-and should be regenerated whenever a YAML file changes.
+YAML is the human-editable source of truth. The canonical [guarded workflow](../headless_import/README.md)
+reads YAML directly and currently targets tool-created sandboxes only. CSV files
+and import symlinks are optional generated artifacts; regenerate the relevant CSV
+when choosing the Desktop-import fallback, not after every YAML edit. Existing
+artifacts may be stale; do not hand-edit them.
 
 ---
 
@@ -189,7 +192,13 @@ directory.
 1. Create the `entries/` directory under the new Note Type folder.
 2. Add an `entries-config.yaml` declaring the `notetype` and `fields`.
 3. Create entry YAML files following the format above.
-4. Run the converter as shown above to generate the CSVs.
+4. Validate and apply YAML using the [guarded workflow](../headless_import/README.md).
+   Run the converter only if using the optional Desktop-import fallback.
+
+For deletion via this fallback, add `REPO_DELETE` to YAML `Tags`, regenerate
+and import the CSV, search for `tag:REPO_DELETE` in Anki, and manually delete
+the matching Notes. Remove the YAML entries only after cleanup, then regenerate
+the CSV before importing it again. Removing rows alone does not delete Notes.
 
 ## Tests
 

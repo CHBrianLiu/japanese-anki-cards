@@ -8,7 +8,9 @@ This Note Type is designed for sentence-mined Japanese grammar. Each Note captur
 
 ## Target Deck
 
-Entry YAML's `deck` value is authoritative for API Card placement. Current entries
+Entry YAML's `deck` requests an approved existing normal Deck for new managed
+Cards only; existing Cards stay in place without mismatch reporting. Select the
+sandbox Collection separately. Current entries
 target `Japanese::Tadoku::<title>` Decks; `Japanese::Grammar` is intended context,
 not an override of entry declarations.
 
@@ -20,7 +22,7 @@ not an override of entry declarations.
 
 - Each entry YAML file must be prefixed with a 3-digit index (e.g. `001_明日は遠足.yaml`).
 - Each Note must have a stable ID following the format `{FileIndex}_{Sequence}` (e.g. `001_0001`, `001_0152`).
-- When importing the generated CSV with "Update existing notes where first field matches", Anki will match on `GrammarID` to update existing Notes rather than creating duplicates.
+- The guarded YAML workflow matches by Note Type plus normalized `GrammarID`. The optional CSV fallback uses "Update existing notes where first field matches".
 - Never leave `GrammarID` empty. Never reuse or reassign an ID once created.
 
 ---
@@ -60,7 +62,7 @@ rules are scoped to its Template's `production` class, independent of order.
 
 ## Data Entry Rules
 
-- Entry content is authored in `entries/*.yaml`. The sibling `entries-config.yaml` defines the canonical Field order used when generating the import CSV.
+- Entry content is authored in `entries/*.yaml`. The sibling `entries-config.yaml` defines the ordinary Field order and legacy CSV columns.
 - The `Sentence` field must always wrap the full tested answer span in `<b>...</b>`, not only the abstract grammar label. For example, use `教室に<b>入ると</b>...`, not `教室に入る<b>と</b>...` if the Card Type is meant to test both formation and the grammar point.
 - `Meaning_Hint` should describe the nuance being tested in the specific sentence, not only a dictionary-style gloss of the grammar point.
 - `Formation` should be short and mechanical so it is easy to scan on the back of a Card.
@@ -68,5 +70,5 @@ rules are scoped to its Template's `production` class, independent of order.
 - `Notes` is optional. Leave it empty if there is nothing worth calling out.
 - `Tags` is optional. Use it for Anki tags and repository workflow markers.
 - `GrammarID` values must be quoted strings in YAML, for example `GrammarID: "001_0001"`.
-- After editing an entry YAML file, regenerate the corresponding CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file note-types/Japanese_Mined_Grammar/entries/<file>.yaml` or omit `--file` to regenerate all CSVs.
-- To delete a Note: add the tag `REPO_DELETE` to the Note's `Tags` metadata in YAML, regenerate the CSV, import it into Anki, search for `tag:REPO_DELETE`, manually delete the matching Notes, then remove the YAML entry and regenerate the CSV again.
+- Validate, preview, and apply YAML using the [guarded sandbox workflow](../../tools/headless_import/README.md). CSV generation is an [optional fallback](../../tools/yaml_to_csv/README.md).
+- For deletion, apply `REPO_DELETE` in YAML `Tags`, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup. The linked guides also describe the optional CSV route.

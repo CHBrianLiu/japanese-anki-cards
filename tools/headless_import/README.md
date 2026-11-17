@@ -1,12 +1,16 @@
-# Sandbox YAML preview and application
+# Canonical YAML-to-Collection workflow (sandbox only)
 
-Sandbox preparation, non-mutating YAML preview, validated YAML application, and
-historical direct YAML API import exploration. Commands cannot target a normal
-user Collection; preview and application accept only a tool-created sandbox
-folder name. Preview does not apply changes.
+Edit YAML, validate and preview its changes, then apply the approved rehearsal
+directly to a Collection with `update_collection.py`; CSV is neither read nor
+generated. The guarded command currently accepts only a tool-created sandbox
+folder name, not a personal Collection or Desktop Profile. The
+[CSV converter](../yaml_to_csv/README.md) remains an optional Desktop-import
+fallback; its existing artifacts and symlinks may be stale until regenerated.
 
-See [ticket 03 exploration findings](exploration.md) for executed evidence,
-repository discrepancies, and the recommended next implementation steps.
+See [exploration findings](exploration.md#ticket-07-guarded-workflow-acceptance-2026-11-16)
+for the dedicated environment and ticket 07's sandbox acceptance, the transition
+gate for this workflow. No personal-Collection verification or product backup
+mechanism is required.
 
 ## Environment
 
@@ -77,10 +81,21 @@ changes, creates Decks, uploads media, or retains backups. Creating fixture Deck
 and media is a separate sandbox setup step. The selected Collection is independent
 of YAML's `deck`; Desktop Profiles are not inspected.
 
-## Guarded existing-Collection workflow (ticket 07)
+## Canonical edit, validate, preview, and apply workflow
+
+Edit Note entries in YAML, preserving quoted stable first-Field IDs, required
+values, and the schema/config Field order. Each entry file must declare its Note
+Type, requested Deck, and at least one Note. The command validates these inputs,
+rejects unknown Fields and duplicate IDs, and matches Notes by Note Type and
+normalized first-Field ID. Null ordinary Field values become empty strings;
+other values are stringified and trimmed, then CRLF and LF become
+`<br>`, and Unicode normalization follows the Collection setting; native tags use
+NFC. Repository Fields and `Tags` replace Collection values, including personal
+tags; absent, null, or empty `Tags` clears the full set.
 
 Use `update_collection.py` for integrated rehearsal and approved application.
-Quit Anki Desktop completely and select only a tool-created sandbox by name:
+Quit Anki Desktop completely and select only a tool-created sandbox by name.
+The YAML Decks for selected Note Types must already exist in that sandbox:
 
 ```bash
 tools/headless_import/.venv/bin/python tools/headless_import/update_collection.py --sandbox sandbox-NAME --note-type Japanese_Mined_Vocab
@@ -133,8 +148,19 @@ changes. Every existing Card retains its Deck ID without mismatch reports. Anki'
 placement for new unrelated Cards is untouched. Missing Decks/media and structural
 Note Type mismatches block application. There is no sync, Deck/options creation,
 schema migration, Note/Card deletion, media upload/deletion, backup/restore, target
-replacement, or whole-run atomicity guarantee. On failure the report describes
-committed progress, not a rollback; do not retry using old approval assumptions.
+replacement, media recovery archive, or whole-run rollback guarantee. On failure
+the report describes committed progress, not a rollback; obtain a fresh preview
+and approval before retrying. Committed Cards are existing Cards on retry and will
+not be moved automatically.
+
+### Manual Note deletion
+
+Add `REPO_DELETE` to the Note's YAML `Tags`, then preview and apply that tag
+update through the guarded API workflow. In Anki, search `tag:REPO_DELETE` and
+manually delete the matching Notes. Remove the YAML entries only after cleanup.
+The command never deletes Notes or Cards merely because entries are absent. For
+the optional CSV route, regenerate and import the tagged CSV before manual deletion,
+then regenerate it again after YAML removal before the next import.
 
 ### Executable sandbox-only end-to-end smoke procedure
 
@@ -216,7 +242,7 @@ application creates no pre-import backup, snapshot archive, or restore artifact.
 
 This earlier `apply_yaml.py` command has only immediate run approval; use the
 guarded `update_collection.py` workflow above for Collection-bound approvals and
-staleness checks. Both remain sandbox-only and do not retire the CSV fallback.
+staleness checks. Both remain sandbox-only; the guarded command is canonical and CSV is optional.
 
 For intended-client rendering checks, use only a tool-created sandbox and its
 synthetic Notes: inspect the updated Front and Back in Anki Desktop, including
@@ -224,73 +250,12 @@ each changed Card Type's shared styling, then quit Desktop completely before
 running preview, application, or other headless operations. API rendering tests
 do not replace this visual check.
 
-## Historical exploration: import Japanese_Mined_Vocab directly from YAML
+## Historical exploration
 
-`import_yaml.py` below is the earlier exploration command, **not** the ticket 04
-application path. Its Deck creation, existing-Card moves, and retained database
-snapshots are exploration behavior, not supported application behavior.
-
-Quit Anki Desktop completely, then run from the repository root:
-
-```bash
-tools/headless_import/.venv/bin/python tools/headless_import/import_yaml.py --sandbox sandbox-2gs8b2z0
-```
-
-Substitute another tool-created sandbox folder name if needed. The command:
-
-- Reads all six entry YAML files and the Note Type schema, both Card Types'
-  Templates, and shared CSS. It never reads or generates CSV.
-- Creates `Japanese_Mined_Vocab` with seven ordinary Fields. YAML `Tags` is native
-  Note metadata, not an eighth Field. Existing config `fields` remains the legacy
-  eight-column CSV layout; its final `Tags` column is excluded from Anki Fields.
-- Imports Notes by exact Note Type plus first-Field `VocabID`. Existing matches
-  are updated in place; ambiguous IDs are rejected. Tags replace the entire set;
-  null, empty, or absent Tags clear it. `REPO_DELETE` does not delete anything.
-- Uses each entry file's `deck` declaration, creates missing normal Decks through
-  the API (including necessary hierarchy parents), and places generated Cards.
-- Checks quoted IDs, duplicate source IDs/keys, required values, unknown Fields,
-  schema/Template agreement, and referenced media already in the sandbox. HTML
-  content is trimmed and internal CRLF/LF line breaks become `<br>`.
-- Requires Desktop closed, checks package compatibility, validates the sandbox
-  manifest, and locks concurrent imports. Makes a consistent SQLite backup,
-  including WAL contents, under `before-import-*/collection.anki2` before backend
-  access. Media is not copied because this command never modifies media; this
-  database snapshot is **not** a full Collection/media recovery package.
-- Closes/reopens to verify imported content, native tags, Card placement, and
-  preservation of the synthetic baseline/review history. Writes `last-import.json`.
-
-Native operations commit individually. On failure, earlier changes may already
-be saved; inspect the reported progress and database backup. No automatic restore,
-sync, deletion, media upload, Deck-option changes, or live Collection access occurs.
-Existing Note Type structural or Template/CSS differences are rejected, not migrated.
-Native moves may affect learning steps/FSRS state; do not use this sandbox experiment
-as a production scheduler-preservation guarantee.
-
-This user-approved exploration deliberately **creates** Decks, unlike the
-linked-existing-Deck preview above. It does not implement Deck approvals, stale
-approval detection, or production recovery guards. Repository-wide CSV retirement
-remains a later workflow transition; no entry YAML or CSV artifact is changed here.
-
-## Import other Note Types
-
-With Anki Desktop completely closed:
-
-```bash
-tools/headless_import/.venv/bin/python tools/headless_import/import_yaml.py --sandbox sandbox-2gs8b2z0 --other-note-types
-```
-
-This imports Familiarity Vocab, Listening, Mined Grammar, and Sentence Production,
-without re-importing the verified Mined Vocab Notes. Use repeatable
-`--note-type Japanese_Mined_Grammar` arguments to select specific Note Types.
-With no selection flag, the default remains Japanese_Mined_Vocab.
-
-Card Type order comes from each `note-type.md`. Note Types with no entry files
-still receive their Fields, Templates, and CSS; no placeholder Notes or Decks are
-invented. Every present entry file must still contain at least one valid Note.
-All selected sources are validated before the first import. Each Note Type gets
-its own backup and `last-import-<NoteType>.json` report; imports commit separately,
-so a later failure does not undo earlier successful imports. The importer verifies
-that other Note Types' Notes/Cards and existing review history remain unchanged.
+`import_yaml.py` was an earlier sandbox experiment, not the canonical workflow.
+Its Deck creation, existing-Card moves, and retained database snapshots are not
+supported by the guarded command. See [exploration.md](exploration.md) for the
+historical evidence; use `update_collection.py` for current work.
 
 ## Tests
 

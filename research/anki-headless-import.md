@@ -1,5 +1,10 @@
 # Headless Anki import/update feasibility
 
+> Historical research: decisions and workflow requirements below describe the
+> investigation at the time, not the current implementation. For the current
+> sandbox-only YAML workflow and optional CSV fallback, see
+> [the guarded workflow](../tools/headless_import/README.md).
+
 - **Investigation date:** 2026-11-10
 - **Design feedback recorded:** 2026-11-13; source baseline remains unchanged.
 - **Source baseline:** Anki 26.09.4, published 2026-11-04; the latest released version when investigated. [Official release](https://github.com/ankitects/anki/releases/tag/26.09.4)

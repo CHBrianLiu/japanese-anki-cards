@@ -16,8 +16,10 @@ Instead, it supports proficiency-list entries (such as JLPT word lists) where tr
 - `Japanese::JLPT::N4`
 - Other proficiency-list or textbook-list decks as needed.
 
-When creating an entry YAML file, place the target deck in the `deck` key.
-The deck name may differ from the source list name and does not have to match a schema-level target deck.
+YAML `deck` requests an approved existing normal Deck for new managed Cards only.
+Existing Cards stay in place without mismatch reporting; select the sandbox
+Collection separately. The requested Deck may differ from the source list or
+schema-level intended scope.
 
 ---
 
@@ -27,7 +29,7 @@ The deck name may differ from the source list name and does not have to match a 
 
 - Each entry YAML file must be prefixed with a 3-digit index (e.g. `005_JLPT_N5.yaml`).
 - Each Note must have a stable ID following the format `{FileIndex}_{Sequence}` (e.g. `005_0001`, `005_0152`).
-- When importing the generated CSV with **Update existing notes where first field matches**, Anki will match on `WordID` to update existing Notes rather than creating duplicates.
+- The guarded YAML workflow matches by Note Type plus normalized `WordID`. The optional CSV fallback uses **Update existing notes where first field matches**.
 - Never leave `WordID` empty. Never reuse or reassign an ID once created.
 
 ---
@@ -81,11 +83,11 @@ When importing from a proficiency-list source, apply light normalization to prod
 
 ## Data Entry Rules
 
-- Entry content is authored in `entries/*.yaml`. The sibling `entries-config.yaml` defines the canonical Field order used when generating the import CSV.
+- Entry content is authored in `entries/*.yaml`. The sibling `entries-config.yaml` defines the ordinary Field order and legacy CSV columns.
 - `DisplayWord` must never be empty.
 - `Reading` may be left empty when the word is already written in kana and no additional reading is needed.
 - `Meaning` may be left empty when translations are unavailable.
 - `Tags` is optional. Use it for Anki tags and repository workflow markers.
 - `WordID` values must be quoted strings in YAML, for example `WordID: "005_0001"`.
-- After editing an entry YAML file, regenerate the corresponding CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file note-types/Japanese_Familiarity_Vocab/entries/<file>.yaml` or omit `--file` to regenerate all CSVs.
-- To delete a Note: add the tag `REPO_DELETE` to the Note's `Tags` metadata in YAML, regenerate the CSV, import it into Anki, search for `tag:REPO_DELETE`, manually delete the matching Notes, then remove the YAML entry and regenerate the CSV again.
+- Validate, preview, and apply YAML using the [guarded sandbox workflow](../../tools/headless_import/README.md). CSV generation is an [optional fallback](../../tools/yaml_to_csv/README.md).
+- For deletion, apply `REPO_DELETE` in YAML `Tags`, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup. The linked guides also describe the optional CSV route.
