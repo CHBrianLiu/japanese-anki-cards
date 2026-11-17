@@ -13,10 +13,10 @@ transcript and choose utterances that make sense without unseen context.
 
 ## Target Deck
 
-`Japanese::Listening` is intended context. Each entry YAML file's `deck`
-declaration requests an approved existing normal Deck for new managed Cards only.
-Existing Cards stay in place without mismatch reporting; select the sandbox
-Collection separately.
+`Japanese::Listening` is intended context. Each entry YAML file's `deck` supplies
+the generated CSV's `#deck` header for new Cards; updating existing Notes does not
+move their Cards. For optional guarded sandbox updates, the Deck must already
+exist and the Collection is selected separately.
 
 ## ID Strategy
 
@@ -25,8 +25,9 @@ User-defined stable identifier in the first Field, `ListeningID`.
 - Prefix entry filenames with a three-digit file index, such as `001_practice.yaml`.
 - Use `{FileIndex}_{Sequence}` IDs, such as `001_0001`. Never reuse or reassign IDs.
 - IDs must be nonempty, quoted YAML strings: `ListeningID: "001_0001"`.
-- The guarded YAML workflow matches by Note Type plus normalized `ListeningID`.
-  The optional CSV fallback uses **Update existing notes where first field matches**.
+- Import generated CSV with **Update existing notes where first field matches**
+  and Note Type match scope to match on `ListeningID`. The optional guarded
+  sandbox workflow matches by Note Type plus normalized `ListeningID`.
 
 ## Fields
 
@@ -57,26 +58,31 @@ new managed Card placement; the target above describes intended scope.
 
 ## Setup and Data Entry
 
-1. Author Notes in `entries/*.yaml`, using the Field order in `entries-config.yaml`.
+1. Create or verify the `Japanese_Listening` Note Type in Anki with the six Fields
+   above, the `ListeningComprehension` Card Type's Front/Back Templates, and shared
+   `style.css` for Styling. CSV import does not install Templates or styling.
+2. Author Notes in `entries/*.yaml`, using the Field order in `entries-config.yaml`.
    Each entry file must declare `notetype: Japanese_Listening`, a `deck` such as
    `Japanese::Listening`, and at least one Note under `entries`.
-2. Store recordings in the project-root `media/` directory using
+3. Store recordings in the project-root `media/` directory using
    `japanese_listening__{note-id}__audio.mp3` (or the actual audio extension).
    Store the full `[sound:filename]` reference in `Audio`, with only the basename
    and no `media/` path. Do not build sound references from filenames in Templates.
-3. Ensure the referenced recordings already exist in the selected sandbox's
-   `collection.media` directory. The updater validates availability but does not
-   upload or delete media.
-4. Validate, preview, and apply with the [guarded sandbox workflow](../../tools/headless_import/README.md).
-   It uses the Front/Back Templates and shared `style.css`. CSV generation and
-   Desktop import are an [optional fallback](../../tools/yaml_to_csv/README.md).
+4. Copy referenced recordings into the Collection's flat `collection.media`
+   directory, preserving filenames. CSV import does not copy media.
+5. After each entry YAML edit, validate and regenerate its CSV, then import in
+   Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md).
+   Map the seventh column to native tags and verify audio playback.
+
+The [guarded sandbox workflow](../../tools/headless_import/README.md) is optional;
+it validates media availability but does not upload or delete media.
 
 This directory initially contains configuration only: no actual Notes, recordings,
 or generated CSV files are included.
 
-To delete a Note, apply `REPO_DELETE` in YAML `Tags`, search for `tag:REPO_DELETE`
-and manually delete matching Notes in Anki. Remove YAML entries only after cleanup.
-The linked guides also describe the optional CSV route.
+To delete a Note, add `REPO_DELETE` in YAML `Tags`, regenerate and import CSV,
+search for `tag:REPO_DELETE`, and manually delete matching Notes in Anki.
+Remove YAML entries only after cleanup, then regenerate CSV again.
 
 ## Review and Grading
 

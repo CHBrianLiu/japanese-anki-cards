@@ -1,16 +1,17 @@
-# Canonical YAML-to-Collection workflow (sandbox only)
+# Guarded YAML-to-Collection workflow (sandbox only)
 
-Edit YAML, validate and preview its changes, then apply the approved rehearsal
-directly to a Collection with `update_collection.py`; CSV is neither read nor
-generated. The guarded command currently accepts only a tool-created sandbox
-folder name, not a personal Collection or Desktop Profile. The
-[CSV converter](../yaml_to_csv/README.md) remains an optional Desktop-import
-fallback; its existing artifacts and symlinks may be stale until regenerated.
+The repository's default workflow is [CSV conversion and Anki Desktop import](../yaml_to_csv/README.md).
+This optional sandbox-only workflow reads YAML directly: validate and preview its
+changes, then apply the approved rehearsal with `update_collection.py`; CSV is
+neither read nor generated. The guarded command accepts only a tool-created sandbox
+folder name, not a personal Collection or Desktop Profile.
+[Ticket 14](../../.scratch/anki-headless-import/issues/14-finalize-headless-integration-and-default-workflow.md)
+tracks final integration and the future transition to a headless default.
 
 See [exploration findings](exploration.md#ticket-07-guarded-workflow-acceptance-2026-11-16)
-for the dedicated environment and ticket 07's sandbox acceptance, the transition
-gate for this workflow. No personal-Collection verification or product backup
-mechanism is required.
+for the dedicated environment and ticket 07's sandbox acceptance. That evidence
+does not authorize personal-Collection access or the future default-workflow
+transition. The current tool has no product backup mechanism.
 
 ## Environment
 
@@ -242,7 +243,8 @@ application creates no pre-import backup, snapshot archive, or restore artifact.
 
 This earlier `apply_yaml.py` command has only immediate run approval; use the
 guarded `update_collection.py` workflow above for Collection-bound approvals and
-staleness checks. Both remain sandbox-only; the guarded command is canonical and CSV is optional.
+staleness checks. Both remain sandbox-only; CSV conversion and Desktop import
+are the repository default.
 
 For intended-client rendering checks, use only a tool-created sandbox and its
 synthetic Notes: inspect the updated Front and Back in Anki Desktop, including

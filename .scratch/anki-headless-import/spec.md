@@ -2,6 +2,13 @@
 
 **Status:** ready-for-agent
 
+> **Default-workflow decision updated 2026-11-17:** YAML authoring → CSV conversion
+> → Anki Desktop import is the repository default again. Ticket [14](issues/14-finalize-headless-integration-and-default-workflow.md)
+> supersedes the transition requirements below: finalize and explicitly accept
+> the headless integration before making it the default. The existing sandbox-only
+> implementation and its historical acceptance remain valid; this update does
+> not authorize personal-Collection access or implement follow-up tickets 09–13.
+
 ## Problem Statement
 
 The repository holds Note Type schemas, Card Type Templates, styling, YAML Notes, and media references, but applying changes currently requires manual work in Anki Desktop. Authors generate CSV for Note imports, update Templates and styling separately, and reconcile Deck placement by hand. This creates friction and opportunities for drift between repository content and the Collection.

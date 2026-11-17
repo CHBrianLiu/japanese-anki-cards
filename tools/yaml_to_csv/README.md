@@ -2,11 +2,14 @@
 
 Converts Anki entry YAML files into Anki-importable CSV files.
 
-YAML is the human-editable source of truth. The canonical [guarded workflow](../headless_import/README.md)
-reads YAML directly and currently targets tool-created sandboxes only. CSV files
-and import symlinks are optional generated artifacts; regenerate the relevant CSV
-when choosing the Desktop-import fallback, not after every YAML edit. Existing
-artifacts may be stale; do not hand-edit them.
+The default workflow is **edit YAML → convert to CSV → import in Anki Desktop**.
+YAML is the human-editable source of truth. Regenerate the relevant CSV after
+every entry YAML edit; existing CSV files and import symlinks may be stale.
+CSV files are generated artifacts; do not hand-edit them.
+
+The [guarded YAML-to-Collection workflow](../headless_import/README.md) is an
+optional sandbox-only path pending final integration and a future default-workflow
+transition tracked in [ticket 14](../../.scratch/anki-headless-import/issues/14-finalize-headless-integration-and-default-workflow.md).
 
 ---
 
@@ -180,6 +183,14 @@ with Anki import directive headers followed by one row per entry:
 
 Import into Anki using **File → Import** with the option
 **"Update existing notes where first field matches"** for idempotent imports.
+Use Note Type match scope so existing Notes are matched regardless of Deck.
+Before importing, create or verify the Note Type's ordered Fields, Card Types,
+Front/Back Templates, and shared `style.css` in Anki; CSV import does not install
+repository Templates or styling. Copy referenced assets from `media/` into the
+Collection's flat `collection.media` directory, preserving basenames. Review
+Field/tag mappings and import settings, then verify the result in Desktop.
+The headless path's complete tag-replacement policy is not a CSV-import guarantee;
+review Desktop's tag behavior separately.
 
 If you prefer importing from a single directory, use the symlinks under
 `<proj_root>/entries/` instead of navigating into each Note Type's `entries/`
@@ -192,10 +203,11 @@ directory.
 1. Create the `entries/` directory under the new Note Type folder.
 2. Add an `entries-config.yaml` declaring the `notetype` and `fields`.
 3. Create entry YAML files following the format above.
-4. Validate and apply YAML using the [guarded workflow](../headless_import/README.md).
-   Run the converter only if using the optional Desktop-import fallback.
+4. Create the corresponding Note Type in Anki with its ordered Fields, Card Types,
+   Front/Back Templates, and shared Note Type styling.
+5. Run the converter as shown above, then import the generated CSV in Anki Desktop.
 
-For deletion via this fallback, add `REPO_DELETE` to YAML `Tags`, regenerate
+For deletion, add `REPO_DELETE` to YAML `Tags`, regenerate
 and import the CSV, search for `tag:REPO_DELETE` in Anki, and manually delete
 the matching Notes. Remove the YAML entries only after cleanup, then regenerate
 the CSV before importing it again. Removing rows alone does not delete Notes.

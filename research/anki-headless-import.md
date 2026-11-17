@@ -2,8 +2,8 @@
 
 > Historical research: decisions and workflow requirements below describe the
 > investigation at the time, not the current implementation. For the current
-> sandbox-only YAML workflow and optional CSV fallback, see
-> [the guarded workflow](../tools/headless_import/README.md).
+> default CSV/Desktop workflow and optional sandbox-only YAML path, see
+> [the repository workflow](../README.md#workflow).
 
 - **Investigation date:** 2026-11-10
 - **Design feedback recorded:** 2026-11-13; source baseline remains unchanged.

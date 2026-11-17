@@ -16,9 +16,10 @@ Instead, it supports proficiency-list entries (such as JLPT word lists) where tr
 - `Japanese::JLPT::N4`
 - Other proficiency-list or textbook-list decks as needed.
 
-YAML `deck` requests an approved existing normal Deck for new managed Cards only.
-Existing Cards stay in place without mismatch reporting; select the sandbox
-Collection separately. The requested Deck may differ from the source list or
+YAML `deck` supplies the generated CSV's `#deck` header for new Cards; updating
+existing Notes does not move their Cards. For optional guarded sandbox updates,
+the Deck must already exist and the Collection is selected separately.
+The requested Deck may differ from the source list or
 schema-level intended scope.
 
 ---
@@ -29,7 +30,7 @@ schema-level intended scope.
 
 - Each entry YAML file must be prefixed with a 3-digit index (e.g. `005_JLPT_N5.yaml`).
 - Each Note must have a stable ID following the format `{FileIndex}_{Sequence}` (e.g. `005_0001`, `005_0152`).
-- The guarded YAML workflow matches by Note Type plus normalized `WordID`. The optional CSV fallback uses **Update existing notes where first field matches**.
+- Import generated CSV with **Update existing notes where first field matches** and Note Type match scope to match on `WordID`. The optional guarded sandbox workflow matches by Note Type plus normalized `WordID`.
 - Never leave `WordID` empty. Never reuse or reassign an ID once created.
 
 ---
@@ -89,5 +90,5 @@ When importing from a proficiency-list source, apply light normalization to prod
 - `Meaning` may be left empty when translations are unavailable.
 - `Tags` is optional. Use it for Anki tags and repository workflow markers.
 - `WordID` values must be quoted strings in YAML, for example `WordID: "005_0001"`.
-- Validate, preview, and apply YAML using the [guarded sandbox workflow](../../tools/headless_import/README.md). CSV generation is an [optional fallback](../../tools/yaml_to_csv/README.md).
-- For deletion, apply `REPO_DELETE` in YAML `Tags`, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup. The linked guides also describe the optional CSV route.
+- After each entry YAML edit, validate and regenerate its CSV, then import in Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md). The [guarded sandbox workflow](../../tools/headless_import/README.md) is optional.
+- For deletion, add `REPO_DELETE` in YAML `Tags`, regenerate and import CSV, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup and regenerate CSV again.
