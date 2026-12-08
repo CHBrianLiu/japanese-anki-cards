@@ -83,6 +83,9 @@ fields:
     required: true   # tool aborts if this field is missing or empty in any entry
   - name: OptionalField
     required: false  # tool outputs an empty column if absent
+  - name: RelatedField
+    required: false
+    format: html_list  # optional: YAML list of {grammar, level?, note, contrast?} or strings -> <ul><li>...</li></ul>
 ```
 
 **Example** (`note-types/Japanese_Mined_Vocab/entries/entries-config.yaml`):

@@ -915,5 +915,60 @@ class TestCli(unittest.TestCase):
         self.assert_converted()
 
 
+class TestHtmlListFormat(unittest.TestCase):
+    def test_structured_items_render_to_single_line_ul(self):
+        fields = [
+            {"name": "ID", "required": True},
+            {"name": "Related", "required": False, "format": "html_list"},
+        ]
+        row = m.entry_to_row(
+            {
+                "ID": "001_0001",
+                "Related": [
+                    {
+                        "grammar": "～くする",
+                        "level": "N4",
+                        "note": "Changes a state deliberately.",
+                        "contrast": "きれいに掃除する vs. きれいにする",
+                    },
+                    {
+                        "grammar": "～くなる",
+                        "level": "N5",
+                        "note": "Natural change of state.",
+                    },
+                ],
+            },
+            fields,
+        )
+        self.assertEqual(
+            row[1],
+            "<ul>"
+            "<li><b>～くする</b> (N4) — Changes a state deliberately. "
+            "<em>Contrast:</em> きれいに掃除する vs. きれいにする</li>"
+            "<li><b>～くなる</b> (N5) — Natural change of state.</li>"
+            "</ul>",
+        )
+
+    def test_string_items_and_empty_list(self):
+        fields = [
+            {"name": "ID", "required": True},
+            {"name": "Related", "required": False, "format": "html_list"},
+        ]
+        self.assertEqual(m.entry_to_row({"ID": "001", "Related": []}, fields)[1], "")
+        self.assertEqual(m.entry_to_row({"ID": "001", "Related": None}, fields)[1], "")
+        row = m.entry_to_row({"ID": "001", "Related": ["<b>A</b> — note"]}, fields)
+        self.assertEqual(row[1], "<ul><li><b>A</b> — note</li></ul>")
+
+    def test_html_list_rejects_non_list_or_missing_keys(self):
+        fields = [
+            {"name": "ID", "required": True},
+            {"name": "Related", "required": False, "format": "html_list"},
+        ]
+        with self.assertRaises(ValueError):
+            m.validate_entries([{"ID": "001", "Related": "<ul><li>x</li></ul>"}], fields, Path("x.yaml"))
+        with self.assertRaises(ValueError):
+            m.validate_entries([{"ID": "001", "Related": [{"grammar": "～さ"}]}], fields, Path("x.yaml"))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

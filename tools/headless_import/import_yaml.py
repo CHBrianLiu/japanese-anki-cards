@@ -3,6 +3,7 @@
 
 import argparse
 import fcntl
+import html
 import json
 import re
 import sqlite3
@@ -42,7 +43,48 @@ def mapping(loader, node):
 StrictLoader.add_constructor(yaml.resolver.BaseResolver.DEFAULT_MAPPING_TAG, mapping)
 
 
-def normalize(value):
+def render_html_list(value):
+    if value is None:
+        return ""
+    if not isinstance(value, list):
+        raise ValueError("Fields with format 'html_list' must be a YAML list or null.")
+    if not value:
+        return ""
+    items = []
+    for item in value:
+        if isinstance(item, str):
+            text = item.strip().replace("\r\n", "\n").replace("\n", " ")
+            if not text:
+                raise ValueError("html_list string item must not be empty.")
+            items.append(f"<li>{text}</li>")
+        elif isinstance(item, dict):
+            unknown = set(item) - {"grammar", "level", "note", "contrast"}
+            if unknown:
+                raise ValueError(f"Unknown keys in html_list item: {sorted(unknown)}")
+            grammar, note = item.get("grammar"), item.get("note")
+            if not isinstance(grammar, str) or not grammar.strip():
+                raise ValueError("html_list item missing non-empty 'grammar'.")
+            if not isinstance(note, str) or not note.strip():
+                raise ValueError("html_list item missing non-empty 'note'.")
+            parts = [f"<b>{html.escape(grammar.strip(), quote=False)}</b>"]
+            level = item.get("level")
+            if level is not None and str(level).strip():
+                parts.append(f" ({html.escape(str(level).strip(), quote=False)})")
+            note_clean = note.strip().replace("\r\n", "\n").replace("\n", " ")
+            parts.append(f" — {html.escape(note_clean, quote=False)}")
+            contrast = item.get("contrast")
+            if contrast is not None and str(contrast).strip():
+                contrast_clean = str(contrast).strip().replace("\r\n", "\n").replace("\n", " ")
+                parts.append(f" <em>Contrast:</em> {html.escape(contrast_clean, quote=False)}")
+            items.append(f"<li>{''.join(parts)}</li>")
+        else:
+            raise ValueError("html_list items must be strings or mappings.")
+    return f"<ul>{''.join(items)}</ul>"
+
+
+def normalize(value, field_format=None):
+    if field_format == "html_list":
+        return render_html_list(value)
     if value is None:
         return ""
     if isinstance(value, (list, dict)):
@@ -95,6 +137,7 @@ def load_source(note_type_dir, captured=None):
     if not columns or columns[0] != field_names[0] or columns.count("Tags") > 1 or [name for name in columns if name != "Tags"] != field_names:
         raise ValueError("Legacy config ordinary Field order does not match schema.")
     required = {field["name"] for field in config["fields"] if field["required"] and field["name"] != "Tags"}
+    formats = {field["name"]: field.get("format") for field in config["fields"] if field.get("format")}
     card_section = schema.split("## Card Types\n", 1)[1].split("\n## ", 1)[0]
     card_types = re.findall(r"^\d+\.\s+\*\*([A-Za-z0-9_]+)", card_section, re.MULTILINE)
     actual_card_types = {path.name for path in (note_type_dir / "card-types").iterdir() if path.is_dir()}
@@ -158,12 +201,12 @@ def load_source(note_type_dir, captured=None):
                 raise ValueError(f"{path.name}: duplicate stable ID {custom_id}")
             seen.add(custom_id)
             for name in required:
-                if not normalize(row.get(name)):
+                if not normalize(row.get(name), formats.get(name)):
                     raise ValueError(f"{path.name}, {custom_id}: required {name} is empty")
             tags = row.get("Tags")
             if tags is not None and not isinstance(tags, str):
                 raise ValueError(f"{path.name}, {custom_id}: Tags must be a string or null")
-            values = [normalize(row.get(name)) for name in field_names]
+            values = [normalize(row.get(name), formats.get(name)) for name in field_names]
             for text in values:
                 media.update(media_references(text, styles=True))
             entries.append({"id": custom_id, "fields": values, "tags": (tags or "").split(), "deck": deck})

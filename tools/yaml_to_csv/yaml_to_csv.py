@@ -18,6 +18,7 @@ See tools/yaml_to_csv/README.md for full documentation.
 
 import argparse
 import csv
+import html
 import io
 import os
 import sys
@@ -34,6 +35,7 @@ except ImportError:
 
 CONFIG_FILENAME = "entries-config.yaml"
 ENTRIES_DIR_NAME = "entries"
+VALID_FORMATS = {None, "html_list"}
 
 
 # ---------------------------------------------------------------------------
@@ -76,12 +78,19 @@ def load_config(entries_dir: Path) -> dict:
             raise ValueError(
                 f"Config file field #{i + 1} is missing 'name' key: {config_path}"
             )
-        fields.append(
-            {
-                "name": field["name"],
-                "required": bool(field.get("required", False)),
-            }
-        )
+        field_format = field.get("format")
+        if field_format not in VALID_FORMATS:
+            raise ValueError(
+                f"Config file field '{field['name']}' has unsupported format "
+                f"{field_format!r}: {config_path}"
+            )
+        entry_field = {
+            "name": field["name"],
+            "required": bool(field.get("required", False)),
+        }
+        if field_format is not None:
+            entry_field["format"] = field_format
+        fields.append(entry_field)
 
     if not fields:
         raise ValueError(f"Config file defines zero fields: {config_path}")
@@ -176,12 +185,97 @@ def validate_entries(entries: list | None, fields: list, yaml_path: Path) -> Non
         # Rule 3: Required fields must be present and non-empty.
         for field_name in required_field_names:
             value = entry.get(field_name)
-            is_empty = value is None or (isinstance(value, str) and not value.strip())
+            is_empty = (
+                value is None
+                or (isinstance(value, str) and not value.strip())
+                or (isinstance(value, list) and len(value) == 0)
+            )
             if is_empty:
                 raise ValueError(
                     f"[{yaml_path.name}] {entry_label}: "
                     f"Required field '{field_name}' is missing or empty."
                 )
+
+        # Rule 4: Validate formatted fields (e.g. format: html_list).
+        for field in fields:
+            if field.get("format") == "html_list":
+                value = entry.get(field["name"])
+                if value is not None:
+                    render_html_list(
+                        value, f"[{yaml_path.name}] {entry_label} '{field['name']}'"
+                    )
+
+
+# ---------------------------------------------------------------------------
+# Structured field rendering
+# ---------------------------------------------------------------------------
+
+
+def render_html_list(value, ctx: str) -> str:
+    """
+    Render a YAML list into a single-line HTML <ul><li>...</li></ul> string.
+
+    Each list item may be either:
+    - A mapping with 'grammar' and 'note' (plus optional 'level' and 'contrast')
+    - A non-empty string (rendered directly inside <li>...</li>)
+    """
+    if value is None:
+        return ""
+    if not isinstance(value, list):
+        raise ValueError(
+            f"{ctx}: field with format 'html_list' must be a YAML list (or null), "
+            f"got {type(value).__name__}."
+        )
+    if len(value) == 0:
+        return ""
+
+    items_html = []
+    for idx, item in enumerate(value, start=1):
+        item_ctx = f"{ctx}[{idx}]"
+        if isinstance(item, str):
+            text = item.strip().replace("\r\n", "\n").replace("\n", " ")
+            if not text:
+                raise ValueError(f"{item_ctx}: list item string must not be empty.")
+            items_html.append(f"<li>{text}</li>")
+        elif isinstance(item, dict):
+            allowed = {"grammar", "level", "note", "contrast"}
+            unknown = set(item.keys()) - allowed
+            if unknown:
+                raise ValueError(
+                    f"{item_ctx}: unknown key(s) in html_list item: "
+                    f"{', '.join(sorted(unknown))}"
+                )
+            grammar = item.get("grammar")
+            note = item.get("note")
+            if not isinstance(grammar, str) or not grammar.strip():
+                raise ValueError(f"{item_ctx}: missing non-empty 'grammar' string.")
+            if not isinstance(note, str) or not note.strip():
+                raise ValueError(f"{item_ctx}: missing non-empty 'note' string.")
+
+            parts = [f"<b>{html.escape(grammar.strip(), quote=False)}</b>"]
+
+            level = item.get("level")
+            if level is not None and str(level).strip():
+                parts.append(f" ({html.escape(str(level).strip(), quote=False)})")
+
+            note_clean = note.strip().replace("\r\n", "\n").replace("\n", " ")
+            parts.append(f" — {html.escape(note_clean, quote=False)}")
+
+            contrast = item.get("contrast")
+            if contrast is not None and str(contrast).strip():
+                contrast_clean = (
+                    str(contrast).strip().replace("\r\n", "\n").replace("\n", " ")
+                )
+                parts.append(f" <em>Contrast:</em> {html.escape(contrast_clean, quote=False)}")
+
+            items_html.append(f"<li>{''.join(parts)}</li>")
+        else:
+            raise ValueError(
+                f"{item_ctx}: list item must be a mapping or string, "
+                f"got {type(item).__name__}."
+            )
+
+    return f"<ul>{''.join(items_html)}</ul>"
 
 
 # ---------------------------------------------------------------------------
@@ -196,6 +290,8 @@ def entry_to_row(entry: dict, fields: list) -> list:
         value = entry.get(field["name"])
         if value is None:
             row.append("")
+        elif field.get("format") == "html_list":
+            row.append(render_html_list(value, f"field '{field['name']}'"))
         else:
             # Always stringify and strip trailing whitespace/newlines.
             # Stripping handles YAML block scalars (|) which append a newline.
