@@ -6,3 +6,5 @@
   path to validate, rehearse, and apply YAML directly; integration is not yet the default.
 - [Shared styling checks](shared_styling/README.md) — verify Template
   Fields and render Card Types with their Note Type stylesheet.
+- [JLPT grammar linter](jlpt_grammar_lint/README.md) — validate grammar Note
+  entries, syllabus alignment, furigana, and native Anki rendering.
