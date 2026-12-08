@@ -1,17 +1,8 @@
-# Guarded YAML-to-Collection workflow (sandbox only)
+# Unified Headless YAML-to-Collection CLI
 
-The repository's default workflow is [CSV conversion and Anki Desktop import](../yaml_to_csv/README.md).
-This optional sandbox-only workflow reads YAML directly: validate and preview its
-changes, then apply the approved rehearsal with `update_collection.py`; CSV is
-neither read nor generated. The guarded command accepts only a tool-created sandbox
-folder name, not a personal Collection or Desktop Profile.
-[Ticket 14](../../.scratch/anki-headless-import/issues/14-finalize-headless-integration-and-default-workflow.md)
-tracks final integration and the future transition to a headless default.
+This is the repository's **default workflow** for applying repository Note Types, Card Type Templates, shared `style.css`, YAML Note entries, automatic normal Deck creation, and Collection-first tagged Note deletion directly through Anki's official Python `Collection` API—with Anki Desktop completely closed, and without reading or generating CSV files.
 
-See [exploration findings](exploration.md#ticket-07-guarded-workflow-acceptance-2026-11-16)
-for the dedicated environment and ticket 07's sandbox acceptance. That evidence
-does not authorize personal-Collection access or the future default-workflow
-transition. The current tool has no product backup mechanism.
+[CSV conversion and Anki Desktop import](../yaml_to_csv/README.md) remains available as an optional fallback (note that Desktop CSV import does not install Note Types/Templates/styling, does not automatically delete tagged Notes, and follows Desktop's own tag-import settings).
 
 ## Environment
 
@@ -22,247 +13,154 @@ python3 -m venv tools/headless_import/.venv
 tools/headless_import/.venv/bin/python -m pip install -r tools/headless_import/requirements.txt
 ```
 
-The official `anki` package is pinned to the inspected Desktop release (26.9.4).
-The command checks version equality before backend access. `packaging` handles
-zero-padding differences such as `26.09.4`. PyYAML is available for repository
-exploration and direct import; no GUI or AnkiConnect dependency is used.
+The official `anki` package is pinned to the inspected Desktop release (`26.9.4`). Every command verifies Desktop/package version equality, Anki Desktop closed state, and Collection schema version `18` before opening any database copy with Anki.
 
-## Create a sandbox
+## Entrypoint & Subcommands
 
-```bash
-tools/headless_import/.venv/bin/python tools/headless_import/create_sandbox.py
-```
-
-Each invocation creates a new persistent `tools/headless_import/.local/sandbox-*`
-directory containing a Collection, its media directory, and a JSON manifest.
-Both `.local/` and `.venv/` are ignored by Git. There is no Collection-path argument,
-no access to the normal Anki data folder, and no Desktop profile registration.
-`--anki-app /path/to/Anki.app` changes version inspection only.
-
-The synthetic fixture contains:
-
-- A `Headless_Preview_Fixture` Note Type with three ordinary Fields (`CustomID`,
-  `Text`, `Extra`) and two Card Types (`Primary`, `Conditional`). Tags are native
-  Note metadata, not an ordinary Field.
-- Two normal Decks: `Preview Sandbox::Source` and `Preview Sandbox::Target`.
-- A candidate managed Note with a quoted-string-compatible custom ID, old tags,
-  and a native review-log row; an unrelated Note in the target Deck.
-- A manifest recording identity, tags, review history, and candidate Deck IDs.
-  YAML `deck` resolves by exact hierarchical name in the selected Collection.
-
-The command closes and reopens only its own fresh Collection to verify baseline
-persistence. It never reads/generates CSV, imports repository Notes, copies the
-user's Collection, or syncs. Fresh Deck creation here is fixture setup only;
-ticket 03 preview must reject missing target Decks instead of creating them.
-
-## Preview YAML against existing sandbox Decks
-
-Quit Anki Desktop completely. Select a tool-created sandbox and one or more
-repository Note Types:
+Invoke via `cli.py` (or `PYTHONPATH=tools ... -m headless_import`):
 
 ```bash
-tools/headless_import/.venv/bin/python tools/headless_import/preview.py --sandbox sandbox-2gs8b2z0 --note-type Japanese_Mined_Vocab
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py <subcommand> [options]
 ```
 
-YAML's `deck` declaration is the only Deck mapping input: it must exactly match
-one existing normal Deck in the selected sandbox. No approved links, links JSON,
-or alternate-name mapping is needed. Missing, ambiguous, or filtered targets fail;
-no Decks are created. Repeat `--note-type` for more Note Types. Optional
-`--propose-decks` lists exact-name candidates without applying changes.
+Subcommands:
 
-The JSON report lists add/update/unchanged Notes, Field changes and tag additions
-and removals, plus Note Type creation or retained Front/Back Template and shared
-styling changes. Note Type effects include counts of managed and unrelated Notes
-and newly generated Cards: changes affect **every** Note sharing that Note Type,
-including Notes outside the selected YAML. New managed Cards include their requested and resolved Deck; existing
-Card placement is ignored. The command uses a temporary SQLite backup API copy,
-including committed WAL contents, opens Anki only on the copy, validates media
-in the sandbox, and removes the copy on exit. It neither writes CSV nor applies
-changes, creates Decks, uploads media, or retains backups. Creating fixture Decks
-and media is a separate sandbox setup step. The selected Collection is independent
-of YAML's `deck`; Desktop Profiles are not inspected.
+| Subcommand | Responsibility | Default behavior | Apply flag |
+| --- | --- | --- | --- |
+| `sandbox create` | Create a fresh synthetic sandbox Collection under `tools/headless_import/.local/sandbox-*` | Creates sandbox | — |
+| `notes` | Reconcile YAML Note entries (`--file`, `--note-type`, `--deck`) and automatically create missing normal Decks | Dry-run (rehearsed on disposable copy; zero writes) | `--approve` |
+| `note-types` | Create missing Note Types or update retained Front/Back Templates and shared `style.css` (`--note-type`) | Dry-run (rehearsed on disposable copy; zero writes) | `--approve` |
+| `delete` | Delete tagged Notes (`--tag`, default `REPO_DELETE`) from Collection first, verify persistence, then remove YAML entries | Dry-run (zero Collection or YAML writes) | `--approve` |
 
-## Canonical edit, validate, preview, and apply workflow
+### Target Selection (`--sandbox` vs. optional `--profile`)
 
-Edit Note entries in YAML, preserving quoted stable first-Field IDs, required
-values, and the schema/config Field order. Each entry file must declare its Note
-Type, requested Deck, and at least one Note. The command validates these inputs,
-rejects unknown Fields and duplicate IDs, and matches Notes by Note Type and
-normalized first-Field ID. Null ordinary Field values become empty strings;
-other values are stringified and trimmed, then CRLF and LF become
-`<br>`, and Unicode normalization follows the Collection setting; native tags use
-NFC. Repository Fields and `Tags` replace Collection values, including personal
-tags; absent, null, or empty `Tags` clears the full set.
+All mutating subcommands (`notes`, `note-types`, `delete`) accept mutually exclusive target options:
 
-Use `update_collection.py` for integrated rehearsal and approved application.
-Quit Anki Desktop completely and select only a tool-created sandbox by name.
-The YAML Decks for selected Note Types must already exist in that sandbox:
+- `--sandbox sandbox-NAME`: Target a tool-created sandbox under `tools/headless_import/.local/`. Use this for all tests, experiments, and walkthroughs.
+- `--profile "Profile Name"`: Target an explicit Anki Desktop Profile.
+- *(Neither passed)*: Automatically resolves the Desktop Profile that Anki Desktop opens on launch (`last_loaded_profile_name` in `prefs21.db`, or the single registered Profile). Fails clearly if multiple Profiles exist without an unambiguous auto-open default.
+
+### Output Formatting
+
+- **Default:** Scannable human-readable sectioned tables with East Asian width alignment, concise Field diffs, and a copy-pasteable `--approve` next-step command on dry-run.
+- `--full`: Show complete untruncated Field diffs in human-readable output.
+- `--json`: Emit pure machine-readable JSON on stdout (and structured JSON error objects on stderr with non-zero exit code).
+
+## Common Workflows
+
+### 1. Create a sandbox
 
 ```bash
-tools/headless_import/.venv/bin/python tools/headless_import/update_collection.py --sandbox sandbox-NAME --note-type Japanese_Mined_Vocab
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py sandbox create
 ```
 
-The report contains the selected `collection`, proposed `deck_links` (exact YAML
-Deck name and existing ID), shared Note Type effects, Note/Field/tag changes, and
-an `approval` token. `rehearsal_verified: true` means the complete change was
-executed on a disposable SQLite backup API copy and reopened to verify retained
-identities, history, scheduling, existing placement, content/tags, Templates/CSS,
-and new managed Card placement. Committed WAL contents are included without source
-checkpoints. Referenced media is copied only into the disposable workspace, then
-removed with it; no media archive or recovery package is produced.
+### 2. Create or update Note Types, Templates, and shared `style.css`
 
-Review the report, approve the Collection-bound Deck links, and copy its token:
+Dry-run first (discloses affected managed and unrelated Notes, plus any Cards generated by Front Template changes):
 
 ```bash
-tools/headless_import/.venv/bin/python tools/headless_import/update_collection.py --sandbox sandbox-NAME --note-type Japanese_Mined_Vocab --approve TOKEN --approve-deck-links --approve-note-types
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py note-types \
+  --sandbox sandbox-NAME \
+  --note-type Japanese_Mined_Vocab
 ```
 
-`--approve-note-types` is required only when creating a Note Type or changing
-retained Templates/shared styling. It approves ownership and effects on **all**
-Notes sharing those Note Types, including unrelated Notes. `--approve-deck-links`
-approves only the IDs/names in that token's selected Collection; it creates no
-Decks. Repeat `--note-type` identically for multiple selections.
-
-Approval is bound to the complete Collection database state, selected raw source
-files (including comments), referenced target-media bytes, manifest, versions,
-and resolved Deck IDs. Apply rehearses again and rejects stale tokens; it also
-revalidates inputs and target immediately before application, then compares the
-complete database evidence and source inputs again under Anki's native lock before
-the first managed operation. Inline CSS media references in YAML Fields are also
-validated and bound to approval. A changed target,
-input, or interrupted partial application requires a fresh preview and token.
-Tokens are not security credentials or saved recovery artifacts. Identical no-op
-inputs may reuse the same token if the entire target state is still unchanged.
-Source hashing and parsing use the same captured bytes, so a concurrent source
-edit cannot substitute unapproved HTML/CSS or YAML between those two operations.
-
-This command checks the pinned 26.9.4 environment, matching sandbox manifest,
-and Collection schema version 18 **before** Anki opens the disposable copy, so
-unsupported schema upgrades are not attempted. Desktop must remain closed;
-updater contention and native locks block work. A Desktop Profile owns one
-Collection; it is not a Collection name or YAML Deck. No Profile resolution or
-normal Desktop profile-registry access is provided. Arbitrary Collection paths
-and Profile names are rejected.
-
-Only new managed Cards are placed, including Cards generated by shared Template
-changes. Every existing Card retains its Deck ID without mismatch reports. Anki's
-placement for new unrelated Cards is untouched. Missing Decks/media and structural
-Note Type mismatches block application. There is no sync, Deck/options creation,
-schema migration, Note/Card deletion, media upload/deletion, backup/restore, target
-replacement, media recovery archive, or whole-run rollback guarantee. On failure
-the report describes committed progress, not a rollback; obtain a fresh preview
-and approval before retrying. Committed Cards are existing Cards on retry and will
-not be moved automatically.
-
-### Manual Note deletion
-
-Add `REPO_DELETE` to the Note's YAML `Tags`, then preview and apply that tag
-update through the guarded API workflow. In Anki, search `tag:REPO_DELETE` and
-manually delete the matching Notes. Remove the YAML entries only after cleanup.
-The command never deletes Notes or Cards merely because entries are absent. For
-the optional CSV route, regenerate and import the tagged CSV before manual deletion,
-then regenerate it again after YAML removal before the next import.
-
-### Executable sandbox-only end-to-end smoke procedure
-
-With Desktop closed, run from the repository root using the existing exploration
-environment:
+Apply once reviewed:
 
 ```bash
-HEADLESS_SMOKE_REPORT=1 PYTHONPATH=tools/headless_import tools/headless_import/.venv/bin/python -m unittest test_update_collection.GuardedCommandTests.test_complete_workflow_smoke -v
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py note-types \
+  --sandbox sandbox-NAME \
+  --note-type Japanese_Mined_Vocab \
+  --approve
 ```
 
-This procedure creates a **fresh tool-created sandbox with matching manifest**
-inside a temporary isolated fixture repository. It sets up synthetic YAML,
-Templates, CSS, and referenced media without editing repository entry sources.
-It explicitly selects that existing sandbox by name, runs the public guarded
-rehearsal, checks its Collection and Deck IDs, then passes the exact token and
-Deck-link/Note Type ownership approvals to the public apply command. It independently
-reopens the selected Collection to check persisted effects and history/scheduling/
-placement preservation, obtains fresh approval, and runs again to prove a no-op.
-The printed report identifies the selected sandbox and approved links. Fixture
-and temporary rehearsal resources are disposed on exit. This is an API workflow
-smoke check, not a Desktop rendering check; no personal/live Collection is accessed.
+`note-types` creates missing Note Types or updates only retained Front/Back Templates and shared `style.css`. Structural Field/Card Type additions, removals, renames, reorderings, and dynamic `{{...}}` Template media references are rejected.
 
-## Earlier sandbox application command
+### 3. Preview and apply YAML Note entries
 
-Review the preview above, keep Anki Desktop closed, then explicitly approve the
-same selection:
+Select a single YAML file (`--file`), a Deck or parent Deck hierarchy (`--deck`), or a whole Note Type (`--note-type`)—all flags are repeatable and combinable:
 
 ```bash
-tools/headless_import/.venv/bin/python tools/headless_import/apply_yaml.py --sandbox sandbox-2gs8b2z0 --note-type Japanese_Mined_Vocab --approve
+# Single YAML file (dry-run)
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py notes \
+  --sandbox sandbox-NAME \
+  --file note-types/Japanese_Mined_Vocab/entries/001_明日は遠足.yaml
+
+# Apply (auto-creates any missing normal Decks including parent hierarchies)
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py notes \
+  --sandbox sandbox-NAME \
+  --file note-types/Japanese_Mined_Vocab/entries/001_明日は遠足.yaml \
+  --approve
 ```
 
-If preview proposes creating a Note Type or updating shared Templates or styling,
-also supply `--approve-note-types` to explicitly approve repository ownership and
-the Note Type-wide effects shown in preview. No such approval flag is needed for
-unchanged Note Types. Repeat `--note-type` to select more Note Types. Application
-requires exact-name existing normal Decks. It shares preview's
-YAML validation, normalization, matching, and per-Note Field/tag change reports.
-Field Unicode normalization follows the selected Collection's Anki setting;
-native tags use NFC. Stable IDs are matched in that same normalized representation,
-with normalization collisions rejected rather than creating duplicate Notes.
-Before target access it applies the entire selection to a disposable WAL-consistent
-copy, reopens it, and verifies persistence and preservation. That copy is removed;
-application creates no pre-import backup, snapshot archive, or restore artifact.
+Key guarantees of `notes`:
 
-- Adds missing Notes with native identities; updates matches by exact Note Type
-  and first-Field stable ID, retaining Note IDs/GUIDs and existing Card IDs.
-- Creates missing Note Types, or updates only retained Front/Back Templates and
-  shared styling of compatible Note Types. Structural Field/Card Type changes and
-  conversions are rejected. Existing metadata and Template Deck overrides are retained.
-- Replaces the complete managed Note tag set, including clearing personal tags.
-  `REPO_DELETE` is only a tag; absent Notes and retained empty Cards are not deleted.
-- Places **new Cards only**, including newly generated conditional Cards, in the
-  YAML Deck. IDs are captured before native Note/Template updates; the reusable
-  placement boundary handles only each managed Note's newly generated Cards.
-  Cards already in the target Deck receive no placement operation. Existing Cards
-  retain their placement without mismatch reports or moves, including learning,
-  relearning, review, and Card Types intentionally split across normal Decks.
-  Changing YAML `deck` affects future generated Cards only.
-- Rejects invalid sources, ambiguous identities, schema mismatches, missing media,
-  filtered Cards/Decks, and conflicting Template Deck overrides before target writes.
-  Does not edit Deck options, unrelated Note content, or media. Anki may generate
-  Cards for unrelated Notes when a shared Front Template changes; their placement
-  is left to Anki and is not changed by the updater.
-- Static media references in Templates and shared styling must exist in the sandbox
-  media directory. Dynamic Template media references such as `<img src="{{Field}}">`
-  are rejected because their assets cannot be validated for every affected Note.
-- Reopens the target to verify Fields/tags, retained identities, Card placement,
-  scheduling, and review-history rows. Reports new Card IDs, Card Type names, actual
-  Deck IDs/names (`new_cards`), and verified persistence
-  on stdout; a second identical application reports only `unchanged` Notes.
-- On failure, releases the Collection/lock and reports completed native operations.
-  Earlier writes may remain committed. Obtain a fresh preview and approval before
-  retrying; no whole-run rollback or restoration is attempted.
-  A placement failure reports the newly generated managed Cards' actual Decks,
-  not just the intended destination. Failure reports also include `generated_cards`
-  for all committed managed deltas, including Notes not reached before failure
-  after shared Template generation. On retry those committed Cards are existing
-  Cards and will not be moved automatically, even if placement was interrupted.
+- Always validates duplicate custom IDs across **all** entry YAML files of every affected Note Type, even when selecting a single `--file` or `--deck`.
+- Automatically creates missing normal Decks (including missing parent hierarchy segments) from YAML `deck` during approved application; dry-run rehearses Deck creation only on the disposable copy.
+- Never silently creates or edits Note Types, Templates, or shared `style.css` (fails with a message pointing to `note-types`).
+- Existing Cards keep their current Deck placement, scheduling, and review history without mismatch reports. Only newly generated managed Cards are placed in the YAML Deck.
+- Managed Fields and native `Tags` replace Collection values (including personal tags); absent, null, or empty `Tags` clears the full tag set.
+- Refuses to create a new Note from any YAML entry carrying `REPO_DELETE` (`skipped_delete_tagged`), preventing accidental recreation after an interrupted deletion cleanup.
 
-This earlier `apply_yaml.py` command has only immediate run approval; use the
-guarded `update_collection.py` workflow above for Collection-bound approvals and
-staleness checks. Both remain sandbox-only; CSV conversion and Desktop import
-are the repository default.
+### 4. Delete tagged Notes (Collection-first, then YAML cleanup)
 
-For intended-client rendering checks, use only a tool-created sandbox and its
-synthetic Notes: inspect the updated Front and Back in Anki Desktop, including
-each changed Card Type's shared styling, then quit Desktop completely before
-running preview, application, or other headless operations. API rendering tests
-do not replace this visual check.
+Add `REPO_DELETE` to the target entry's `Tags` in YAML, apply the tag update with `notes --approve` (or tag the Note in Anki), then run `delete`:
 
-## Historical exploration
+```bash
+# Dry-run across a Deck hierarchy (or narrow with --file / --note-type / --tag)
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py delete \
+  --sandbox sandbox-NAME \
+  --deck "Japanese::Mined Vocab"
 
-`import_yaml.py` was an earlier sandbox experiment, not the canonical workflow.
-Its Deck creation, existing-Card moves, and retained database snapshots are not
-supported by the guarded command. See [exploration.md](exploration.md) for the
-historical evidence; use `update_collection.py` for current work.
+# Apply: deletes from Collection, independently verifies deletion, then removes YAML entries
+tools/headless_import/.venv/bin/python tools/headless_import/cli.py delete \
+  --sandbox sandbox-NAME \
+  --deck "Japanese::Mined Vocab" \
+  --approve
+```
 
-## Tests
+Safety rules of `delete`:
+
+- Strict order: deletes Notes from the Collection first, closes and independently reopens the Collection to verify persistence, and **only then** removes the corresponding verified entries from YAML (atomically, preserving comments and formatting, and writing `entries: []` if the last entry is removed).
+- If a matched Note has Cards outside the selected `--deck` scope, deletion is blocked unless `--allow-cross-deck-cards` is explicitly passed.
+- Unmatched Collection Notes carrying the tag in scope are skipped and reported, never silently deleted.
+- If YAML cleanup is interrupted after verified Collection deletion, rerunning `delete --approve` detects those entries as `already_deleted_in_collection` and finishes YAML removal cleanly without recreating them.
+
+## Safety & Failure Contract
+
+- **Disposable WAL-consistent rehearsal:** Every dry-run and `--approve` run copies the source database via SQLite's backup API (incorporating committed WAL without checkpointing the source) and verifies persistence/preservation on reopen before any target write.
+- **Lock-time race protection:** Under Anki's native lock, `--approve` re-verifies that Desktop is still closed, versions match, and neither source files, target media, nor the Collection database changed since rehearsal.
+- **No backup/restore mechanism:** Temporary rehearsal copies are removed on every exit path; no pre-apply backups, media archives, or rollbacks are created. On failure, committed progress is reported clearly so you can fix the cause and rerun safely.
+- **Media:** Referenced media must already exist in `collection.media`; media is never uploaded, renamed, replaced, or deleted.
+
+## Automated Tests
 
 ```bash
 tools/headless_import/.venv/bin/python -m unittest discover -s tools/headless_import -p 'test_*.py' -v
 ```
 
-Tests use temporary synthetic Collections, never a user Collection.
+All tests run exclusively against temporary tool-created sandboxes and isolated temporary fake Anki2 base directories—never a personal Collection.
+
+## Sandbox Verification Walkthrough (Anki Desktop Visual Check)
+
+To test changes end-to-end against a fresh isolated sandbox (the same procedure accepted for [Ticket 05](../../.scratch/anki-headless-import/issues/05-apply-note-types-and-templates.md) and [Ticket 14](../../.scratch/anki-headless-import/issues/14-finalize-headless-integration-and-default-workflow.md) on 2026-12-08):
+
+1. **Quit Anki Desktop completely**, then create a fresh sandbox:
+   ```bash
+   tools/headless_import/.venv/bin/python tools/headless_import/cli.py sandbox create
+   ```
+   Note the printed `sandbox-NAME`.
+2. **Create or update a Note Type** (dry-run, then apply):
+   ```bash
+   tools/headless_import/.venv/bin/python tools/headless_import/cli.py note-types --sandbox sandbox-NAME --note-type Japanese_Mined_Vocab
+   tools/headless_import/.venv/bin/python tools/headless_import/cli.py note-types --sandbox sandbox-NAME --note-type Japanese_Mined_Vocab --approve
+   ```
+3. **Import a single YAML file with automatic Deck creation** (dry-run shows planned Deck hierarchy creation; apply creates Decks and adds Notes; second run shows `0 add, 0 update` no-op):
+   ```bash
+   tools/headless_import/.venv/bin/python tools/headless_import/cli.py notes --sandbox sandbox-NAME --file note-types/Japanese_Mined_Vocab/entries/001_明日は遠足.yaml
+   tools/headless_import/.venv/bin/python tools/headless_import/cli.py notes --sandbox sandbox-NAME --file note-types/Japanese_Mined_Vocab/entries/001_明日は遠足.yaml --approve
+   tools/headless_import/.venv/bin/python tools/headless_import/cli.py notes --sandbox sandbox-NAME --file note-types/Japanese_Mined_Vocab/entries/001_明日は遠足.yaml --approve
+   ```
+4. **Inspect rendering in Anki Desktop:**
+   Launch Anki Desktop against the isolated `.local` base folder (`/Applications/Anki.app/Contents/MacOS/Anki -b /path/to/repo/tools/headless_import/.local`), open Profile `sandbox-NAME`, verify the created Deck hierarchy and Front/Back Card Types render with the shared `style.css` without unintended style leakage, then **quit Anki Desktop completely**.
+5. **Test tagged deletion:**
+   Using a temporary scratch YAML entry tagged `REPO_DELETE`, run `delete --sandbox sandbox-NAME --deck ...` (dry-run) and `--approve`, confirm the Note is deleted from the Collection and removed from YAML, then delete the scratch file.
