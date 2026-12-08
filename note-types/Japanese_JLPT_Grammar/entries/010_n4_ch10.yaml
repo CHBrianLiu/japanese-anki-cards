@@ -1,0 +1,416 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "010_0001"
+    GrammarPoint: ～たら
+    Level: N4
+    Meaning: if ~; when ~; once ~ (after doing ~)
+    Formation: V-た + ら / い-adj (～い → ～かった) + ら / な-adj・N + だったら
+    Explanation: The most versatile conditional in Japanese, formed by adding ら to the plain past (た) form of a verb, adjective, or noun. It expresses a hypothetical condition ("if ~") or a sequential time condition ("when / once ~ happens"), and places no restrictions on the main clause—requests, commands, invitations, and volitional expressions are all natural. It can also describe an unexpected discovery made after completing an action ("when I did ~, I found that...").
+    Example1: 宿題[しゅくだい]が<b>終[お]わったら</b>、いっしょに 映画[えいが]を 見[み]に 行[い]きませんか。
+    Example1_Translation: Once your homework is finished, won't you go see a movie with me?
+    Example2: この 服[ふく]が<b>安[やす]かったら</b>、 買[か]いたいです。
+    Example2_Translation: If these clothes are cheap, I want to buy them.
+    Example3: 明日[あした]が 雨[あめ]<b>だったら</b>、 家[いえ]でゆっくり 休[やす]みます。
+    Example3_Translation: If it rains tomorrow, I'll relax at home.
+    Example4: 意味[いみ]が<b>わからなかったら</b>、 辞書[じしょ]で 調[しら]べてください。
+    Example4_Translation: If you don't understand the meaning, please look it up in a dictionary.
+    Example5: 窓[まど]を<b>開[あ]けたら</b>、 外[そと]は 雪[ゆき]だった。
+    Example5_Translation: When I opened the window, it was snowing outside.
+    Related_Similar:
+      - grammar: ～ば
+        level: N4
+        note: Focuses more on general or hypothetical conditions ("if X holds, then Y"), and generally does not take volitional main clauses when the condition is an action verb, whereas ～たら works freely with requests and invitations.
+      - grammar: ～と (condition)
+        level: N4
+        note: Expresses an automatic, inevitable, or habitual result ("whenever ~"), and cannot be used with requests, commands, or speaker volition.
+      - grammar: ～なら
+        level: N4
+        note: Takes a topic or assumption from context ("if it's the case that ~") and is ideal for giving advice or responding to what someone just said.
+    Related_Opposite:
+      - grammar: ～ても
+        level: N4
+        note: Expresses a concessive condition ("even if ~"), where the expected result does not happen despite the condition.
+    Related_LookAlike:
+      - grammar: ～たり～たりする
+        level: N5
+        note: Also built from the verb た-form, but lists representative actions ("doing things like ~ and ~") rather than stating a condition.
+        contrast: 宿題が終わったら遊ぶ (play once homework is finished) vs. 宿題をしたり遊んだりする (do things like homework and playing)
+    Notes:
+    SyllabusRef: n4/tara
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0002"
+    GrammarPoint: ～と (condition)
+    Level: N4
+    Meaning: when ~; whenever ~; if ~ (inevitable or automatic result)
+    Formation: V-dict / V-ない + と / い-adj + と / な-adj・N + だと
+    Explanation: Attaches to the non-past plain form to express a natural, automatic, or habitual consequence—whenever A happens, B inevitably follows. It is commonly used for natural phenomena, machine operations, giving directions, and recurring habits. Because the result is presented as automatic, the main clause cannot express the speaker's volition, requests, invitations, or commands (use ～たら instead for those). In past-tense narration, it can also describe an immediate discovery ("when I did A, B happened").
+    Example1: このボタンを<b>押[お]すと</b>、 切符[きっぷ]が 出[で]ます。
+    Example1_Translation: When you press this button, a ticket comes out.
+    Example2: この 道[みち]をまっすぐ<b>行[い]くと</b>、 右[みぎ]に 郵便局[ゆうびんきょく]があります。
+    Example2_Translation: If you go straight along this road, there is a post office on the right.
+    Example3: めがねを<b>かけないと</b>、 小[ちい]さい 字[じ]が 見[み]えない。
+    Example3_Translation: If I don't wear my glasses, I can't see small letters.
+    Example4: 部屋[へや]が<b>暗[くら]いと</b>、 目[め]が 疲[つか]れますよ。
+    Example4_Translation: If the room is dark, your eyes will get tired.
+    Example5: 雨[あめ]の 日[ひ]<b>だと</b>、いつも 電車[でんしゃ]が 混[こ]む。
+    Example5_Translation: Whenever it's a rainy day, the train is always crowded.
+    Related_Similar:
+      - grammar: ～たら
+        level: N4
+        note: A general conditional that can be used for one-time situations as well as requests, invitations, and speaker volition, which ～と does not allow.
+      - grammar: ～ば
+        level: N4
+        note: Expresses general or hypothetical conditions, focusing more on logical requirements ("provided that ~") rather than automatic cause-and-effect sequences.
+    Related_Opposite:
+      - grammar: ～ても
+        level: N4
+        note: Shows that an expected consequence does not occur even when the condition is met ("even if ~").
+    Related_LookAlike:
+      - grammar: と (listing / accompaniment / quotation)
+        level: N5
+        note: Uses the same particle と to list nouns ("and"), mark a companion ("with"), or mark a quote, rather than joining a conditional clause to an automatic result.
+        contrast: ボタンを押すと開く (when you press the button, it opens) vs. 友達と映画を見る (watch a movie with a friend)
+    Notes:
+    SyllabusRef: n4/to-condition
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0003"
+    GrammarPoint: ～なら
+    Level: N4
+    Meaning: if (it is the case that) ~; speaking of ~
+    Formation: V-plain + なら / い-adj + なら / な-adj (stem) + なら / N + なら (also V・い-adj + のなら)
+    Explanation: Expresses a contextual conditional based on information just mentioned, observed, or assumed to be true ("if ~ is the case"). Unlike ～たら, which requires the first action to finish before the second, ～なら can state a condition about something that has not happened yet (for example, giving advice before someone goes somewhere). It attaches directly to nouns and な-adjective stems without だ, and often introduces recommendations, offers, or suggestions.
+    Example1: 日本[にほん]の 料理[りょうり]<b>なら</b>、この 店[みせ]のてんぷらがおいしいですよ。
+    Example1_Translation: If it's Japanese food you want, the tempura at this shop is delicious.
+    Example2: 京都[きょうと]へ<b>行[い]くなら</b>、 秋[あき]がいいですよ。
+    Example2_Translation: If you're going to Kyoto, autumn is a great time.
+    Example3: そのケーキを<b>食[た]べないなら</b>、もらってもいい？
+    Example3_Translation: If you're not going to eat that cake, can I have it?
+    Example4: その 仕事[しごと]が 大変[たいへん]<b>なら</b>、 手伝[てつだ]いますよ。
+    Example4_Translation: If that work is tough, I'll help you.
+    Example5: 荷物[にもつ]が<b>重[おも]いなら</b>、 駅[えき]まで 車[くるま]で 送[おく]るよ。
+    Example5_Translation: If your luggage is heavy, I'll drive you to the station.
+    Related_Similar:
+      - grammar: ～たら
+        level: N4
+        note: Focuses on what happens after a condition is fulfilled ("once ~"), whereas ～なら responds to a current assumption or topic and can refer to an action that has not happened yet.
+      - grammar: ～ば
+        level: N4
+        note: States a general or hypothetical condition ("if X, then Y") without necessarily responding to a previously introduced topic or remark.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ながら
+        level: N4
+        note: Looks superficially similar in kana, but attaches to a verb ます-stem to express doing two actions simultaneously ("while ~") rather than a conditional.
+        contrast: 音楽を聞くなら静かな部屋がいい (if listening to music, a quiet room is good) vs. 音楽を聞きながら勉強する (study while listening to music)
+    Notes:
+    SyllabusRef: n4/nara
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0004"
+    GrammarPoint: ～ば
+    Level: N4
+    Meaning: if ~; provided that ~
+    Formation: "V-ば (u-verbs: ～u → ～えば / ru-verbs: ～る → ～れば / する → すれば / 来（く）る → 来（く）れば) / V-なければ / い-adj (～い → ～ければ; いい → よければ) / な-adj・N + なら(ば)"
+    Explanation: The provisional conditional form, expressing a hypothetical or general condition ("if ~, then ~"). It emphasizes the condition required for the following result to happen, and is frequently used in general truths, advice (such as ～ばいい), and hypothetical statements. When the conditional clause contains an action verb and both clauses share the same subject, the main clause usually cannot express speaker volition, requests, or commands (though state verbs like ある, いる, できる, and adjectives have no such restriction).
+    Example1: 早[はや]く<b>走[はし]れば</b>、 電車[でんしゃ]に 間[ま]に 合[あ]いますよ。
+    Example1_Translation: If we run fast, we'll make it in time for the train.
+    Example2: この 地図[ちず]を<b>見[み]れば</b>、 駅[えき]への 道[みち]がすぐわかります。
+    Example2_Translation: If you look at this map, you'll immediately know the way to the station.
+    Example3: もっと 練習[れんしゅう]<b>すれば</b>、きっと 上手[じょうず]になる。
+    Example3_Translation: If you practice more, you'll surely get good at it.
+    Example4: 雨[あめ]が<b>降[ふ]らなければ</b>、 明日[あした]は 山[やま]へ 行[い]きます。
+    Example4_Translation: If it doesn't rain, we'll go to the mountains tomorrow.
+    Example5: 天気[てんき]が<b>よければ</b>、 週末[しゅうまつ]に 海[うみ]へ 行[い]きたい。
+    Example5_Translation: If the weather is good, I want to go to the beach on the weekend.
+    Related_Similar:
+      - grammar: ～たら
+        level: N4
+        note: More flexible in conversation and freely allows requests, invitations, and volitional main clauses even with action verbs, whereas ～ば focuses more on general or hypothetical conditions.
+      - grammar: ～と (condition)
+        level: N4
+        note: Emphasizes an automatic, inevitable, or habitual result rather than a hypothetical condition.
+      - grammar: ～なら
+        level: N4
+        note: Bases the condition on context or what someone just said ("if it's the case that ~") rather than stating a general prerequisite.
+    Related_Opposite:
+      - grammar: ～ても
+        level: N4
+        note: Expresses a concessive condition ("even if ~"), contrasting with the expected outcome of ～ば.
+    Related_LookAlike:
+      - grammar: ～ば～ほど
+        level: N3
+        note: Builds on the ば-form to express proportional change ("the more ~, the more ~") rather than a simple if-condition.
+        contrast: 練習すれば上手になる (if you practice, you will improve) vs. 練習すればするほど上手になる (the more you practice, the better you get)
+    Notes:
+    SyllabusRef: n4/ba-condition
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0005"
+    GrammarPoint: ～場合(は)
+    Level: N4
+    Meaning: in the event of ~; in the case that ~; if ~
+    Formation: V-plain + 場合（は） / い-adj + 場合（は） / な-adj + な + 場合（は） / N + の + 場合（は）
+    Explanation: A formal conditional expression meaning "in the case of ~" or "in the event that ~". Because 場合（ばあい） is a noun, preceding words connect to it in their noun-modifying forms (verbs and い-adjectives in plain form, な-adjectives with な, and nouns with の). It is commonly used in notices, rules, manuals, and polite explanations to describe procedures for specific situations, and は is often added (場合は) to set the situation as a topic.
+    Example1: 雨[あめ]<b>の 場合[ばあい]は</b>、 試合[しあい]は 中止[ちゅうし]になります。
+    Example1_Translation: In the event of rain, the match will be canceled.
+    Example2: 授業[じゅぎょう]を 休[やす]む<b>場合[ばあい]は</b>、 必[かなら]ず 先生[せんせい]に 連絡[れんらく]してください。
+    Example2_Translation: In the event that you are absent from class, please be sure to contact the teacher.
+    Example3: 台風[たいふう]が 来[き]た<b>場合[ばあい]</b>、 電車[でんしゃ]は 止[と]まることがある。
+    Example3_Translation: In the event that a typhoon comes, the trains sometimes stop.
+    Example4: 問題[もんだい]の 意味[いみ]がわからない<b>場合[ばあい]は</b>、 手[て]を 上[あ]げてください。
+    Example4_Translation: In the case that you don't understand the meaning of a question, please raise your hand.
+    Example5: 説明[せつめい]が 必要[ひつよう]<b>な 場合[ばあい]は</b>、 受付[うけつけ]で 聞[き]いてください。
+    Example5_Translation: In case you need an explanation, please ask at the reception desk.
+    Related_Similar:
+      - grammar: ～とき
+        level: N5
+        note: Expresses "when ~" for everyday situations and actual past or future events, whereas ～場合(は) is more formal and focuses on hypothetical scenarios or contingencies ("in the event that ~").
+      - grammar: ～たら
+        level: N4
+        note: The everyday conversational conditional ("if / when ~"); ～場合(は) is preferred in written notices, manuals, and formal instructions.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/baai
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0006"
+    GrammarPoint: ～ても
+    Level: N4
+    Meaning: even if ~; even though ~
+    Formation: "V-て + も (negative: V-なくても) / い-adj (～い → ～くて) + も / な-adj + でも / N + でも"
+    Explanation: Expresses a concessive condition ("even if ~" or "even though ~"), indicating that the expected result does not follow even when the stated condition holds. It is formed by attaching も to the て-form of verbs and い-adjectives, or でも to な-adjective stems and nouns (including negative forms like V-なくても, い-adj ～くなくても, and な-adj/N じゃなくても). It often pairs with question words (いくら～ても, どこへ～ても) to mean "no matter how/where ~".
+    Example1: いくら<b>考[かんが]えても</b>、この 問題[もんだい]の 答[こた]えがわからない。
+    Example1_Translation: No matter how much I think about it, I don't know the answer to this problem.
+    Example2: 辞書[じしょ]を<b>使[つか]わなくても</b>、この 本[ほん]は 読[よ]めます。
+    Example2_Translation: Even without using a dictionary, I can read this book.
+    Example3: どんなに<b>忙[いそが]しくても</b>、 朝[あさ]ごはんは 必[かなら]ず 食[た]べる。
+    Example3_Translation: No matter how busy I am, I always eat breakfast.
+    Example4: 仕事[しごと]が 大変[たいへん]<b>でも</b>、いつも 楽[たの]しく 働[はたら]いています。
+    Example4_Translation: Even when the work is tough, I always enjoy working.
+    Example5: 冬[ふゆ]<b>でも</b>、この 町[まち]はあまり 寒[さむ]くありません。
+    Example5_Translation: Even in winter, this town isn't very cold.
+    Related_Similar:
+      - grammar: ～のに
+        level: N4
+        note: Also expresses an unexpected contrast ("even though ~"), but ～のに is used for factual situations with a tone of surprise or disappointment, whereas ～ても covers hypothetical "even if ~" situations as well as objective concessions.
+    Related_Opposite:
+      - grammar: ～たら
+        level: N4
+        note: States a normal condition where the expected result follows ("if ~"), rather than a concessive condition where the result holds despite it.
+    Related_LookAlike:
+      - grammar: ～てもいい
+        level: N5
+        note: Builds directly on ～ても + いい, specifically to ask for or grant permission ("may ~ / it's okay to ~") rather than expressing general concession.
+        contrast: 雨が降っても行く (go even if it rains) vs. ここに座ってもいい (it's okay to sit here)
+    Notes:
+    SyllabusRef: n4/temo
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0007"
+    GrammarPoint: ～たらいい・～たらどうですか
+    Level: N4
+    Meaning: should ~; why don't you ~; how about doing ~ (advice or asking for advice)
+    Formation: "V-た + らいい (です/ですよ) / V-た + らどうですか (plain: V-た + らどう) / Question word + V-たらいいですか"
+    Explanation: Combines the conditional ～たら with いい ("it would be good if ~") or どうですか ("how about if ~") to give gentle advice or suggestions, or to ask for advice. ～たらどうですか (or casual ～たらどう) recommends a course of action to someone ("why don't you ~?"), while ～たらいいですか with a question word asks what one should do ("what/where/how should I ~?"). ～たらいいですよ can also offer mild advice, and ～たらいいな expresses a personal wish.
+    Example1: すみません、 駅[えき]へはどのバスに<b>乗[の]ったらいいですか</b>。
+    Example1_Translation: Excuse me, which bus should I take to go to the station?
+    Example2: 疲[つか]れているなら、 少[すこ]し<b>休[やす]んだらどうですか</b>。
+    Example2_Translation: If you're tired, why don't you rest a little?
+    Example3: わからないことがあったら、 先生[せんせい]に<b>聞[き]いたらどう</b>？
+    Example3_Translation: If there's something you don't understand, why don't you ask the teacher?
+    Example4: 風邪[かぜ]をひいたなら、 温[あたた]かいものを<b>飲[の]んだらいいですよ</b>。
+    Example4_Translation: If you caught a cold, you should drink something warm.
+    Example5: 明日[あした]のパーティーに 何[なに]を<b>持[も]っていったらいい</b>？
+    Example5_Translation: What should I bring to tomorrow's party?
+    Related_Similar:
+      - grammar: ～ほうがいい
+        level: N5
+        note: Gives stronger, more direct advice comparing options ("it's better to ~"), whereas ～たらどうですか and ～たらいい sound softer and more suggestive.
+      - grammar: ～といい
+        level: N4
+        note: Uses ～と + いい primarily to express a wish or hope ("I hope ~"), though it can also give mild advice.
+      - grammar: ～ばいい
+        level: N3
+        note: Very similar to ～たらいい for asking or giving advice ("what should I do?" / "you just have to ~"), with ～たらいい feeling slightly more conversational.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てもいい
+        level: N5
+        note: Uses the て-form + も + いい to ask for or grant permission ("may I ~ / it's okay to ~"), not to ask for or offer advice.
+        contrast: 何を買ったらいいですか (what should I buy?) vs. これを買ってもいいですか (may I buy this?)
+    Notes:
+    SyllabusRef: n4/tara-ii-dou
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0008"
+    GrammarPoint: ～といい
+    Level: N4
+    Meaning: I hope ~; it would be nice if ~; it's good to ~
+    Formation: V-plain (non-past) + といい (ですね/な) / い-adj + といい / な-adj・N + だといい
+    Explanation: Expresses a wish, hope, or desire that something will turn out well ("I hope ~" / "it would be nice if ~"). It attaches to the non-past plain form (using だ before と for nouns and な-adjectives) and often ends with ですね, ですよ, or casual な/ね. For outcomes outside the listener's direct control (whether for oneself or for others), it expresses a wish or hope; when paired with an action the listener can take, it can also offer gentle advice ("it would be good if you ~").
+    Example1: 早[はや]く 風邪[かぜ]が 治[なお]る<b>といいですね</b>。
+    Example1_Translation: I hope your cold gets better soon.
+    Example2: 週末[しゅうまつ]は 雨[あめ]が 降[ふ]らない<b>といいな</b>。
+    Example2_Translation: I hope it doesn't rain this weekend.
+    Example3: わからない 言葉[ことば]は 辞書[じしょ]で 調[しら]べる<b>といいよ</b>。
+    Example3_Translation: It's a good idea to look up unfamiliar words in a dictionary.
+    Example4: 新[あたら]しいアパートは 駅[えき]から 近[ちか]い<b>といいね</b>。
+    Example4_Translation: It would be nice if the new apartment is close to the station.
+    Example5: 明日[あした]は 晴[は]れ<b>だといいですね</b>。
+    Example5_Translation: I hope tomorrow is sunny.
+    Related_Similar:
+      - grammar: ～たらいい・～たらどうですか
+        level: N4
+        note: Used more often for giving or asking for advice ("what should I do?"), whereas ～といい most commonly expresses a wish or hope ("I hope ~").
+      - grammar: ～ばいい
+        level: N3
+        note: Expresses advice or a wish with the ば-conditional; ～ばいいのに often carries stronger regret or dissatisfaction that something isn't the case.
+    Related_Opposite:
+      - grammar: ～ばよかった
+        level: N4
+        note: Expresses regret about a past event ("I wish I had ~"), whereas ～といい expresses hope about a present or future outcome.
+    Related_LookAlike:
+      - grammar: ～と (condition)
+        level: N4
+        note: ～といい is built from conditional ～と + いい, but functions as a fixed expression for hopes and mild advice rather than describing an automatic cause-and-effect result.
+        contrast: 雨が降らないといいですね (I hope it doesn't rain) vs. 雨が降ると道が混む (when it rains, the roads get crowded)
+    Notes:
+    SyllabusRef: n4/to-ii
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0009"
+    GrammarPoint: ～ばよかった
+    Level: N4
+    Meaning: I wish I had ~; I should have ~ (regret)
+    Formation: "V-ば + よかった (negative: V-なければ + よかった) / い-adj (～い → ～ければ) + よかった / な-adj・N + なら + よかった"
+    Explanation: Combines the provisional conditional ～ば with よかった ("it would have been good") to express regret about something that was or was not done in the past ("I should have ~" / "I wish I had ~"). Use the negative conditional ～なければよかった to regret having done something ("I shouldn't have ~"). Adding のに at the end (～ばよかったのに) emphasizes disappointment or reproach.
+    Example1: あのセーターは 安[やす]かったから、<b>買[か]えばよかったです</b>。
+    Example1_Translation: That sweater was cheap, so I wish I had bought it.
+    Example2: きのうはもっと 早[はや]く<b>寝[ね]ればよかった</b>。
+    Example2_Translation: I should have gone to bed earlier yesterday.
+    Example3: 急[きゅう]に 雨[あめ]が 降[ふ]ってきたので、 傘[かさ]を<b>持[も]ってくればよかったです</b>。
+    Example3_Translation: It suddenly started raining, so I wish I had brought an umbrella.
+    Example4: きのうの 夜[よる]、あんなにたくさん<b>食[た]べなければよかった</b>。
+    Example4_Translation: I shouldn't have eaten so much last night.
+    Example5: ホテルが 駅[えき]からもっと<b>近[ちか]ければよかったのに</b>。
+    Example5_Translation: I wish the hotel had been closer to the station.
+    Related_Similar:
+      - grammar: ～たらよかった
+        level: N4
+        note: Nearly interchangeable with ～ばよかった for expressing past regret ("I wish I had ~"), with ～たらよかった sounding slightly more casual.
+    Related_Opposite:
+      - grammar: ～てよかった
+        level: N4
+        note: Expresses relief or gladness about something that happened ("I'm glad that ~"), the direct emotional opposite of the regret expressed by ～ばよかった.
+    Related_LookAlike:
+      - grammar: ～ばいい
+        level: N3
+        note: Uses non-past いい for present/future advice or hopes ("you should ~ / it would be good if ~"), whereas past ～ばよかった expresses regret about what did not happen.
+        contrast: 早く寝ればいい (you should go to bed early) vs. 早く寝ればよかった (I should have gone to bed early)
+    Notes:
+    SyllabusRef: n4/ba-yokatta
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0010"
+    GrammarPoint: ～てよかった
+    Level: N4
+    Meaning: I'm glad that ~; it was good that ~
+    Formation: "V-て + よかった (negative: V-なくて + よかった) / い-adj (～い → ～くて) + よかった / な-adj・N + で + よかった"
+    Explanation: Expresses relief, satisfaction, or gratitude that something happened or turned out a certain way ("I'm glad that ~"). It attaches to the て-form of verbs and い-adjectives, or で after な-adjectives and nouns. Use the negative form ～なくてよかった to express relief that something did not happen ("I'm glad I didn't ~" / "I'm glad it wasn't ~").
+    Example1: あなたに<b>会[あ]えてよかったです</b>。
+    Example1_Translation: I'm glad I was able to meet you.
+    Example2: 早[はや]く 薬[くすり]を<b>飲[の]んでよかった</b>。
+    Example2_Translation: I'm glad I took my medicine early.
+    Example3: 電車[でんしゃ]に<b>遅[おく]れなくてよかったです</b>。
+    Example3_Translation: I'm glad I wasn't late for the train.
+    Example4: 今日[きょう]のテストが<b>やさしくてよかった</b>。
+    Example4_Translation: I'm glad today's test was easy.
+    Example5: みんな 元気[げんき]<b>でよかったです</b>。
+    Example5_Translation: I'm glad everyone is well.
+    Related_Similar:
+      - grammar: ～てうれしい
+        level: N4
+        note: Also uses the て-form to state the cause of an emotion ("happy that ~"), whereas ～てよかった expresses broader relief or satisfaction that something turned out well.
+    Related_Opposite:
+      - grammar: ～ばよかった
+        level: N4
+        note: Expresses regret that something did not happen ("I wish I had ~"), the opposite of the relief expressed by ～てよかった.
+    Related_LookAlike:
+      - grammar: ～てもいい
+        level: N5
+        note: Also attaches to the て-form, but includes も to express permission ("it's okay to ~") rather than relief about a completed or existing fact.
+        contrast: 薬を飲んでよかった (I'm glad I took the medicine) vs. 薬を飲んでもいい (it's okay to take the medicine)
+    Notes:
+    SyllabusRef: n4/te-yokatta
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0011"
+    GrammarPoint: ～でも (suggestion)
+    Level: N4
+    Meaning: or something; how about ~ (making a casual suggestion)
+    Formation: N (+ particle) + でも (replaces は, が, を; follows に, へ, で, と)
+    Explanation: Attaches to a noun to offer a casual, soft suggestion by naming one representative example ("~ or something"). Unlike ～を, which singles out a specific item, ～でも leaves room for alternatives so the invitation sounds relaxed and non-pushy. It replaces the particles は, が, and を, while particles like に, へ, で, and と stay before でも (for example, 映画にでも行く).
+    Example1: 少[すこ]し 疲[つか]れましたね。コーヒー<b>でも</b> 飲[の]みませんか。
+    Example1_Translation: We're a little tired, aren't we? How about drinking some coffee or something?
+    Example2: 日曜日[にちようび]は 映画[えいが]<b>でも</b> 見[み]ようよ。
+    Example2_Translation: Let's watch a movie or something on Sunday.
+    Example3: 夏休[なつやす]みに 海[うみ]<b>へでも</b> 行[い]きませんか。
+    Example3_Translation: Won't you go to the beach or somewhere during summer vacation?
+    Example4: 昼[ひる]ごはんに、ラーメン<b>でも</b> 食[た]べましょうか。
+    Example4_Translation: Shall we eat ramen or something for lunch?
+    Example5: 少[すこ]し 時間[じかん]がかかるから、 雑誌[ざっし]<b>でも</b> 読[よ]んで 待[ま]っていて。
+    Example5_Translation: It'll take a little time, so wait while reading a magazine or something.
+    Related_Similar:
+      - grammar: ～や～など
+        level: N5
+        note: Also gives non-exhaustive examples, but lists multiple concrete nouns in a neutral way, whereas ～でも names a single soft example specifically to make an invitation or suggestion.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ても
+        level: N4
+        note: Uses でも after nouns and な-adjectives to mean "even ~ / even if ~" (concession), rather than offering a casual example in a suggestion.
+        contrast: コーヒーでも飲みませんか (how about coffee or something?) vs. 子供でもわかる (even a child can understand)
+      - grammar: でも (conjunction)
+        level: N5
+        note: Appears at the start of a sentence to mean "but / however", rather than attaching to a noun inside a clause.
+        contrast: 映画でも見よう (let's watch a movie or something) vs. 行きたい。でも、時間がない (I want to go. However, I have no time.)
+    Notes:
+    SyllabusRef: n4/demo-suggestion
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review
+
+  - GrammarID: "010_0012"
+    GrammarPoint: ～必要があります・～が必要です
+    Level: N4
+    Meaning: need to ~; it is necessary to ~; need (noun)
+    Formation: V-dict + 必要（ひつよう）がある / N + が必要（ひつよう）だ
+    Explanation: "Expresses objective necessity (\"need to ~\" or \"is necessary\"). Attach 必要がある (polite: 必要があります) to a dictionary-form verb to say an action is required, or use が必要だ (polite: が必要です) after a noun to say that item or quality is needed. Compared with ～なければならない, ～必要がある sounds more objective and formal; likewise, its negative forms 必要はない / 必要はありません (\"there is no need to ~\") and は必要ない (\"is not necessary\") are a more formal counterpart to ～なくてもいい."
+    Example1: このレストランは 早[はや]く 予約[よやく]する<b>必要[ひつよう]があります</b>。
+    Example1_Translation: You need to make a reservation early for this restaurant.
+    Example2: 外国[がいこく]へ 行[い]くときは、パスポート<b>が 必要[ひつよう]です</b>。
+    Example2_Translation: When you go to a foreign country, you need a passport.
+    Example3: この 計画[けいかく]をもう 一度[いちど]よく 考[かんが]える<b>必要[ひつよう]がある</b>。
+    Example3_Translation: We need to think about this plan carefully once more.
+    Example4: この 仕事[しごと]には、もっと 時間[じかん]<b>が 必要[ひつよう]だ</b>。
+    Example4_Translation: More time is needed for this work.
+    Example5: 急[いそ]ぐ<b>必要[ひつよう]はありません</b>から、 安心[あんしん]してください。
+    Example5_Translation: There is no need to hurry, so please don't worry.
+    Related_Similar:
+      - grammar: ～なければならない
+        level: N5
+        note: Expresses personal or social obligation ("must / have to ~"), whereas ～必要がある states an objective, matter-of-fact necessity ("it is necessary to ~").
+      - grammar: 要る（いる）
+        level: N5
+        note: A verb meaning "to need" for concrete nouns (e.g., お金が要る), whereas ～が必要だ is slightly more formal and works with both concrete and abstract nouns as well as verbs (via ～必要がある).
+    Related_Opposite:
+      - grammar: ～なくてもいい
+        level: N5
+        note: Expresses lack of obligation ("don't have to ~") in everyday speech, corresponding to the more formal ～必要はない ("there is no need to ~").
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/hitsuyou
+    Tags: JLPT::N4 JLPT::N4::ch10 needs_review

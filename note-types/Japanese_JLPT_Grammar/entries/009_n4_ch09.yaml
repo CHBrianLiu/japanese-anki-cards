@@ -1,0 +1,392 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "009_0001"
+    GrammarPoint: AとBとどちら
+    Level: N4
+    Meaning: which of A or B (comparing two choices)
+    Formation: "N1 + と + N2 + と + どちら + が・を + Adj / V (casual: どっち)"
+    Explanation: Asks which of two items, options, or actions has a greater degree of a quality or is preferred. The second と after the second noun is sometimes omitted in conversation, and どっち is the casual spoken equivalent of どちら. Answers typically use ～のほうが ("~ is more ~") or どちらも ("both").
+    Example1: コーヒー<b>と</b>お 茶[ちゃ]<b>とどちらが</b> 好[す]きですか。
+    Example1_Translation: Which do you like better, coffee or tea?
+    Example2: 電車[でんしゃ]<b>と</b>バス<b>とどちらが</b> 速[はや]いですか。
+    Example2_Translation: Which is faster, the train or the bus?
+    Example3: この 店[みせ]<b>と</b>あの 店[みせ]<b>とどっちが</b> 安[やす]い？
+    Example3_Translation: Which is cheaper, this shop or that shop?
+    Example4: うどん<b>と</b>そば<b>とどちらを</b>よく 食[た]べますか。
+    Example4_Translation: Which do you eat more often, udon or soba?
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～のほうが
+        level: N5
+        note: States the answer to a two-way comparison ("A is more ~ than B"), pairing directly with questions formed using AとBとどちら.
+      - grammar: ～の中で一番
+        level: N5
+        note: Asks or states the superlative among three or more options, whereas AとBとどちら compares strictly two choices.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: どちらでも
+        level: N4
+        note: Means "either one is fine" rather than asking to compare two options.
+        contrast: コーヒーとお茶とどちらが好きですか (Which do you like better, coffee or tea?) vs. どちらでもいいです (Either one is fine)
+      - grammar: どちらも
+        level: N4
+        note: Means "both" (or "neither" with a negative predicate) rather than asking which of two items stands out.
+        contrast: 電車とバスとどちらが速いですか (Which is faster, the train or the bus?) vs. どちらも同じぐらいです (Both are about the same speed)
+    Notes:
+    SyllabusRef: n4/a-to-b-dochira
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0002"
+    GrammarPoint: ～ほど～ない
+    Level: N4
+    Meaning: not as ~ as ~
+    Formation: N / V-plain + ほど + い-adj-くない / な-adj-じゃない / V-ない
+    Explanation: Compares two things by stating that the topic does not reach the degree of the reference standard marked by ほど ("not as ~ as ~"). The predicate must be negative, and the noun or clause before ほど represents the higher degree. It often sounds gentler or less direct than explicitly declaring the other side superior with より～のほうが.
+    Example1: 今年[ことし]の 冬[ふゆ]は 去年[きょねん]<b>ほど 寒[さむ]くありません</b>。
+    Example1_Translation: This winter is not as cold as last year.
+    Example2: 今日[きょう]のテストは 思[おも]った<b>ほど 難[むずか]しくなかった</b>。
+    Example2_Translation: Today's test wasn't as difficult as I had thought.
+    Example3: この 駅[えき]は 新宿駅[しんじゅくえき]<b>ほどにぎやかではありません</b>。
+    Example3_Translation: This station is not as lively as Shinjuku Station.
+    Example4: 東京[とうきょう]は 北海道[ほっかいどう]<b>ほど</b> 雪[ゆき]が<b>降[ふ]らない</b>。
+    Example4_Translation: It doesn't snow as much in Tokyo as in Hokkaido.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～より～のほうが
+        level: N5
+        note: Expresses a direct affirmative comparison stating which side has the higher degree, whereas ～ほど～ない states that the topic falls short of the standard.
+      - grammar: そんなに～ない
+        level: N4
+        note: Points to an implied or previously mentioned standard ("not that ~"), whereas ～ほど～ない explicitly names the benchmark being compared against.
+    Related_Opposite:
+      - grammar: ～と同じぐらい
+        level: N4
+        note: Expresses an equal degree ("about as ~ as ~"), contrasting with ～ほど～ない ("not as ~ as ~").
+    Related_LookAlike:
+      - grammar: ～ほど (extent)
+        level: N3
+        note: Used in affirmative sentences to express extreme extent ("so ~ that ~", "to the point of ~") rather than a negative comparison.
+        contrast: 去年ほど寒くない (not as cold as last year) vs. 泣くほど嬉しかった (so happy that I cried)
+      - grammar: ～ば～ほど
+        level: N3
+        note: Expresses proportional increase ("the more ~, the more ~") rather than negatively comparing against a fixed standard.
+        contrast: 思ったほど難しくない (not as hard as I thought) vs. 勉強すればするほど面白くなる (the more you study, the more interesting it gets)
+    Notes:
+    SyllabusRef: n4/hodo-nai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0003"
+    GrammarPoint: あまり～ない
+    Level: N4
+    Meaning: not very ~; not much ~
+    Formation: "あまり + V-ない / い-adj-くない / な-adj-じゃない (casual: あんまり～ない)"
+    Explanation: Softens a negative statement to mean "not very" or "not much", expressing a low degree rather than complete absence. It always pairs with a negative predicate and frequently becomes あんまり in casual conversation. Because it leaves room for a slight degree, it sounds softer and more polite than total negations like 全然～ない.
+    Example1: この 料理[りょうり]は<b>あまり 辛[から]くありません</b>。
+    Example1_Translation: This dish is not very spicy.
+    Example2: 最近[さいきん]は 忙[いそが]しくて、<b>あまり</b> 本[ほん]を<b>読[よ]んでいません</b>。
+    Example2_Translation: I've been busy lately, so I haven't been reading books much.
+    Example3: 彼[かれ]は 歌[うた]が<b>あまり 上手[じょうず]じゃない</b>。
+    Example3_Translation: He isn't very good at singing.
+    Example4: 昨日[きのう]の 映画[えいが]は<b>あんまり 面白[おもしろ]くなかった</b>よ。
+    Example4_Translation: Yesterday's movie wasn't very interesting.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: そんなに～ない
+        level: N4
+        note: Means "not that ~", pushing back against an assumed high degree, whereas あまり～ない neutrally states "not very ~".
+      - grammar: 全然～ない
+        level: N4
+        note: Expresses complete negation ("not at all"), much stronger than the partial softener あまり～ない.
+      - grammar: ほとんど
+        level: N4
+        note: With a negative predicate (ほとんど～ない), means "hardly / almost never", stronger than あまり～ない ("not very / not much").
+    Related_Opposite:
+      - grammar: とても
+        level: N5
+        note: Intensifies an affirmative adjective or verb ("very"), contrasting with the negative-polarity softener あまり～ない ("not very").
+    Related_LookAlike:
+      - grammar: ～あまり
+        level: N2
+        note: Follows a noun or verb (e.g., 驚きのあまり) to mean "so ~ that; out of excess ~", rather than softening a negative predicate.
+        contrast: あまり食べない (don't eat much) vs. 驚きのあまり声が出なかった (was so surprised I couldn't speak)
+    Notes:
+    SyllabusRef: n4/amari-nai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0004"
+    GrammarPoint: なかなか～ない
+    Level: N4
+    Meaning: not easily ~; won't ~ as quickly as hoped
+    Formation: なかなか + V-ない / V-potential-ない
+    Explanation: Expresses frustration or impatience that something does not happen easily or promptly despite waiting or making an effort ("not easily ~", "just won't ~"). It pairs with a negative verb, very often in the potential form, ている form, or an intransitive verb. Note that without a negative predicate, なかなか shifts to an entirely different affirmative meaning ("quite / surprisingly").
+    Example1: バスが<b>なかなか 来[き]ません</b>ね。
+    Example1_Translation: The bus just won't come, will it?
+    Example2: 漢字[かんじ]が 難[むずか]しくて、<b>なかなか 覚[おぼ]えられません</b>。
+    Example2_Translation: Kanji are difficult, so I can't easily memorize them.
+    Example3: 外[そと]がうるさくて、 昨日[きのう]の 夜[よる]は<b>なかなか 眠[ねむ]れなかった</b>。
+    Example3_Translation: It was noisy outside, so I couldn't easily fall asleep last night.
+    Example4: 風邪[かぜ]が<b>なかなか 治[なお]らない</b>。
+    Example4_Translation: My cold just won't get better.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: めったに～ない
+        level: N3
+        note: Indicates very low frequency ("rarely / seldom"), whereas なかなか～ない focuses on difficulty or slowness in achieving an expected result.
+      - grammar: ちっとも～ない
+        level: N3
+        note: Expresses annoyed total negation ("not at all / not in the slightest"), whereas なかなか～ない emphasizes that something takes much effort or time.
+    Related_Opposite:
+      - grammar: すぐ（に）
+        level: N5
+        note: Means "immediately / right away", contrasting with なかなか～ない when something fails to happen promptly.
+    Related_LookAlike:
+      - grammar: なかなか (affirmative)
+        level: N4
+        note: Used with an affirmative predicate to mean "quite / fairly / better than expected" rather than expressing difficulty with a negative verb.
+        contrast: バスがなかなか来ない (the bus just won't come) vs. この店はなかなか美味しい (this restaurant is quite delicious)
+    Notes:
+    SyllabusRef: n4/nakanaka-nai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0005"
+    GrammarPoint: 全然～ない
+    Level: N4
+    Meaning: not at all; completely not ~
+    Formation: 全然（ぜんぜん） + V-ない / い-adj-くない / な-adj-じゃない / N + じゃない
+    Explanation: Expresses total negation ("not at all", "not in the slightest") when paired with a negative verb, adjective, or noun predicate. It is standard across both polite and casual speech as well as everyday writing. Although very casual spoken Japanese sometimes uses 全然 affirmatively (such as 全然大丈夫), standard JLPT usage always pairs it with a negative form.
+    Example1: フランス 語[ご]は<b>全然[ぜんぜん]わかりません</b>。
+    Example1_Translation: I don't understand French at all.
+    Example2: 今日[きょう]は 暖[あたた]かくて、<b>全然[ぜんぜん] 寒[さむ]くありません</b>。
+    Example2_Translation: It's warm today, so it isn't cold at all.
+    Example3: 昨日[きのう]は 忙[いそが]しくて、<b>全然[ぜんぜん] 休[やす]めなかった</b>。
+    Example3_Translation: I was busy yesterday, so I couldn't rest at all.
+    Example4: あの 仕事[しごと]は<b>全然[ぜんぜん] 大変[たいへん]じゃない</b>よ。
+    Example4_Translation: That job isn't tough at all.
+    Example5: 少[すこ]し 遅[おく]れても、<b>全然[ぜんぜん] 問題[もんだい]じゃありません</b>。
+    Example5_Translation: Even if you're a little late, it's not a problem at all.
+    Related_Similar:
+      - grammar: 少しも～ない
+        level: N4
+        note: Also expresses total negation ("not even a little"), putting sharper emphasis on the absence of even the tiniest degree compared with everyday 全然～ない.
+      - grammar: まったく～ない
+        level: N3
+        note: Means "completely not / not at all" with a slightly more formal and emphatic tone than 全然～ない.
+      - grammar: あまり～ない
+        level: N4
+        note: Softens negation to "not very / not much", whereas 全然～ない states complete absence ("not at all").
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/zenzen-nai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0006"
+    GrammarPoint: 少しも～ない
+    Level: N4
+    Meaning: not even a little; not in the slightest
+    Formation: 少しも（すこしも） + V-ない / い-adj-くない / な-adj-じゃない
+    Explanation: Combines 少し ("a little") with も and a negative predicate to emphatically state "not even a little" or "not at all". While logically equivalent to 全然～ない, it vividly stresses that not even the smallest amount, change, or degree occurred. It is natural in both spoken and written Japanese across polite and plain registers.
+    Example1: この 荷物[にもつ]は<b>少[すこ]しも 重[おも]くありません</b>。
+    Example1_Translation: This luggage isn't even slightly heavy.
+    Example2: 薬[くすり]を 飲[の]んだのに、 熱[ねつ]が<b>少[すこ]しも 下[さ]がりません</b>。
+    Example2_Translation: Even though I took medicine, my fever won't go down even a little.
+    Example3: 久[ひさ]しぶりに 会[あ]ったけれど、 彼[かれ]は<b>少[すこ]しも 変[か]わっていなかった</b>。
+    Example3_Translation: We met for the first time in a long while, and he hadn't changed even a little.
+    Example4: もうたくさん 練習[れんしゅう]したから、<b>少[すこ]しも 心配[しんぱい]じゃない</b>。
+    Example4_Translation: I've already practiced plenty, so I'm not even slightly worried.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: 全然～ない
+        level: N4
+        note: The default everyday way to say "not at all", whereas 少しも～ない specifically underscores "not even a tiny bit".
+      - grammar: ちっとも～ない
+        level: N3
+        note: Means "not at all / not a bit" in colloquial speech, often carrying annoyance or disappointment.
+      - grammar: あまり～ない
+        level: N4
+        note: Expresses mild negation ("not very / not much"), whereas 少しも～ない denies even the slightest degree.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 少し
+        level: N5
+        note: Without も and a negative predicate, 少し simply means "a little / slightly" in affirmative statements.
+        contrast: 少し疲れた (I'm a little tired) vs. 少しも疲れていない (I'm not even a little tired)
+    Notes:
+    SyllabusRef: n4/sukoshi-mo-nai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0007"
+    GrammarPoint: そんなに～ない
+    Level: N4
+    Meaning: not that ~; not as ~ as you might think
+    Formation: そんなに + い-adj-くない / な-adj-じゃない / V-ない
+    Explanation: States that a degree or amount is not as great as expected, imagined, or suggested in conversation ("not that ~", "not so ~"). Because そんなに refers back to a standard already in the listener's mind or the preceding context, it is especially natural when reassuring someone or tempering an assumption. Unlike 全然～ない, it scales the degree down without necessarily denying it altogether.
+    Example1: この 問題[もんだい]は<b>そんなに 難[むずか]しくありません</b>よ。
+    Example1_Translation: This problem isn't that difficult.
+    Example2: 駅[えき]まで 歩[ある]いても、<b>そんなに</b> 時間[じかん]は<b>かかりません</b>。
+    Example2_Translation: Even if you walk to the station, it doesn't take that much time.
+    Example3: 家[いえ]から 会社[かいしゃ]までは<b>そんなに 遠[とお]くない</b>。
+    Example3_Translation: It's not that far from my house to the office.
+    Example4: あの 町[まち]は<b>そんなに 不便[ふべん]じゃない</b>よ。
+    Example4_Translation: That town isn't that inconvenient.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: あまり～ない
+        level: N4
+        note: Neutrally states "not very ~", whereas そんなに～ない pushes back against an assumed or previously mentioned high degree ("not that ~").
+      - grammar: ～ほど～ない
+        level: N4
+        note: Explicitly names the benchmark being compared against ("not as ~ as X"), while そんなに～ない points to an implied standard ("not that ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: こんな・そんな・あんな
+        level: N4
+        note: Pre-noun demonstratives modifying nouns ("this/that kind of ~"), whereas そんなに is an adverb modifying adjectives or verbs ("that much").
+        contrast: そんな問題 (that kind of problem) vs. そんなに難しくない (not that difficult)
+      - grammar: そんなに (affirmative)
+        level: N4
+        note: In affirmative statements or questions, そんなに means "so much / to that extent" rather than toning down a quality.
+        contrast: そんなに遠くない (not that far) vs. そんなに遠いの？ (is it really that far?)
+    Notes:
+    SyllabusRef: n4/sonna-ni-nai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0008"
+    GrammarPoint: ほとんど
+    Level: N4
+    Meaning: almost; mostly; hardly / almost not (with negative)
+    Formation: "ほとんど + V / Adj / ほとんどの + N (negative: ほとんど + V-ない / い-adj-くない / な-adj-じゃない)"
+    Explanation: Indicates a proportion or degree very close to the extreme—nearly 100% ("almost all", "mostly") in affirmative sentences, or nearly 0% ("hardly", "almost not at all") with a negative predicate. It works both as an adverb modifying verbs or adjectives and as a noun with の before another noun (ほとんどの学生). Compared with だいたい ("roughly"), ほとんど implies a much closer approach to all or nothing.
+    Example1: 宿題[しゅくだい]はもう<b>ほとんど</b> 終[お]わりました。
+    Example1_Translation: I have almost finished my homework already.
+    Example2: この 学校[がっこう]では<b>ほとんどの</b> 学生[がくせい]が 電車[でんしゃ]で 通[かよ]っています。
+    Example2_Translation: At this school, almost all of the students commute by train.
+    Example3: 私[わたし]はお 酒[さけ]を<b>ほとんど 飲[の]みません</b>。
+    Example3_Translation: I hardly drink alcohol at all.
+    Example4: 忙[いそが]しくて、 今週[こんしゅう]はテレビを<b>ほとんど 見[み]なかった</b>。
+    Example4_Translation: I was busy, so I hardly watched TV this week.
+    Example5: 旅行[りょこう]の 準備[じゅんび]は<b>ほとんど</b>できたよ。
+    Example5_Translation: The preparations for the trip are almost done.
+    Related_Similar:
+      - grammar: だいたい
+        level: N4
+        note: Means "roughly / generally" (a loose estimate or majority), whereas ほとんど means "almost all" (near 100%) or "hardly" with a negative (near 0%).
+      - grammar: あまり～ない
+        level: N4
+        note: Softens negation to "not very / not much", while ほとんど～ない is stronger ("hardly / almost none").
+      - grammar: めったに～ない
+        level: N3
+        note: Expresses very low frequency ("rarely / seldom"), whereas ほとんど～ない applies to quantity, degree, and completion as well as frequency.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/hotondo
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0009"
+    GrammarPoint: だいたい
+    Level: N4
+    Meaning: roughly; approximately; mostly; generally
+    Formation: だいたい + V / Adj / quantity / だいたいの + N
+    Explanation: Expresses a rough estimate, general outline, or approximate majority ("roughly", "about", "for the most part"). It commonly precedes quantities, times, and verbs of understanding or completion to indicate roughly 70–80% rather than exact precision, and attaches to nouns with の (だいたいの予定). Unlike ほとんど, it is normally used in affirmative statements and does not pair with negative predicates to mean "hardly".
+    Example1: 家[いえ]から 駅[えき]まで 歩[ある]いて<b>だいたい</b> 十五分[じゅうごふん]かかります。
+    Example1_Translation: It takes roughly fifteen minutes on foot from my house to the station.
+    Example2: 先生[せんせい]の 説明[せつめい]は<b>だいたい</b>わかりました。
+    Example2_Translation: I generally understood the teacher's explanation.
+    Example3: 毎日[まいにち]<b>だいたい</b> 七時[しちじ]に 家[いえ]を 出[で]る。
+    Example3_Translation: Every day I leave the house at around seven o'clock.
+    Example4: 旅行[りょこう]の<b>だいたいの</b> 予定[よてい]はもう 決[き]めたよ。
+    Example4_Translation: I've already decided on a rough schedule for the trip.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ほとんど
+        level: N4
+        note: Means "almost all" (near 100%) or "hardly" with a negative, whereas だいたい expresses a looser approximation or general majority ("roughly / mostly").
+      - grammar: ～ぐらい・～くらい
+        level: N5
+        note: Attaches directly after a number or quantity ("about ~"), while だいたい is an adverb placed before quantities, verbs, or nouns.
+      - grammar: たいてい
+        level: N4
+        note: Means "usually / as a rule" for habitual frequency, whereas だいたい also covers approximate numbers, amounts, and rough outlines.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/daitai
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0010"
+    GrammarPoint: ずっと
+    Level: N4
+    Meaning: continuously (the whole time); far more / much more (in comparisons)
+    Formation: "ずっと + V / ずっと + Adj (in comparisons: Aよりずっと～)"
+    Explanation: Has two core meanings at N4. With actions or states, it indicates unbroken continuity over a stretch of time ("the whole time", "nonstop", "ever since"). In comparisons, it emphasizes a wide gap between two items ("much more ~", "far ~"). Context and comparison markers such as より or のほうが make the intended sense immediately clear.
+    Example1: 朝[あさ]から<b>ずっと</b> 雨[あめ]が 降[ふ]っています。
+    Example1_Translation: It has been raining nonstop since morning.
+    Example2: 小学生[しょうがくせい]の 時[とき]から<b>ずっと</b>ピアノを 習[なら]っている。
+    Example2_Translation: I've been taking piano lessons ever since I was in elementary school.
+    Example3: 新幹線[しんかんせん]はバスより<b>ずっと</b> 速[はや]いです。
+    Example3_Translation: The shinkansen is much faster than the bus.
+    Example4: この 部屋[へや]のほうが 前[まえ]の 部屋[へや]より<b>ずっと</b> 広[ひろ]い。
+    Example4_Translation: This room is far more spacious than my previous room.
+    Example5: 日本[にほん]へ 来[き]たいと<b>ずっと</b> 思[おも]っていました。
+    Example5_Translation: I had wanted to come to Japan for a long time.
+    Related_Similar:
+      - grammar: いつも
+        level: N5
+        note: Means "always / habitually" across repeated occasions, whereas ずっと emphasizes unbroken continuity over one stretch of time.
+      - grammar: もっと
+        level: N5
+        note: Means "more" (increasing a degree), whereas ずっと in comparisons highlights a large difference ("much / far more").
+    Related_Opposite:
+      - grammar: しばらく
+        level: N4
+        note: Means "for a short while / for some time", contrasting with the prolonged continuity of ずっと.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/zutto
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review
+
+  - GrammarID: "009_0011"
+    GrammarPoint: Contrastive は
+    Level: N4
+    Meaning: as for ~ (contrasting one item with another)
+    Formation: N + は (replaces が・を; follows に・で・から・まで・と)
+    Explanation: Uses the particle は to set up a contrast between two things—either explicitly within the sentence (Aは～が、Bは～) or implicitly (implying "this one is true, though others may not be"). Contrastive は replaces が and を, while combining after other particles as には, では, からは, and とは. Because of this nuance, attaching は to an object, location, or attribute often hints at an unspoken limitation or reservation.
+    Example1: コーヒー<b>は</b> 飲[の]みますが、お 酒[さけ]<b>は</b> 飲[の]みません。
+    Example1_Translation: I drink coffee, but I don't drink alcohol.
+    Example2: 漢字[かんじ]を 読[よ]むこと<b>は</b>できるけど、 書[か]くこと<b>は</b> 難[むずか]しい。
+    Example2_Translation: I can read kanji, but writing them is difficult.
+    Example3: 大阪[おおさか]<b>には</b> 行[い]ったことがありますが、 沖縄[おきなわ]<b>には</b>まだ 行[い]ったことがありません。
+    Example3_Translation: I have been to Osaka, but I haven't been to Okinawa yet.
+    Example4: 家[いえ]<b>では</b> 勉強[べんきょう]するけど、 図書館[としょかん]<b>では</b>あまり 勉強[べんきょう]しない。
+    Example4_Translation: I study at home, but I don't study much at the library.
+    Example5: この 料理[りょうり]は 味[あじ]<b>は</b>いいです。
+    Example5_Translation: As for the taste of this dish, it's good (implying something else about it isn't).
+    Related_Similar:
+      - grammar: ～が・～けど
+        level: N5
+        note: Connects two contrasting clauses ("but") and frequently pairs with contrastive は to frame explicit A-versus-B comparisons.
+      - grammar: ～のに
+        level: N4
+        note: Expresses an unexpected contrast ("even though"), whereas contrastive は distinguishes two items without necessarily implying surprise.
+    Related_Opposite:
+      - grammar: も
+        level: N5
+        note: Marks similarity or inclusion ("also / too"), contrasting with contrastive は which separates one item from others.
+    Related_LookAlike:
+      - grammar: Topic は
+        level: N5
+        note: Introduces a neutral sentence topic ("as for ~") without implying contrast or exclusion, whereas contrastive は sets the marked element apart from other possibilities.
+        contrast: 私は学生です (I am a student — neutral topic) vs. 肉は食べますが、魚は食べません (I eat meat, but not fish — contrast)
+    Notes:
+    SyllabusRef: n4/contrastive-wa
+    Tags: JLPT::N4 JLPT::N4::ch09 needs_review

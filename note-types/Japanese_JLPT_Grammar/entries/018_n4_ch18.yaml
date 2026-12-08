@@ -1,0 +1,181 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "018_0001"
+    GrammarPoint: Passive form (～れる・～られる)
+    Level: N4
+    Meaning: to be done (passive voice); to have an action done to one
+    Formation: "Group 1 (う-verbs): a-stem + れる (e.g., 書く → 書かれる, 待つ → 待たれる, 買う → 買われる) / Group 2 (る-verbs): stem + られる (e.g., 食べる → 食べられる) / Irregular: する → される, 来（く）る → 来（こ）られる"
+    Explanation: Expresses the passive voice, presenting an action from the perspective of the recipient or affected object rather than the doer. The doer (agent) is typically marked with に (or によって for creators, discoveries, or formal events), and passive verbs conjugate as Group 2 (る-verbs). It is used both for direct actions done to a person and for general statements where the agent is unimportant or unknown.
+    Example1: テストでいい 点[てん]を 取[と]って、 先生[せんせい]に<b>ほめられました</b>。
+    Example1_Translation: I got a good score on the test and was praised by the teacher.
+    Example2: この 本[ほん]は 世界中[せかいじゅう]の 人[ひと]に<b>読[よ]まれています</b>。
+    Example2_Translation: This book is read by people all over the world.
+    Example3: 昨日[きのう]、 友達[ともだち]に 映画[えいが]に<b>誘[さそ]われた</b>。
+    Example3_Translation: Yesterday, I was invited to a movie by my friend.
+    Example4: この 番組[ばんぐみ]は 毎週[まいしゅう] 日曜日[にちようび]の 夜[よる]に<b>放送[ほうそう]されます</b>。
+    Example4_Translation: This program is broadcast every Sunday night.
+    Example5: この 図書館[としょかん]は 十年[じゅうねん] 前[まえ]に<b>建[た]てられた</b>。
+    Example5_Translation: This library was built ten years ago.
+    Related_Similar:
+      - grammar: Indirect passive
+        level: N4
+        note: Uses the same passive conjugation (～れる・～られる), but expresses being indirectly affected or inconvenienced by someone else's action rather than being the direct target.
+      - grammar: ～てもらう
+        level: N4
+        note: Explicitly frames an action as a requested or gratefully received favor, whereas the passive focuses on the recipient's perspective and can describe positive, neutral, or adverse events.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: Potential form
+        level: N4
+        note: Group 2 verbs (～られる) and 来（く）る (来（こ）られる) share the exact same form as the passive; context and particles (に for an agent vs. が for ability) distinguish them.
+        contrast: 魚が食べられる (can eat fish) vs. 猫に魚を食べられる (have the fish eaten by the cat)
+      - grammar: ～れる・～られる (honorific)
+        level: N4
+        note: Uses the identical ～れる・～られる form as a respectful/honorific expression for someone else's action without turning the subject into a passive recipient.
+        contrast: 先生にほめられた (was praised by the teacher) vs. 先生がそう言われた (the teacher [respectfully] said so)
+    Notes:
+    SyllabusRef: n4/passive-form
+    Tags: JLPT::N4 JLPT::N4::ch18 needs_review
+
+  - GrammarID: "018_0002"
+    GrammarPoint: Indirect passive
+    Level: N4
+    Meaning: suffering/adversative passive (to be negatively affected or inconvenienced by someone's action)
+    Formation: "Affected person (は/が) + Agent に + (Possessed object を) + V-passive (～れる・～られる)"
+    Explanation: Uses the same passive verb form (～れる・～られる) as the direct passive, but expresses that the subject was indirectly affected—usually inconvenienced, annoyed, or troubled—by someone else's action or an uncontrollable event. Unlike English passive, Japanese indirect passive works with intransitive verbs (such as 降る, 泣く, or 来る) and with transitive verbs that keep their direct object marked with を (typically something belonging to the speaker). The person or force causing the trouble is marked with に.
+    Example1: 傘[かさ]を 持[も]っていなかったのに、 帰[かえ]りに 雨[あめ]に<b>降[ふ]られました</b>。
+    Example1_Translation: Even though I didn't have an umbrella, I got caught in the rain on my way home.
+    Example2: 込[こ]んでいる 電車[でんしゃ]の 中[なか]で、 隣[となり]の 人[ひと]に 足[あし]を<b>踏[ふ]まれました</b>。
+    Example2_Translation: Inside the crowded train, the person next to me stepped on my foot.
+    Example3: 楽[たの]しみにしていたケーキを 弟[おとうと]に<b>食[た]べられた</b>。
+    Example3_Translation: My younger brother ate the cake I had been looking forward to.
+    Example4: 忙[いそが]しいときに 急[きゅう]にお 客[きゃく]さんに<b>来[こ]られて</b>、 困[こま]りました。
+    Example4_Translation: A guest suddenly came over when I was busy, and I didn't know what to do.
+    Example5: 飛行機[ひこうき]の 中[なか]で、 隣[となり]の 赤[あか]ちゃんにずっと<b>泣[な]かれた</b>。
+    Example5_Translation: On the airplane, the baby next to me cried the whole time.
+    Related_Similar:
+      - grammar: Passive form (～れる・～られる)
+        level: N4
+        note: Uses the same verb form, but the direct passive presents an action aimed directly at the subject without necessarily implying inconvenience.
+      - grammar: ～てしまう
+        level: N4
+        note: Also conveys regret or an unfortunate result, and is often paired with the indirect passive (e.g., 食べられてしまった) to heighten annoyance or misfortune.
+    Related_Opposite:
+      - grammar: ～てもらう
+        level: N4
+        note: Expresses receiving an action favorably as a welcome favor, contrasting with the unwanted or troublesome impact of the indirect passive.
+    Related_LookAlike:
+      - grammar: Potential form
+        level: N4
+        note: For Group 2 verbs and 来（く）る, the passive and potential forms are identical; an agent marked with に and an adverse context identify the indirect passive.
+        contrast: 明日来られる (can come tomorrow) vs. 急に来られて困った (was troubled by someone suddenly coming)
+    Notes:
+    SyllabusRef: n4/indirect-passive
+    Tags: JLPT::N4 JLPT::N4::ch18 needs_review
+
+  - GrammarID: "018_0003"
+    GrammarPoint: Causative form (～せる・～させる)
+    Level: N4
+    Meaning: to make someone do ~; to let someone do ~
+    Formation: "Group 1 (う-verbs): a-stem + せる (e.g., 行く → 行かせる, 待つ → 待たせる, 買う → 買わせる) / Group 2 (る-verbs): stem + させる (e.g., 食べる → 食べさせる) / Irregular: する → させる, 来（く）る → 来（こ）させる"
+    Explanation: Expresses either making/forcing someone to do an action or allowing/letting them do it, depending on context and the relationship between the causer and causee. Causative verbs conjugate as Group 2 (る-verbs). With transitive verbs (which already take an を object), the person made or allowed to act is marked with に. With intransitive verbs, the causee is marked with を when directing or forcing them, and with に when granting permission to act voluntarily.
+    Example1: 母[はは]は 毎日[まいにち]、 弟[おとうと]に 野菜[やさい]を<b>食[た]べさせます</b>。
+    Example1_Translation: My mother makes my younger brother eat vegetables every day.
+    Example2: 両親[りょうしん]は 姉[あね]に 外国[がいこく]へ<b>行[い]かせた</b>。
+    Example2_Translation: My parents let my older sister go abroad.
+    Example3: 遅[おく]れて、 友達[ともだち]を 一時間[いちじかん]も<b>待[ま]たせました</b>。
+    Example3_Translation: I was late and made my friend wait for a whole hour.
+    Example4: 先生[せんせい]は 試験[しけん]の 前[まえ]に、 学生[がくせい]に 毎日[まいにち] 漢字[かんじ]を<b>勉強[べんきょう]させる</b>。
+    Example4_Translation: Before exams, the teacher makes the students study kanji every day.
+    Example5: 社長[しゃちょう]は 急[きゅう]な 会議[かいぎ]のために、 社員[しゃいん]を 会社[かいしゃ]に<b>来[こ]させました</b>。
+    Example5_Translation: The company president made the employees come to the office for an urgent meeting.
+    Related_Similar:
+      - grammar: ～(さ)せてください
+        level: N4
+        note: Combines the causative て-form with ください to politely ask permission to do something ("please let me ~").
+      - grammar: ～てもらう
+        level: N4
+        note: Expresses getting someone to do something as a favor rather than exerting authority or granting permission like the causative.
+    Related_Opposite:
+      - grammar: Causative-passive form
+        level: N4
+        note: Views the same forced-action situation from the perspective of the person made to do the action rather than the person causing it.
+    Related_LookAlike:
+      - grammar: Passive form (～れる・～られる)
+        level: N4
+        note: Uses ～れる・～られる instead of ～せる・～させる and expresses an action done to the subject rather than caused by the subject.
+        contrast: 先生に読まれた (was read by the teacher) vs. 学生に読ませた (made the student read)
+    Notes:
+    SyllabusRef: n4/causative-form
+    Tags: JLPT::N4 JLPT::N4::ch18 needs_review
+
+  - GrammarID: "018_0004"
+    GrammarPoint: ～(さ)せてください
+    Level: N4
+    Meaning: please let me ~; please allow me to ~
+    Formation: "V-causative て-form + ください (Group 1 (う-verbs): a-stem + せて + ください, e.g., 休む → 休ませてください, 使う → 使わせてください / Group 2 (る-verbs): stem + させて + ください / Irregular: する → させてください, 来（く）る → 来（こ）させてください)"
+    Explanation: Combines the causative て-form with ください to politely ask permission to do something or request the listener's consent before acting. Literally meaning "please let me do ~", it sounds humbler and more deferential than ～てもいいですか because it frames the action as something the listener allows. Note that the speaker performs the action; in formal or workplace settings, ～(さ)せていただけませんか is often used for extra politeness.
+    Example1: 具合[ぐあい]が 悪[わる]いので、 今日[きょう]は 会社[かいしゃ]を<b>休[やす]ませてください</b>。
+    Example1_Translation: I'm not feeling well, so please let me take the day off from work today.
+    Example2: 大切[たいせつ]なことなので、もう 少[すこ]し<b>考[かんが]えさせてください</b>。
+    Example2_Translation: Since it's an important matter, please let me think about it a little more.
+    Example3: まず、 私[わたし]の 家族[かぞく]を<b>紹介[しょうかい]させてください</b>。
+    Example3_Translation: First, please let me introduce my family.
+    Example4: すみません、 電話[でんわ]を 少[すこ]し<b>使[つか]わせてください</b>。
+    Example4_Translation: Excuse me, please let me use the phone for a moment.
+    Example5: 将来[しょうらい]のことは 自分[じぶん]で<b>決[き]めさせてください</b>。
+    Example5_Translation: Please let me decide my own future.
+    Related_Similar:
+      - grammar: ～てもいいですか
+        level: N5
+        note: Also asks permission to do something, but ～(さ)せてください sounds humbler when requesting the listener's consent.
+      - grammar: ～(さ)せていただけませんか
+        level: N3
+        note: A more formal and polite way to ask permission using the humble verb いただく instead of ください.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てください
+        level: N5
+        note: Asks the listener to perform the action, whereas ～(さ)せてください asks the listener to allow the speaker to perform the action.
+        contrast: 少し休んでください (please rest a little [you rest]) vs. 少し休ませてください (please let me rest a little [I rest])
+    Notes:
+    SyllabusRef: n4/sasete-kudasai
+    Tags: JLPT::N4 JLPT::N4::ch18 needs_review
+
+  - GrammarID: "018_0005"
+    GrammarPoint: Causative-passive form
+    Level: N4
+    Meaning: to be made to do ~; to be forced to do ~
+    Formation: "Group 1 (う-verbs): a-stem + せられる or shortened a-stem + される (except す-ending verbs like 話す, which only take せられる: 話させられる) / Group 2 (る-verbs): stem + させられる / Irregular: する → させられる, 来（く）る → 来（こ）させられる"
+    Explanation: Combines the causative and passive forms to express that the subject was made or forced to do something against their will, typically carrying a nuance of reluctance or annoyance. The person who forced the action is marked with に, and causative-passive verbs conjugate as Group 2 (る-verbs). For Group 1 verbs not ending in す, the shortened form (～される, such as 待たされる or 飲まされる) is much more common in everyday speech than the full form (～せられる), whereas す-ending verbs, Group 2 verbs, and irregular verbs do not shorten.
+    Example1: 病院[びょういん]で 二時間[にじかん]も<b>待[ま]たされました</b>。
+    Example1_Translation: I was made to wait for two whole hours at the hospital.
+    Example2: 子供[こども]のころ、 嫌[きら]いな 野菜[やさい]を 毎日[まいにち]<b>食[た]べさせられた</b>。
+    Example2_Translation: When I was a child, I was made to eat vegetables I hated every day.
+    Example3: パーティーで、 先輩[せんぱい]にお 酒[さけ]をたくさん<b>飲[の]まされた</b>。
+    Example3_Translation: At the party, my senior made me drink a lot of alcohol.
+    Example4: みんなの 前[まえ]で、 先生[せんせい]に 日本語[にほんご]で<b>話[はな]させられました</b>。
+    Example4_Translation: The teacher made me speak in Japanese in front of everyone.
+    Example5: 試合[しあい]の 前[まえ]なので、 暗[くら]くなるまで<b>練習[れんしゅう]させられました</b>。
+    Example5_Translation: Because a match is coming up, I was made to practice until it got dark.
+    Related_Similar:
+      - grammar: Passive form (～れる・～られる)
+        level: N4
+        note: Expresses having someone else's action done to you, whereas causative-passive means you yourself were forced to perform the action.
+      - grammar: Indirect passive
+        level: N4
+        note: Also conveys reluctance or annoyance, but describes suffering from someone else's action rather than being forced to act yourself.
+    Related_Opposite:
+      - grammar: Causative form (～せる・～させる)
+        level: N4
+        note: Views the same situation from the perspective of the person forcing or allowing the action rather than the person made to do it.
+    Related_LookAlike:
+      - grammar: Causative form (～せる・～させる)
+        level: N4
+        note: Especially with shortened Group 1 forms (待たせる vs. 待たされる), a single syllable distinguishes making someone act from being made to act.
+        contrast: 友達を待たせた (made my friend wait) vs. 友達に待たされた (was made to wait by my friend)
+    Notes:
+    SyllabusRef: n4/causative-passive
+    Tags: JLPT::N4 JLPT::N4::ch18 needs_review

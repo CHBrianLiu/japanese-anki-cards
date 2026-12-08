@@ -1,0 +1,181 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "002_0001"
+    GrammarPoint: ～こと (nominalizer)
+    Level: N4
+    Meaning: nominalizer turning a verb phrase or clause into a noun (doing ~; to ~; that ~)
+    Formation: V-plain + こと / い-adj + こと / な-adj + な + こと
+    Explanation: Turns a verb phrase or clause into a noun phrase so it can serve as the subject, object, or predicate of a sentence. Compared with the nominalizer の, ～こと feels slightly more abstract or formal and is required before です/だ in equational sentences (such as 趣味は～ことです) as well as with speech verbs like 伝える and 話す.
+    Example1: 私[わたし]の 趣味[しゅみ]は 外国[がいこく]の 料理[りょうり]を<b>作[つく]ること</b>です。
+    Example1_Translation: My hobby is making foreign dishes.
+    Example2: このテストが<b>難[むずか]しいこと</b>は 最初[さいしょ]からわかっていた。
+    Example2_Translation: I knew from the start that this test is difficult.
+    Example3: 田中[たなか]さんが 今日[きょう]<b>休[やす]むこと</b>を 先生[せんせい]に 伝[つた]えました。
+    Example3_Translation: I informed the teacher that Tanaka-san is taking the day off today.
+    Example4: 彼[かれ]が 昨日[きのう]<b>来[こ]なかったこと</b>を 今[いま] 知[し]った。
+    Example4_Translation: I only just found out that he didn't come yesterday.
+    Example5: 山田[やまだ]さんが<b>親切[しんせつ]なこと</b>はみんな 知[し]っています。
+    Example5_Translation: Everyone knows that Yamada-san is kind.
+    Related_Similar:
+      - grammar: ～の (nominalizer)
+        level: N5
+        note: Also nominalizes verbs and clauses, but feels more concrete and conversational; ～の is required with perception verbs like 見る and 聞く, whereas ～こと is required before だ/です and with speech verbs like 伝える.
+      - grammar: ～ということ
+        level: N4
+        note: Wraps a full proposition or conclusion with という before こと ("the fact that ~; it means that ~"), whereas plain ～こと directly nominalizes an action or state.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～たことがある
+        level: N5
+        note: Pairs V-た + こと with ある to express past experience ("have done ~ before") rather than general clause nominalization.
+        contrast: 泳ぐことが好きだ (I like swimming) vs. ここで泳いだことがある (I have swum here before)
+      - grammar: ～ことがある (occasional action)
+        level: N4
+        note: Pairs V-dict/V-ない + こと with ある to say that something happens occasionally ("sometimes ~").
+        contrast: 朝ごはんを食べないことはよくない (not eating breakfast is bad) vs. 朝ごはんを食べないことがある (there are times when I don't eat breakfast)
+      - grammar: ～ことにする
+        level: N4
+        note: Combines V-dict/V-ない + こと with にする to express making a personal decision to do or not do something.
+        contrast: 毎日走ることは大切だ (running every day is important) vs. 毎日走ることにした (I decided to run every day)
+    Notes:
+    SyllabusRef: n4/koto-nominalizer
+    Tags: JLPT::N4 JLPT::N4::ch02 needs_review
+
+  - GrammarID: "002_0002"
+    GrammarPoint: ～のは～です
+    Level: N4
+    Meaning: it is ~ that ...; the one/thing that ... is ~ (cleft sentence for emphasis)
+    Formation: V-plain / い-adj / な-adj + な + のは + [focus] + です・だ
+    Explanation: Nominalizes a clause with の and marks it as the topic with は so that the key piece of information—such as a person, time, place, or item—appears at the end before です/だ for emphasis. It works like English cleft sentences ("It was last spring that I came to Japan" or "The one who was late is Sato-san"). Particles like が and を on the focused noun are dropped, and な must be inserted after a な-adjective before のは.
+    Example1: 私[わたし]が 日本[にほん]に<b>来[き]たのは</b> 去年[きょねん]の 春[はる]<b>です</b>。
+    Example1_Translation: It was last spring that I came to Japan.
+    Example2: 昨日[きのう]の 会議[かいぎ]に<b>遅[おく]れたのは</b> 佐藤[さとう]さん<b>です</b>。
+    Example2_Translation: The one who was late for yesterday's meeting is Sato-san.
+    Example3: この 近[ちか]くで 一番[いちばん]<b>安[やす]いのは</b>あのスーパー<b>だ</b>。
+    Example3_Translation: The cheapest one around here is that supermarket.
+    Example4: この 町[まち]で<b>有名[ゆうめい]なのは</b> 古[ふる]いお 寺[てら]<b>です</b>。
+    Example4_Translation: What this town is famous for is its old temple.
+    Example5: 今[いま]<b>探[さが]しているのは</b> 駅[えき]の 近[ちか]くのアパート<b>だ</b>。
+    Example5_Translation: What I am looking for right now is an apartment near the station.
+    Related_Similar:
+      - grammar: ～こと (nominalizer)
+        level: N4
+        note: Also turns clauses into nouns, but cleft sentences that spotlight a specific person, time, place, or item use ～のは～です rather than ～ことは～です.
+      - grammar: ～のです・～んです
+        level: N4
+        note: Gives an explanation or background for a whole sentence at the end, whereas ～のは～です splits the sentence to emphasize one specific element.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のは + Adj (topic of evaluation)
+        level: N5
+        note: Marks a nominalized action as the topic followed by an adjective evaluation rather than spotlighting a focused noun with です/だ.
+        contrast: 食べるのは楽しい (eating is fun) vs. 食べたのは田中さんです (the one who ate it is Tanaka-san)
+    Notes:
+    SyllabusRef: n4/no-wa-desu
+    Tags: JLPT::N4 JLPT::N4::ch02 needs_review
+
+  - GrammarID: "002_0003"
+    GrammarPoint: ～という
+    Level: N4
+    Meaning: called ~; named ~
+    Formation: N1 + という + N2
+    Explanation: Links a specific name or label (N1) to a general category noun (N2) to introduce or identify a person, place, dish, or thing ("an N2 called N1"). It is commonly used when mentioning a proper noun or unfamiliar term that the listener may not recognize yet, and pairs with 何（なん） in questions like 何という名前ですか ("What is its name?"). In casual speech, という often contracts to って.
+    Example1: さっき、 山田[やまだ]<b>という</b> 人[ひと]から 電話[でんわ]がありました。
+    Example1_Translation: Earlier, there was a phone call from someone named Yamada.
+    Example2: 駅[えき]の 前[まえ]に「さくら」<b>という</b> 喫茶店[きっさてん]ができた。
+    Example2_Translation: A coffee shop called "Sakura" opened in front of the station.
+    Example3: 日本[にほん]の「おでん」<b>という</b> 料理[りょうり]を 食[た]べたことがありますか。
+    Example3_Translation: Have you ever eaten a Japanese dish called oden?
+    Example4: 今[いま]、「こころ」<b>という</b> 小説[しょうせつ]を 読[よ]んでいる。
+    Example4_Translation: Right now, I am reading a novel called "Kokoro."
+    Example5: あの 白[しろ]い 花[はな]は 何[なん]<b>という</b> 名前[なまえ]ですか。
+    Example5_Translation: What is the name of that white flower?
+    Related_Similar:
+      - grammar: ～って (naming)
+        level: N4
+        note: Casual spoken contraction of ～という (e.g., 山田って人), used in everyday conversation.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ということ
+        level: N4
+        note: Follows a full plain-form clause to nominalize a fact or conclusion ("the fact that ~; it means that ~") rather than naming a noun.
+        contrast: 田中という人 (a person named Tanaka) vs. 田中さんが来るということ (the fact that Tanaka-san is coming)
+      - grammar: ～という意味・どういう意味
+        level: N4
+        note: Pairs ～という specifically with 意味（いみ） to define or ask about the meaning of a word, sign, or expression.
+        contrast: 「さくら」という店 (a shop called "Sakura") vs. 「禁煙」は吸ってはいけないという意味だ ("kin'en" means no smoking)
+      - grammar: ～と言う
+        level: N5
+        note: Uses 言う as a main verb meaning "to say ~" rather than modifying a following noun as an identifying label.
+        contrast: 鈴木という学生 (a student named Suzuki) vs. 鈴木さんが行くと言う (Suzuki-san says they will go)
+    Notes:
+    SyllabusRef: n4/to-iu-name
+    Tags: JLPT::N4 JLPT::N4::ch02 needs_review
+
+  - GrammarID: "002_0004"
+    GrammarPoint: ～という意味・どういう意味
+    Level: N4
+    Meaning: to mean ~; meaning that ~; what does ~ mean?
+    Formation: Plain clause / Phrase + という意味（だ・です） / N + は・が + どういう意味（ですか・か）
+    Explanation: Explains or asks about the meaning of a word, kanji, sign, or remark. Use ～という意味だ・です to define or paraphrase what something means, and どういう意味ですか (or embedded どういう意味か) to ask what something means. Quoted words or phrases are often placed in Japanese quotation marks 「…」 before という意味.
+    Example1: この 漢字[かんじ]は<b>どういう 意味[いみ]</b>ですか。
+    Example1_Translation: What does this kanji mean?
+    Example2: 「 禁煙[きんえん]」はたばこを 吸[す]ってはいけない<b>という 意味[いみ]</b>です。
+    Example2_Translation: "\"Kin'en\" means you must not smoke."
+    Example3: 「 結構[けっこう]です」は、ここでは「いりません」<b>という 意味[いみ]</b>だ。
+    Example3_Translation: "Here, \"kekkou desu\" means \"No, thank you.\""
+    Example4: 彼[かれ]のメールが<b>どういう 意味[いみ]</b>か、よくわからなかった。
+    Example4_Translation: I didn't quite understand what his email meant.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ということ
+        level: N4
+        note: Summarizes or paraphrases a broader conclusion or implication ("that means ~"), whereas ～という意味 specifically defines the meaning of a word, sign, or statement.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～という
+        level: N4
+        note: Introduces the name or label of a person, place, or thing ("called ~") rather than explaining its meaning.
+        contrast: 「さくら」という店 (a shop called "Sakura") vs. 「禁煙」はたばこを吸ってはいけないという意味です ("kin'en" means no smoking)
+    Notes:
+    SyllabusRef: n4/to-iu-imi
+    Tags: JLPT::N4 JLPT::N4::ch02 needs_review
+
+  - GrammarID: "002_0005"
+    GrammarPoint: ～ということ
+    Level: N4
+    Meaning: the fact that ~; that ~; it means that ~
+    Formation: V-plain / い-adj / な-adj + だ / N + だ + ということ
+    Explanation: Nominalizes a complete statement, piece of information, or conclusion as an abstract fact ("the fact that ~"). At the end of a sentence (～ということです・だ) or as a topic (～ということは), it paraphrases or draws a logical conclusion ("that means ~"), and it can also report hearsay. Unlike plain ～こと, nouns and な-adjectives take だ before ということ (e.g., 医者だということ, 危険だということ).
+    Example1: じゃあ、この 場所[ばしょ]は 危険[きけん]<b>だということ</b>ですね。
+    Example1_Translation: So that means this place is dangerous, right?
+    Example2: 彼[かれ]が 医者[いしゃ]<b>だということ</b>を 全然[ぜんぜん] 知[し]らなかった。
+    Example2_Translation: I didn't know at all that he was a doctor.
+    Example3: 電気[でんき]がついている<b>ということは</b>、もう 帰[かえ]ってきたんだね。
+    Example3_Translation: The fact that the light is on means they've already come home, right?
+    Example4: 予約[よやく]がいっぱいなので、 今日[きょう]は 入[はい]れない<b>ということ</b>です。
+    Example4_Translation: Since the reservations are full, that means we can't get in today.
+    Example5: 駅[えき]から 遠[とお]い<b>ということは</b>、 毎日[まいにち] 歩[ある]くのが 大変[たいへん]ですね。
+    Example5_Translation: The fact that it's far from the station means walking every day is tough, doesn't it?
+    Related_Similar:
+      - grammar: ～こと (nominalizer)
+        level: N4
+        note: Directly nominalizes an action or state, whereas ～ということ frames a full proposition, news item, or logical conclusion ("the fact that ~; it means that ~").
+      - grammar: ～という意味・どういう意味
+        level: N4
+        note: Specifically defines the meaning of a word, sign, or expression, whereas ～ということ summarizes a broader fact, implication, or conclusion.
+      - grammar: ～とのことだ
+        level: N3
+        note: Formal written or polite hearsay equivalent of sentence-final ～ということだ, often used in announcements and business messages.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～という
+        level: N4
+        note: Attaches to a noun to give its name or label ("called ~") rather than nominalizing a full clause with こと.
+        contrast: さくらという花 (a flower called sakura) vs. 明日休みだということ (the fact that tomorrow is a day off)
+    Notes:
+    SyllabusRef: n4/to-iu-koto
+    Tags: JLPT::N4 JLPT::N4::ch02 needs_review

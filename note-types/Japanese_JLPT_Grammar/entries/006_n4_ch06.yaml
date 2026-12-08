@@ -1,0 +1,332 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "006_0001"
+    GrammarPoint: ～ていた
+    Level: N4
+    Meaning: was doing ~; had been in a state of ~; used to ~
+    Formation: V-て + いた / いました
+    Explanation: Past tense of ～ている, describing an action that was in progress at a past point in time, a resulting state that held in the past, or a repeated past habit ("used to ~"). In casual speech, the い is often dropped to form ～てた (for example, 食べてた). Context or time expressions clarify whether a sentence describes an ongoing past action, a past state, or a past habit.
+    Example1: 昨日[きのう]の 夜[よる]、 電話[でんわ]が 鳴[な]った 時[とき]、 宿題[しゅくだい]を<b>していました</b>。
+    Example1_Translation: Last night, when the phone rang, I was doing my homework.
+    Example2: 子[こ]どもの 時[とき]、よくこの 公園[こうえん]で<b>遊[あそ]んでいた</b>。
+    Example2_Translation: When I was a child, I often used to play in this park.
+    Example3: 家[いえ]に 帰[かえ]った 時[とき]、 部屋[へや]の 電気[でんき]が<b>ついていました</b>。
+    Example3_Translation: When I got home, the room light was on.
+    Example4: 去年[きょねん]まで、 兄[あに]は 大阪[おおさか]に<b>住[す]んでいた</b>。
+    Example4_Translation: Until last year, my older brother was living in Osaka.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ている
+        level: N5
+        note: Non-past counterpart describing a current ongoing action, present resulting state, or current habit.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てある
+        level: N4
+        note: In its past form (～てあった), describes a past state resulting from someone's deliberate preparation with transitive verbs, whereas ～ていた states a past ongoing action or state without implying deliberate preparation.
+        contrast: 窓が開いていた (the window was open) vs. 窓が開けてあった (the window had been left open on purpose)
+      - grammar: ～た
+        level: N5
+        note: Expresses a completed past event as a whole rather than an action in progress or a state that continued in the past.
+        contrast: 本を読んだ (I read a book) vs. 本を読んでいた (I was reading a book)
+    Notes:
+    SyllabusRef: n4/te-ita
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0002"
+    GrammarPoint: ～ところです
+    Level: N4
+    Meaning: about to ~; in the middle of ~; just finished ~
+    Formation: V-dict + ところです / V-ている + ところです / V-た + ところです
+    Explanation: Expresses the exact stage of an action relative to the moment of speaking (or another reference point). V-dict + ところです means "about to ~" (often with これから or ちょうど), V-ている + ところです means "right in the middle of ~" (often with 今), and V-た + ところです means "just finished ~" (often with たった今). The plain form is ～ところだ, and the construction is neutral and common in everyday conversation.
+    Example1: これから 昼[ひる]ごはんを<b>食[た]べるところです</b>。
+    Example1_Translation: I am just about to eat lunch.
+    Example2: 今[いま]、 先生[せんせい]にメールを<b>書[か]いているところです</b>。
+    Example2_Translation: I am right in the middle of writing an email to my teacher.
+    Example3: たった 今[いま]、 駅[えき]に<b>着[つ]いたところです</b>。
+    Example3_Translation: I have just arrived at the station this very moment.
+    Example4: ちょうど 家[いえ]を<b>出[で]るところだ</b>から、あとで 電話[でんわ]するね。
+    Example4_Translation: I'm just about to leave the house, so I'll call you later.
+    Example5: 今[いま]、 宿題[しゅくだい]が<b>終[お]わったところだ</b>。
+    Example5_Translation: I have just finished my homework right this moment.
+    Related_Similar:
+      - grammar: ～たばかりです
+        level: N4
+        note: Expresses that an action feels recent to the speaker (even days or months later), whereas ～たところです refers objectively to an action completed moments ago.
+      - grammar: ～最中に
+        level: N3
+        note: Emphasizes being right at the peak of an ongoing action when an interruption occurs; more dramatic and slightly more formal than ～ているところです.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ところ (place)
+        level: N5
+        note: The basic noun ところ meaning a physical place or point, rather than marking an action's stage in time.
+        contrast: 静かなところ (a quiet place) vs. 今食べるところ (about to eat right now)
+    Notes:
+    SyllabusRef: n4/tokoro-da
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0003"
+    GrammarPoint: ～たばかりです
+    Level: N4
+    Meaning: just did ~ (subjectively recent)
+    Formation: "V-た + ばかりです / ばかりだ (modifier: V-た + ばかりの + N)"
+    Explanation: Indicates that an action was completed only a short time ago from the speaker's subjective perspective. Unlike ～たところです, which is limited to moments ago, ～たばかりです can refer to weeks, months, or even years ago as long as the event still feels fresh (such as moving to a new town or starting a job). Before a noun it takes の (V-た + ばかりの + N), and in casual speech it is often pronounced ～たばっかり.
+    Example1: 先月[せんげつ]、この 町[まち]に<b>引[ひ]っ 越[こ]してきたばかりです</b>。
+    Example1_Translation: I just moved to this town last month.
+    Example2: さっき 昼[ひる]ごはんを<b>食[た]べたばかりです</b>から、おなかがいっぱいです。
+    Example2_Translation: I ate lunch just a little while ago, so I'm full.
+    Example3: これは 昨日[きのう]<b>買[か]ったばかりの</b> 靴[くつ]です。
+    Example3_Translation: These are shoes that I just bought yesterday.
+    Example4: 日本語[にほんご]の 勉強[べんきょう]を<b>始[はじ]めたばかりだ</b>から、まだあまり 話[はな]せない。
+    Example4_Translation: I just started studying Japanese, so I can't speak much yet.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ところです
+        level: N4
+        note: With V-た (～たところです), indicates an action finished just moments ago objectively, whereas ～たばかりです reflects the speaker's subjective feeling of recency.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ばかり
+        level: N4
+        note: Attaches to nouns or V-て (～てばかりいる) to mean "only ~" or "nothing but ~", whereas V-た + ばかり means "just did ~".
+        contrast: 漫画ばかり読む (reads nothing but manga) vs. 今起きたばかりだ (just woke up)
+    Notes:
+    SyllabusRef: n4/ta-bakari
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0004"
+    GrammarPoint: ～ことがある (occasional action)
+    Level: N4
+    Meaning: sometimes ~; occasionally ~; there are times when ~
+    Formation: V-dict + ことがある / ことがあります / V-ない + ことがある / ことがあります
+    Explanation: Expresses that an action or situation happens occasionally ("sometimes ~" or "there are times when ~"). Unlike V-た + ことがある, which describes past life experience, this pattern uses the non-past dictionary form (V-dict) or negative form (V-ない) and frequently pairs with adverbs such as 時々 or たまに. Using V-ない + ことがある expresses that there are times when something does not happen.
+    Example1: 忙[いそが]しい 時[とき]は、 会社[かいしゃ]で 晩[ばん]ごはんを<b>食[た]べることがあります</b>。
+    Example1_Translation: When I'm busy, I sometimes eat dinner at the office.
+    Example2: 日曜日[にちようび]は、どこにも<b>出[で]かけないことがあります</b>。
+    Example2_Translation: On Sundays, there are times when I don't go out anywhere.
+    Example3: この 辺[あた]りは、 春[はる]でも 雪[ゆき]が<b>降[ふ]ることがある</b>。
+    Example3_Translation: Around here, it sometimes snows even in spring.
+    Example4: 寝[ね]る 前[まえ]にコーヒーを 飲[の]むと、なかなか<b>眠[ねむ]れないことがある</b>。
+    Example4_Translation: When I drink coffee before bed, there are times when I just can't fall asleep.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～たことがある
+        level: N5
+        note: Uses the past form V-た to express past life experience ("have done ~ before"), whereas V-dict / V-ない + ことがある expresses occasional occurrence.
+        contrast: 日本に行ったことがある (I have been to Japan) vs. 日本に行くことがある (I sometimes go to Japan)
+    Notes:
+    SyllabusRef: n4/koto-ga-aru-occasional
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0005"
+    GrammarPoint: ～中
+    Level: N4
+    Meaning: in the middle of ~; during ~; currently ~ing
+    Formation: N (action / event) + 中（ちゅう） / N + 中（ちゅう）に / N + 中（ちゅう）は
+    Explanation: Attaches directly to action or event nouns (especially する-verb nouns such as 会議, 授業, 食事, 仕事) to show that the activity is currently in progress or that something happens during it. It is common both in everyday speech and on signs or notices (such as 準備中 and 営業中). Note that when 中 follows a period or place to mean "throughout ~" or "all over ~" (for example, 一日中 or 世界中), it is read じゅう rather than ちゅう.
+    Example1: 田中[たなか]さんは 今[いま]、 会議[かいぎ]<b>中[ちゅう]です</b>。
+    Example1_Translation: Tanaka-san is in the middle of a meeting right now.
+    Example2: 授業[じゅぎょう]<b>中[ちゅう]は</b> 携帯[けいたい]を 使[つか]わないでください。
+    Example2_Translation: Please do not use your mobile phone during class.
+    Example3: 食事[しょくじ]<b>中[ちゅう]に</b> 友達[ともだち]から 電話[でんわ]がかかってきました。
+    Example3_Translation: I got a phone call from a friend in the middle of my meal.
+    Example4: 父[ちち]は 今[いま]、 仕事[しごと]<b>中[ちゅう]だ</b>から 話[はな]せないよ。
+    Example4_Translation: My father is in the middle of work right now, so he can't talk.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～間
+        level: N4
+        note: Marks an entire period during which another state or action continues; requires の after a noun (N の間), whereas ～中（ちゅう） attaches directly to action nouns.
+      - grammar: ～間に
+        level: N4
+        note: Marks a period within which a shorter event happens (similar to ～中に), and can also attach to verb and adjective clauses, whereas ～中（ちゅう） attaches only to nouns.
+      - grammar: ～最中に
+        level: N3
+        note: Emphasizes being right at the height of an ongoing action when an unexpected interruption occurs, and attaches to both V-ている and N + の.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～中（じゅう）
+        level: N4
+        note: Uses the same kanji 中 read じゅう to mean "throughout ~" or "all over ~" (for time spans or places) rather than "in the middle of an activity".
+        contrast: 仕事中（しごとちゅう） (in the middle of work) vs. 一日中（いちにちじゅう） (all day long)
+    Notes:
+    SyllabusRef: n4/chuu
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0006"
+    GrammarPoint: ～間
+    Level: N4
+    Meaning: while ~; during the whole time ~
+    Formation: V-ている / V-dict (stative) / V-ない + 間 / い-adj + 間 / な-adj + な + 間 / N + の + 間
+    Explanation: Indicates that a continuous action or state in the main clause lasts for the entire duration of the time span in the ～間 clause ("the whole time while ~"). Unlike ～間に, which marks a brief or completed event occurring at some point within the period, ～間 (without に, often followed by は) pairs with a continuous state or ongoing action (such as ～ている or ずっと) in the main clause. Neutral in register and widely used in both speech and writing.
+    Example1: 赤[あか]ちゃんが<b>寝[ね]ている 間[あいだ]</b>、ずっと 本[ほん]を 読[よ]んでいました。
+    Example1_Translation: The whole time the baby was sleeping, I was reading a book.
+    Example2: 夏休[なつやす]み<b>の 間[あいだ]</b>、ずっとアルバイトをしていました。
+    Example2_Translation: I worked a part-time job throughout the entire summer vacation.
+    Example3: 母[はは]が 料理[りょうり]を<b>している 間[あいだ]は</b>、テレビを 見[み]ていた。
+    Example3_Translation: The whole time my mother was cooking, I was watching TV.
+    Example4: 外[そと]が<b>明[あか]るい 間[あいだ]は</b>、ずっと 公園[こうえん]で 遊[あそ]んでいた。
+    Example4_Translation: The whole time it was light outside, we were playing in the park.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～中
+        level: N4
+        note: Attaches directly to action nouns (N + 中（ちゅう）) without の to express being in the middle of an activity, whereas ～間 requires N + の + 間 and also takes verb and adjective clauses.
+      - grammar: ～ながら
+        level: N4
+        note: Expresses two actions performed simultaneously by the same person, whereas ～間 can have different subjects in each clause and focuses on overlapping duration.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～間に
+        level: N4
+        note: Adds に to indicate that a shorter or one-time event happens at some point within the time span, whereas ～間 (without に) means the main action continues for the entire duration.
+        contrast: 寝ている間、本を読んでいた (read the whole time they slept) vs. 寝ている間に、本を読んだ (read at some point while they slept)
+    Notes:
+    SyllabusRef: n4/aida
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0007"
+    GrammarPoint: ～間に
+    Level: N4
+    Meaning: while ~; during ~ (at some point within a period)
+    Formation: V-ている / V-dict (stative) / V-ない + 間に / い-adj + 間に / な-adj + な + 間に / N + の + 間に
+    Explanation: Indicates that a shorter, punctual, or completed event occurs at some point within the duration of the ～間に clause ("while ~" or "during ~"). Unlike ～間 (without に), where the main clause continues for the entire time span, ～間に pairs with an event or change that starts and finishes inside that window. It is neutral in register and commonly used in both everyday conversation and narrative writing.
+    Example1: シャワーを<b>浴[あ]びている 間[あいだ]に</b>、 電話[でんわ]が 鳴[な]りました。
+    Example1_Translation: While I was taking a shower, the phone rang.
+    Example2: 昼休[ひるやす]み<b>の 間[あいだ]に</b>、 銀行[ぎんこう]へ 行[い]ってきました。
+    Example2_Translation: I went to the bank and back during my lunch break.
+    Example3: 電車[でんしゃ]で<b>寝[ね]ている 間[あいだ]に</b>、 降[お]りる 駅[えき]を 過[す]ぎてしまった。
+    Example3_Translation: While I was sleeping on the train, I rode past my stop.
+    Example4: みんなが<b>いない 間[あいだ]に</b>、 部屋[へや]を 掃除[そうじ]した。
+    Example4_Translation: While everyone was away, I cleaned the room.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～うちに・～ないうちに
+        level: N3
+        note: Adds a nuance of taking advantage of a temporary condition before it changes, or an unintended change occurring gradually during that time.
+      - grammar: ～中
+        level: N4
+        note: With に (N + 中（ちゅう）に), similarly marks an event occurring during an activity, but attaches only directly to action nouns.
+      - grammar: ～最中に
+        level: N3
+        note: Emphasizes an unexpected interruption happening at the very height of an ongoing action.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～間
+        level: N4
+        note: Without に, means the main action or state continues for the entire duration of the clause rather than happening at one point within it.
+        contrast: 昼休みの間、ずっと寝ていた (slept the whole lunch break) vs. 昼休みの間に、銀行へ行った (went to the bank during the lunch break)
+    Notes:
+    SyllabusRef: n4/aida-ni
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0008"
+    GrammarPoint: ～ながら
+    Level: N4
+    Meaning: while doing ~ (two simultaneous actions by the same person)
+    Formation: V1-ます-stem + ながら + V2
+    Explanation: Expresses two actions performed simultaneously by the same person ("doing V2 while doing V1"). The main, primary action always comes second (V2), while the accompanying or background action attaches to ～ながら (V1). Both verbs must share the same subject, and V1 must be a continuous action verb rather than an instantaneous one.
+    Example1: 毎朝[まいあさ]、 音楽[おんがく]を<b>聞[き]きながら</b> 朝[あさ]ごはんを 食[た]べます。
+    Example1_Translation: Every morning, I eat breakfast while listening to music.
+    Example2: スマホを<b>見[み]ながら</b> 歩[ある]くのは 危[あぶ]ないですよ。
+    Example2_Translation: Walking while looking at your smartphone is dangerous.
+    Example3: 友達[ともだち]とコーヒーを<b>飲[の]みながら</b>、 旅行[りょこう]の 計画[けいかく]を 話[はな]した。
+    Example3_Translation: While drinking coffee with my friend, we talked about our travel plans.
+    Example4: アルバイトを<b>しながら</b>、 大学[だいがく]に 通[かよ]っています。
+    Example4_Translation: I am attending university while working a part-time job.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～間
+        level: N4
+        note: Focuses on an overlapping span of time and allows different subjects in each clause, whereas ～ながら requires the same subject performing both actions simultaneously.
+      - grammar: ～つつ
+        level: N2
+        note: Formal written equivalent of ～ながら for simultaneous actions (V-ます-stem + つつ).
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ながらも
+        level: N3
+        note: Adds も to express a concession ("even though ~; although ~") and can attach to adjectives and nouns as well as verb stems.
+        contrast: 音楽を聞きながら勉強する (study while listening to music) vs. 狭いながらも楽しい家 (a happy home even though it's small)
+    Notes:
+    SyllabusRef: n4/nagara
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0009"
+    GrammarPoint: ～後で
+    Level: N4
+    Meaning: after ~; after doing ~
+    Formation: V-た + 後（あと）で / N + の + 後（あと）で
+    Explanation: Indicates that the action in the main clause takes place after the action or event in the ～後で clause ("after doing ~" or "after ~"). Verbs always take the past plain form (V-た) even when referring to future events, and nouns connect with の (N + の後で). Compared with ～てから, ～後で simply states chronological order without necessarily implying that the first action is a prerequisite for the second.
+    Example1: 仕事[しごと]が<b>終[お]わった 後[あと]で</b>、 映画[えいが]を 見[み]に 行[い]きませんか。
+    Example1_Translation: After work finishes, won't you go see a movie with me?
+    Example2: 授業[じゅぎょう]<b>の 後[あと]で</b>、 友達[ともだち]と 図書館[としょかん]へ 行[い]きました。
+    Example2_Translation: After class, I went to the library with my friend.
+    Example3: 晩[ばん]ごはんを<b>食[た]べた 後[あと]で</b>、 公園[こうえん]を 散歩[さんぽ]しよう。
+    Example3_Translation: Let's take a walk in the park after we eat dinner.
+    Example4: テスト<b>の 後[あと]で</b>、みんなでカラオケに 行[い]くつもりだ。
+    Example4_Translation: After the test, we plan to go to karaoke together.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てから
+        level: N5
+        note: Also means "after doing ~", but emphasizes that the first action is a step or prerequisite leading into the next, and takes only V-て (not nouns).
+    Related_Opposite:
+      - grammar: ～前に
+        level: N5
+        note: Expresses the opposite chronological order ("before ~") and uses V-dict (non-past) rather than V-た.
+    Related_LookAlike:
+      - grammar: 後（あと）で (later)
+        level: N5
+        note: Used on its own as an adverb meaning "later" without a preceding V-た or N の clause.
+        contrast: 後で連絡します (I'll contact you later) vs. 食事の後で連絡します (I'll contact you after the meal)
+    Notes:
+    SyllabusRef: n4/ato-de
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review
+
+  - GrammarID: "006_0010"
+    GrammarPoint: ～までに
+    Level: N4
+    Meaning: by ~ (deadline); no later than ~
+    Formation: N (time / event) + までに / V-dict + までに
+    Explanation: Sets a deadline by which an action must be completed ("by ~" or "no later than ~"). Unlike ～まで (without に), which marks the end point of a continuous action or state, ～までに pairs with punctual or completed actions such as submitting, returning, arriving, or finishing. It attaches to time or event nouns (五時までに, 来週までに) as well as dictionary-form verbs (来るまでに, 帰るまでに).
+    Example1: この 本[ほん]は 来週[らいしゅう]の 金曜日[きんようび]<b>までに</b> 返[かえ]してください。
+    Example1_Translation: Please return this book by next Friday.
+    Example2: 電車[でんしゃ]が<b>来[く]るまでに</b>、 切符[きっぷ]を 買[か]いましょう。
+    Example2_Translation: Let's buy our tickets by the time the train arrives.
+    Example3: 夕方[ゆうがた]の 五時[ごじ]<b>までに</b>レポートを 出[だ]さなければならない。
+    Example3_Translation: I have to submit the report by five o'clock in the evening.
+    Example4: 母[はは]が<b>帰[かえ]るまでに</b>、 部屋[へや]を 片付[かたづ]けておこう。
+    Example4_Translation: Let's get the room tidied up by the time Mom gets home.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～前に
+        level: N5
+        note: Simply states chronological order ("before ~"), whereas ～までに emphasizes a deadline ("by ~ at the latest") by which the action must be finished.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～まで (until)
+        level: N5
+        note: Without に, marks the end point of a continuous action or state ("until ~") rather than a deadline for a completed action.
+        contrast: "五時まで勉強する (study continuously until 5:00) vs. 五時までに宿題を出す (turn in homework by 5:00)"
+      - grammar: ～まで (even)
+        level: N4
+        note: Marks an extreme or unexpected example ("even ~") rather than a time deadline.
+        contrast: 子どもまで知っている (even children know) vs. 明日までに知らせる (let someone know by tomorrow)
+    Notes:
+    SyllabusRef: n4/made-ni
+    Tags: JLPT::N4 JLPT::N4::ch06 needs_review

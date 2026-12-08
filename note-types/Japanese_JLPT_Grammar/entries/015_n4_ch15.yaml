@@ -1,0 +1,110 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "015_0001"
+    GrammarPoint: ～がる・～たがる
+    Level: N4
+    Meaning: to show signs of feeling ~; to seem to want to ~ (third-person feelings and desires)
+    Formation: "い-adj (～い → ～がる) / な-adj (stem) + がる / V-ます-stem + たがる (conjugates as a う-verb; often ～がっている / ～たがっている)"
+    Explanation: Turns adjectives of internal feeling (such as 寒い, 残念, 恥ずかしい, ほしい) or the desire form ～たい into a う-verb describing how a third person visibly feels or wants to do something. Because a speaker cannot directly know another person's inner state, Japanese uses ～がる / ～たがる rather than plain feeling adjectives or ～たい for third-person subjects. It is frequently used in the ～ている form to describe an ongoing visible state, and the object of ほしがる or ～たがる is marked with を rather than が.
+    Example1: 妹[いもうと]はコートを 忘[わす]れて、 外[そと]で<b>寒[さむ]がっています</b>。
+    Example1_Translation: My younger sister forgot her coat and seems to be feeling cold outside.
+    Example2: 友達[ともだち]は 旅行[りょこう]に 行[い]けなくて、とても<b>残念[ざんねん]がっていた</b>。
+    Example2_Translation: My friend couldn't go on the trip and seemed really disappointed.
+    Example3: 兄[あに]は 来年[らいねん]から 日本[にほん]で<b>働[はたら]きたがっています</b>。
+    Example3_Translation: My older brother seems to want to work in Japan starting next year.
+    Example4: 弟[おとうと]は 誕生日[たんじょうび]に 新[あたら]しい 自転車[じてんしゃ]を<b>ほしがっています</b>。
+    Example4_Translation: My younger brother seems to want a new bicycle for his birthday.
+    Example5: 子供[こども]たちはいつも 公園[こうえん]で<b>遊[あそ]びたがる</b>。
+    Example5_Translation: The children always seem to want to play in the park.
+    Related_Similar:
+      - grammar: ～そうだ (appearance)
+        level: N4
+        note: Describes how someone or something looks based on visual cues (e.g., 寒そうだ), whereas ～がる turns the feeling into a verb describing a third person's visible behavior or expressed attitude.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～たい
+        level: N5
+        note: Expresses the speaker's own desire or asks the listener directly, rather than reporting a third person's apparent desire.
+        contrast: 日本で働きたい (I want to work in Japan) vs. 兄は日本で働きたがっている (My older brother seems to want to work in Japan)
+      - grammar: ほしい
+        level: N5
+        note: Expresses the speaker's own want for a thing (marked with が), whereas ほしがる describes a third person's apparent want (marked with を).
+        contrast: 新しい自転車がほしい (I want a new bicycle) vs. 弟は新しい自転車をほしがっている (My younger brother seems to want a new bicycle)
+    Notes:
+    SyllabusRef: n4/garu-tagaru
+    Tags: JLPT::N4 JLPT::N4::ch15 needs_review
+
+  - GrammarID: "015_0002"
+    GrammarPoint: ～てほしい
+    Level: N4
+    Meaning: to want someone to do ~; to want someone not to do ~
+    Formation: "V-て + ほしい / V-ないで + ほしい (person is marked with に: [Person] に V-てほしい)"
+    Explanation: Expresses the speaker's wish for someone else to do (or not do) an action, or for a situation to turn out a certain way. Mark the person who should perform the action with に (while non-person or natural event subjects take が, as in 雨が降ってほしくない), and conjugate ほしい like an い-adjective (e.g., ～てほしかった, ～てほしくない). To say you want someone not to do something, use V-ないでほしい (wanting them to refrain) or V-てほしくない (preferring the event not happen). Because ～てほしい states the speaker's desire directly, use it with close people or in thoughts rather than as a polite request to superiors.
+    Example1: 友達[ともだち]にこの 本[ほん]を<b>読[よ]んでほしいです</b>。
+    Example1_Translation: I want my friend to read this book.
+    Example2: みんなにパーティーに<b>来[き]てほしい</b>。
+    Example2_Translation: I want everyone to come to the party.
+    Example3: この 話[はなし]はだれにも<b>言[い]わないでほしいです</b>。
+    Example3_Translation: I'd like you not to tell anyone about this.
+    Example4: もっと 早[はや]く<b>教[おし]えてほしかった</b>。
+    Example4_Translation: I wanted you to tell me earlier.
+    Example5: 明日[あした]は 海[うみ]に 行[い]くから、 雨[あめ]が<b>降[ふ]ってほしくない</b>。
+    Example5_Translation: I'm going to the beach tomorrow, so I don't want it to rain.
+    Related_Similar:
+      - grammar: ～てもらいたい
+        level: N4
+        note: Also means "want someone to do ~", built on the receiving verb もらう; it slightly highlights receiving the action as a favor and can sound a touch softer than ～てほしい.
+      - grammar: ～てください
+        level: N5
+        note: Makes a direct polite request ("please do ~"), whereas ～てほしい expresses the speaker's personal wish or hope.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ほしい
+        level: N5
+        note: Attaches to a noun (N がほしい) to mean wanting an object, whereas ～てほしい attaches to a verb て-form to mean wanting an action to happen.
+        contrast: 新しい本がほしい (I want a new book) vs. この本を読んでほしい (I want you to read this book)
+      - grammar: ～たい
+        level: N5
+        note: Expresses what the speaker themselves wants to do (V-ます-stem + たい), whereas ～てほしい expresses what the speaker wants someone else to do.
+        contrast: 早く帰りたい (I want to go home early) vs. 早く帰ってほしい (I want you to come home early)
+    Notes:
+    SyllabusRef: n4/te-hoshii
+    Tags: JLPT::N4 JLPT::N4::ch15 needs_review
+
+  - GrammarID: "015_0003"
+    GrammarPoint: ～んですが
+    Level: N4
+    Meaning: soft lead-in / background for a request, question, invitation, or polite hesitation ("it is that ~, and/but...")
+    Formation: "V-plain / い-adj + んですが | な-adj / N + なんですが (formal/written: ～のですが)"
+    Explanation: Combines the explanatory ～んです with the softening particle が to present background context before asking a question, making a request, extending an invitation, or politely seeking help. Ending a sentence with ～んですが leaves the request or conclusion gently implied so the listener can respond without feeling pressured. Note that な-adjectives and nouns require な before んですが (e.g., 暇なんですが, 田中なんですが).
+    Example1: パソコンが<b>動[うご]かないんですが</b>、ちょっと 見[み]てくれませんか。
+    Example1_Translation: My computer isn't working — could you take a quick look at it?
+    Example2: すみません、 頭[あたま]が<b>痛[いた]いんですが</b>、 少[すこ]し 休[やす]んでもいいですか。
+    Example2_Translation: Excuse me, I have a headache — may I rest for a little while?
+    Example3: 明日[あした]の 午後[ごご]は<b>暇[ひま]なんですが</b>、いっしょに 映画[えいが]を 見[み]ませんか。
+    Example3_Translation: I'm free tomorrow afternoon — would you like to see a movie together?
+    Example4: もしもし、 田中[たなか]<b>なんですが</b>、 予約[よやく]の 時間[じかん]を 変[か]えられますか。
+    Example4_Translation: Hello, this is Tanaka — could I change my reservation time?
+    Example5: すみません、ここに 傘[かさ]を<b>忘[わす]れたんですが</b>。
+    Example5_Translation: Excuse me, I left my umbrella here...
+    Related_Similar:
+      - grammar: ～んです・～のです
+        level: N4
+        note: Gives or asks for an explanation as a complete statement, whereas ～んですが adds が to frame that explanation as a soft lead-in for a request, question, or implied next step.
+      - grammar: ～けど・～けれど
+        level: N5
+        note: Also softens statements and leads into requests (often as ～んだけど in casual speech), whereas ～んですが is the standard polite form used with staff, strangers, and superiors.
+      - grammar: ～が (softener)
+        level: N5
+        note: Softens a statement or introduces a topic directly (e.g., すみませんが), whereas ～んですが includes explanatory んです to share personal background context.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のに
+        level: N4
+        note: Expresses an unexpected or frustrating contrast ("even though"), whereas ～んですが gives neutral background context without expressing complaint.
+        contrast: 薬を飲んだのに、頭が痛い (Even though I took medicine, my head hurts) vs. 頭が痛いんですが、薬はありますか (I have a headache — do you have any medicine?)
+    Notes:
+    SyllabusRef: n4/n-desu-ga
+    Tags: JLPT::N4 JLPT::N4::ch15 needs_review

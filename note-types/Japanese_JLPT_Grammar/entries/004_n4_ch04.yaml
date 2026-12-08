@@ -1,0 +1,246 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "004_0001"
+    GrammarPoint: 自動詞・他動詞
+    Level: N4
+    Meaning: intransitive verbs (self-moving) vs. transitive verbs (acting on an object)
+    Formation: N + が + V-intransitive / N + を + V-transitive
+    Explanation: Japanese pairs many verbs into an intransitive verb (自動詞（じどうし）, taking が to describe a spontaneous change or state) and a transitive verb (他動詞（たどうし）, taking を to describe someone deliberately causing that change). Common pairs include 開く（あく）/ 開ける（あける）, 閉まる（しまる）/ 閉める（しめる）, つく / つける, and 消える（きえる）/ 消す（けす）. Using an intransitive verb with ～ている describes the resulting state without highlighting an agent, whereas pairing the wrong verb with が or を sounds unnatural.
+    Example1: 風[かぜ]で 窓[まど]<b>が 開[あ]きました</b>。
+    Example1_Translation: The window opened because of the wind.
+    Example2: 暑[あつ]いので、 窓[まど]<b>を 開[あ]けました</b>。
+    Example2_Translation: It's hot, so I opened the window.
+    Example3: 部屋[へや]の 電気[でんき]<b>がついている</b>よ。
+    Example3_Translation: The light in the room is on.
+    Example4: 暗[くら]くなったから、 電気[でんき]<b>をつけた</b>。
+    Example4_Translation: It got dark, so I turned on the light.
+    Example5: もうすぐ 電車[でんしゃ]のドア<b>が 閉[し]まります</b>。
+    Example5_Translation: The train doors are about to close.
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てある
+        level: N4
+        note: Uses a transitive verb with が to show a resulting state that someone intentionally prepared, whereas an intransitive verb + ている simply states the condition without implying human intent.
+        contrast: 窓が開いている (the window is open) vs. 窓が開けてある (the window has been left open on purpose)
+      - grammar: ～ている
+        level: N5
+        note: With an intransitive change-of-state verb, ～ている describes a resulting state rather than an ongoing action, whereas with a transitive verb it usually describes an action in progress.
+        contrast: ドアが閉まっている (the door is closed) vs. ドアを閉めている (someone is closing the door)
+    Notes:
+    SyllabusRef: n4/intransitive-transitive
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0002"
+    GrammarPoint: ～てある
+    Level: N4
+    Meaning: to have been done (and remain in that state); to be prepared in advance
+    Formation: N + が / は + V-transitive-て + ある
+    Explanation: Attaches to the て-form of a transitive verb to describe a visible resulting state that remains because someone intentionally did the action for a purpose. The direct object of the transitive verb is normally marked with が (or は as topic) instead of を, though を can occasionally appear when emphasizing advance preparation. Unlike intransitive V-ている, which neutrally reports a condition, ～てある implies human intention behind the state.
+    Example1: 黒板[こくばん]に 明日[あした]の 予定[よてい]が<b>書[か]いてあります</b>。
+    Example1_Translation: Tomorrow's schedule is written on the blackboard.
+    Example2: ホテルの 部屋[へや]はもう<b>予約[よやく]してあります</b>。
+    Example2_Translation: The hotel room has already been reserved.
+    Example3: テーブルの 上[うえ]に 料理[りょうり]が<b>並[なら]べてある</b>。
+    Example3_Translation: The food has been laid out on the table.
+    Example4: 部屋[へや]が 涼[すず]しくなるように、エアコンが<b>つけてある</b>。
+    Example4_Translation: The air conditioner has been turned on so that the room cools down.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ておく
+        level: N4
+        note: Focuses on performing a preparatory action now for the future, whereas ～てある describes the resulting state after the preparation is already done.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 自動詞・他動詞
+        level: N4
+        note: An intransitive verb + ている reports a state neutrally without implying an agent, whereas transitive ～てある implies someone intentionally created that state.
+        contrast: 窓が開いている (the window is open) vs. 窓が開けてある (the window has been left open on purpose)
+      - grammar: ～ている
+        level: N5
+        note: With a transitive verb, ～ている normally describes an ongoing action (NをV-ている), whereas ～てある describes the resulting state (NがV-てある).
+        contrast: 名前を書いている (is writing a name) vs. 名前が書いてある (a name is written)
+    Notes:
+    SyllabusRef: n4/te-aru
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0003"
+    GrammarPoint: ～ておく
+    Level: N4
+    Meaning: to do ~ in advance; to prepare by doing ~; to leave ~ as is
+    Formation: "V-て + おく (casual contraction: ～とく / ～どく)"
+    Explanation: Attaches to the て-form of a volitional verb to express doing something ahead of time in preparation for a future event, or deliberately leaving something in its current state for later. In casual speech, ～ておく often contracts to ～とく (and ～でおく to ～どく, such as 読んでおく → 読んどく). Because it expresses intentional preparation, it is only used with controllable, volitional actions.
+    Example1: 旅行[りょこう]の 前[まえ]に、 切符[きっぷ]を<b>買[か]っておきます</b>。
+    Example1_Translation: I will buy the tickets in advance before the trip.
+    Example2: 次[つぎ]の 授業[じゅぎょう]までに、この 本[ほん]を<b>読[よ]んでおいて</b>ください。
+    Example2_Translation: Please read this book ahead of time before the next class.
+    Example3: すぐ 戻[もど]るから、 電気[でんき]は<b>つけておく</b>ね。
+    Example3_Translation: I'll be right back, so I'll leave the light on.
+    Example4: 明日[あした]の 朝[あさ]は 早[はや]いから、 荷物[にもつ]を<b>準備[じゅんび]しておいた</b>。
+    Example4_Translation: Tomorrow morning is early, so I got my bags ready in advance.
+    Example5: 遅[おそ]くなるなら、 晩[ばん]ごはんを<b>作[つく]っとく</b>よ。
+    Example5_Translation: If you're going to be late, I'll make dinner ahead of time.
+    Related_Similar:
+      - grammar: ～てある
+        level: N4
+        note: Describes the resulting state after a preparatory action is completed, whereas ～ておく focuses on performing the preparatory action itself.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～まま
+        level: N4
+        note: Expresses that a state simply remains unchanged while another action occurs, whereas ～ておく expresses deliberately leaving or preparing something for a purpose.
+        contrast: 電気をつけたまま寝た (slept with the light still on) vs. 電気をつけておく (leave the light on for later)
+    Notes:
+    SyllabusRef: n4/te-oku
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0004"
+    GrammarPoint: ～まま
+    Level: N4
+    Meaning: as it is; while remaining in the state of ~; without changing ~
+    Formation: V-た / V-ない / い-adj / な-adj + な / N + の + まま (で)
+    Explanation: Indicates that an existing state continues unchanged while another action happens or as time passes, often implying something unexpected or contrary to the norm (such as sleeping with the TV on or wearing shoes indoors). With verbs, it normally attaches to the past た-form (describing a completed resulting state) or the negative ない-form, not the dictionary form. Adding で (～ままで) is optional before a following clause; before a noun, use ～ままの + N.
+    Example1: 昨日[きのう]の 夜[よる]、テレビを<b>つけたまま</b> 寝[ね]てしまいました。
+    Example1_Translation: Last night I fell asleep with the TV still on.
+    Example2: 靴[くつ]を<b>はいたまま</b> 部屋[へや]に 入[はい]らないで。
+    Example2_Translation: Don't enter the room with your shoes still on.
+    Example3: 返事[へんじ]を<b>もらわないまま</b>、 一週間[いっしゅうかん]が 過[す]ぎました。
+    Example3_Translation: A week passed without getting a reply.
+    Example4: この 町[まち]は 昔[むかし]<b>のまま</b>です。
+    Example4_Translation: This town is still just as it was in the old days.
+    Example5: このスープは<b>冷[つめ]たいまま</b> 飲[の]んでもおいしいよ。
+    Example5_Translation: This soup tastes good even if you drink it cold as it is.
+    Related_Similar:
+      - grammar: ～っぱなし
+        level: N3
+        note: Specifically implies leaving something in an undone or careless state with a negative nuance, whereas ～まま is neutral and works with adjectives and nouns too.
+      - grammar: ～ないで
+        level: N5
+        note: Expresses doing one action without doing another (V-ないで), whereas V-ないまま emphasizes that the uncompleted state persists onward.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ておく
+        level: N4
+        note: Expresses intentionally leaving or preparing something for a future purpose, whereas ～まま describes a state continuing unchanged while another action happens.
+        contrast: 窓を開けておく (leave the window open on purpose) vs. 窓を開けたまま寝る (sleep with the window left open)
+    Notes:
+    SyllabusRef: n4/mama
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0005"
+    GrammarPoint: ～てみる
+    Level: N4
+    Meaning: to try doing ~ (to see what happens)
+    Formation: V-て + みる
+    Explanation: Attaches to the て-form of a verb to express trying an action out of curiosity or to see the result ("give ~ a try"). The auxiliary みる is usually written in hiragana (not 見る) and conjugates as a regular ichidan verb (てみます, てみた, てみてください, てみたい). It is used across both casual and polite speech for trying new experiences, tasting food, trying on clothes, or testing solutions.
+    Example1: 昨日[きのう]、 自分[じぶん]でラーメンを<b>作[つく]ってみました</b>。
+    Example1_Translation: Yesterday I tried making ramen myself.
+    Example2: このお 茶[ちゃ]はおいしいので、ぜひ<b>飲[の]んでみて</b>ください。
+    Example2_Translation: This tea is delicious, so please give it a try.
+    Example3: わからないから、 先生[せんせい]に<b>聞[き]いてみる</b>よ。
+    Example3_Translation: I don't understand, so I'll try asking the teacher.
+    Example4: いつか 日本[にほん]に<b>住[す]んでみたいです</b>。
+    Example4_Translation: I want to try living in Japan someday.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ようとする
+        level: N3
+        note: Expresses making an effort or being about to perform an action (often without succeeding), whereas ～てみる means actually doing the action once to see what it is like.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～て見せる
+        level: N3
+        note: Uses 見せる (to show) to demonstrate an action for someone else or vow to accomplish something, rather than trying an action to see the outcome.
+        contrast: やってみる (try doing it) vs. やって見せる (do it to show someone)
+    Notes:
+    SyllabusRef: n4/te-miru
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0006"
+    GrammarPoint: ～てしまう・～ちゃう・～じゃう
+    Level: N4
+    Meaning: to finish doing ~ completely; to end up doing ~ (often with regret)
+    Formation: "V-て + しまう (casual contractions: ～てしまう → ～ちゃう / ～でしまう → ～じゃう)"
+    Explanation: "Attaches to the て-form of a verb with two main nuances: (1) completing an action thoroughly or to the very end, and (2) an unintended, accidental, or regrettable outcome (\"ended up doing ~\"). In casual spoken Japanese, ～てしまう contracts to ～ちゃう and ～でしまう contracts to ～じゃう (conjugating like godan う-verbs: ちゃった, じゃった). Use the full ～てしまう / ～てしまいます form in polite or written contexts."
+    Example1: 電車[でんしゃ]の 中[なか]に 傘[かさ]を<b>忘[わす]れてしまいました</b>。
+    Example1_Translation: I accidentally left my umbrella on the train.
+    Example2: 明日[あした]までにこの 本[ほん]を 全部[ぜんぶ]<b>読[よ]んでしまいます</b>。
+    Example2_Translation: I will finish reading this entire book by tomorrow.
+    Example3: ごめん、 大切[たいせつ]なコップを<b>割[わ]っちゃった</b>。
+    Example3_Translation: Sorry, I accidentally broke your special cup.
+    Example4: 早[はや]く 出[で]ないと、 電車[でんしゃ]に<b>遅[おく]れちゃう</b>よ。
+    Example4_Translation: If we don't leave soon, we'll end up missing the train.
+    Example5: おいしかったから、ジュースを 全部[ぜんぶ]<b>飲[の]んじゃった</b>。
+    Example5_Translation: It was so good that I ended up drinking all the juice.
+    Related_Similar:
+      - grammar: ～終わる
+        level: N4
+        note: Neutrally states that an action has reached its end (V-ます-stem + 終わる), whereas ～てしまう adds a sense of thoroughness, relief, or regret.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/te-shimau
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0007"
+    GrammarPoint: ～てくる
+    Level: N4
+    Meaning: to do ~ and come back; to come closer while doing ~; to begin / have come to ~
+    Formation: V-て + くる
+    Explanation: "Attaches to the て-form of a verb to express movement or change oriented toward the speaker or the present moment. It has three core uses: (1) going somewhere to do an action and returning (\"go do ~ and come back\"), (2) approaching the speaker in a certain manner (e.g., 走ってくる), and (3) a change that began in the past and continues up to now or has just started emerging (e.g., 雨が降ってきた). The auxiliary くる is usually written in hiragana when expressing temporal change."
+    Example1: ちょっとコンビニで 飲[の]み 物[もの]を<b>買[か]ってきます</b>。
+    Example1_Translation: I'll go buy a drink at the convenience store and come right back.
+    Example2: 空[そら]が 暗[くら]くなって、 雨[あめ]が<b>降[ふ]ってきました</b>。
+    Example2_Translation: The sky got dark, and rain started coming down.
+    Example3: 最近[さいきん]、 日本語[にほんご]が 少[すこ]しずつ<b>わかってきた</b>。
+    Example3_Translation: Lately, I have gradually come to understand Japanese.
+    Example4: 向[む]こうから 友達[ともだち]が<b>走[はし]ってくる</b>よ。
+    Example4_Translation: Our friend is running toward us from over there.
+    Example5: 五年間[ごねんかん]ずっとここで 英語[えいご]を<b>教[おし]えてきました</b>。
+    Example5_Translation: I have been teaching English here for the past five years.
+    Related_Similar:
+    Related_Opposite:
+      - grammar: ～ていく
+        level: N4
+        note: Expresses movement away from the speaker or a change continuing from now into the future, whereas ～てくる moves toward the speaker or from the past up to the present.
+    Related_LookAlike:
+      - grammar: ～始める
+        level: N4
+        note: Marks the clear start of an action (V-ます-stem + 始める), whereas ～てくる describes a gradual or spontaneous emergence of a state or phenomenon.
+        contrast: 本を読み始める (start reading a book) vs. 雨が降ってくる (rain starts falling / comes down)
+    Notes:
+    SyllabusRef: n4/te-kuru
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review
+
+  - GrammarID: "004_0008"
+    GrammarPoint: ～ていく
+    Level: N4
+    Meaning: to do ~ and go; to move away while doing ~; to continue / go on doing ~ into the future
+    Formation: V-て + いく
+    Explanation: "Attaches to the て-form of a verb to express movement or progression oriented away from the speaker or from the present into the future. Its main uses are: (1) doing something before departing or taking something along (\"do ~ and go\"), (2) moving away from the speaker in a certain manner (e.g., 飛んでいく), and (3) a trend, habit, or change continuing onward from now into the future. The auxiliary いく is usually written in hiragana for temporal progression."
+    Example1: これからも 日本語[にほんご]の 勉強[べんきょう]を<b>続[つづ]けていきます</b>。
+    Example1_Translation: I will continue studying Japanese going forward.
+    Example2: これからだんだん 暖[あたた]かく<b>なっていきます</b>。
+    Example2_Translation: From now on, it will gradually get warmer.
+    Example3: 外[そと]は 寒[さむ]いので、コートを<b>着[き]ていきます</b>。
+    Example3_Translation: It's cold outside, so I'll wear a coat when I go out.
+    Example4: 白[しろ]い 鳥[とり]が 空[そら]の 方[ほう]へ<b>飛[と]んでいった</b>。
+    Example4_Translation: A white bird flew away toward the sky.
+    Example5: この 町[まち]の 人口[じんこう]はこれからも<b>増[ふ]えていく</b>だろう。
+    Example5_Translation: The population of this town will probably keep increasing from now on.
+    Related_Similar:
+      - grammar: ～続ける
+        level: N4
+        note: Focuses purely on repeating or sustaining an action without stopping (V-ます-stem + 続ける), whereas ～ていく views the progression or change stretching onward into the future.
+    Related_Opposite:
+      - grammar: ～てくる
+        level: N4
+        note: Expresses movement toward the speaker or a change from the past up to now, whereas ～ていく moves away from the speaker or from now into the future.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/te-iku
+    Tags: JLPT::N4 JLPT::N4::ch04 needs_review

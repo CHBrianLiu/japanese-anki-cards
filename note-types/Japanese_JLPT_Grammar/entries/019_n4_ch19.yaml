@@ -1,0 +1,346 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "019_0001"
+    GrammarPoint: お～・ご～
+    Level: N4
+    Meaning: polite or respectful prefix attached to nouns and adjectives
+    Formation: "お + native Japanese word (和語（わご）) / ご + Sino-Japanese word (漢語（かんご）) (common exceptions: お時間（じかん）, お電話（でんわ）, お元気（げんき）, ごゆっくり)"
+    Explanation: Adds politeness, refinement, or respect to nouns and some adjectives. As a general rule, お attaches to native Japanese words (typically kun'yomi readings, such as お名前（なまえ） or お水（みず）) and ご attaches to Sino-Japanese compound words (typically on'yomi readings, such as ご家族（かぞく） or ご意見（いけん）), though some everyday Sino-Japanese words conventionally take お (such as お時間（じかん）, お電話（でんわ）, お茶（ちゃ）, and お元気（げんき）). These prefixes either beautify everyday things (美化語（びかご）, like お茶（ちゃ）) or show respect toward another person's belongings, family, or state (尊敬語（そんけいご）); do not use them respectfully for yourself or your own family when speaking to outsiders.
+    Example1: こちらの 紙[かみ]に<b>お 名前[なまえ]</b>を 書[か]いてください。
+    Example1_Translation: Please write your name on this sheet of paper.
+    Example2: 先生[せんせい]の<b>ご 家族[かぞく]</b>は 東京[とうきょう]に 住[す]んでいますか。
+    Example2_Translation: Does the teacher's family live in Tokyo?
+    Example3: みなさんの<b>ご 意見[いけん]</b>を 聞[き]かせてください。
+    Example3_Translation: Please let us hear everyone's opinions.
+    Example4: 社長[しゃちょう]、 今日[きょう]は<b>お 忙[いそが]しい</b>ですか。
+    Example4_Translation: President, are you busy today?
+    Example5: 疲[つか]れたから、 温[あたた]かい<b>お 茶[ちゃ]</b>を 飲[の]もう。
+    Example5_Translation: I'm tired, so let's drink some warm tea.
+    Related_Similar:
+      - grammar: お～になる・ご～になる
+        level: N4
+        note: Uses the same お/ご prefixes with verbs to form honorific actions showing respect to the actor.
+      - grammar: お～ください・ご～ください
+        level: N4
+        note: Uses the same お/ご prefixes to make respectful polite requests.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/o-go-prefixes
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0002"
+    GrammarPoint: ございます・でございます
+    Level: N4
+    Meaning: to exist / to have (very polite); to be (very polite)
+    Formation: N + が / に + ございます (ございません) / N / な-adj (stem) + でございます (ではございません)
+    Explanation: Formal polite (丁寧語（ていねいご）) equivalents of あります and です, widely used in customer service, business, announcements, and formal greetings. ございます replaces あります for the existence, location, or possession of inanimate things (negated as ございません), while でございます replaces です after nouns and な-adjective stems (negated as ではございません). In certain set greetings, an い-adjective undergoes a sound change before ございます (such as おはようございます and ありがとうございます).
+    Example1: お 客[きゃく]さま、お 手洗[てあら]いは 二階[にかい]に<b>ございます</b>。
+    Example1_Translation: Dear guest, the restroom is on the second floor.
+    Example2: お 客[きゃく]さま、 予約[よやく]の 必要[ひつよう]は<b>ございません</b>。
+    Example2_Translation: Dear guest, no reservation is necessary.
+    Example3: お 電話[でんわ]ありがとうございます。 田中[たなか]<b>でございます</b>。
+    Example3_Translation: Thank you for calling. This is Tanaka speaking.
+    Example4: こちらが 会議室[かいぎしつ]<b>でございます</b>。どうぞお 入[はい]りください。
+    Example4_Translation: This is the conference room. Please go right in.
+    Example5: そちらは 出口[でぐち]<b>ではございません</b>。あちらへどうぞ。
+    Example5_Translation: That is not the exit. This way, please.
+    Related_Similar:
+      - grammar: ある・いる
+        level: N5
+        note: Standard plain/polite (あります) verb for existence; ございます is its formal polite equivalent for inanimate things.
+      - grammar: です
+        level: N5
+        note: Standard polite copula; でございます is its more formal counterpart used in service and business contexts.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: いらっしゃる
+        level: N4
+        note: Honorific verb for "to be/exist" used for respected people, whereas ございます is a formal polite verb for things and situations rather than people.
+        contrast: 社長はいらっしゃいますか (Is the president here?) vs. ご質問はございますか (Do you have any questions?)
+    Notes:
+    SyllabusRef: n4/gozaimasu-de-gozaimasu
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0003"
+    GrammarPoint: ～でしょうか
+    Level: N4
+    Meaning: could it be ~?; I wonder if ~; polite way to ask a question
+    Formation: V-plain / い-adj-plain / な-adj (stem) / N + でしょうか
+    Explanation: A softer, more polite way to ask a question than ～ですか or ～ますか. Adding か to でしょう conveys a tone of gentle supposition ("I wonder"), making questions sound less direct and more courteous when speaking to strangers, customers, or superiors. It attaches directly to the plain form of verbs and い-adjectives, and directly to the stem of な-adjectives and nouns without だ.
+    Example1: すみません、 駅[えき]の 入口[いりぐち]はどちら<b>でしょうか</b>。
+    Example1_Translation: Excuse me, which way might the station entrance be?
+    Example2: この 荷物[にもつ]は 明日[あした]までに<b>届[とど]くでしょうか</b>。
+    Example2_Translation: Do you think this package will arrive by tomorrow?
+    Example3: ここに 車[くるま]を 止[と]めても<b>大丈夫[だいじょうぶ]でしょうか</b>。
+    Example3_Translation: Would it be all right to park my car here?
+    Example4: この 部屋[へや]は 少[すこ]し<b>寒[さむ]いでしょうか</b>。
+    Example4_Translation: Might this room be a little cold?
+    Example5: あちらの 方[かた]は 新[あたら]しい 先生[せんせい]<b>でしょうか</b>。
+    Example5_Translation: Could that person over there be the new teacher?
+    Related_Similar:
+      - grammar: ～ですか・～ますか
+        level: N5
+        note: Direct polite question form; ～でしょうか sounds softer, less intrusive, and more deferential.
+      - grammar: ～かな・～かしら
+        level: N4
+        note: Casual expressions for wondering aloud; ～でしょうか is polite and commonly used when addressing others.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～でしょう
+        level: N4
+        note: Expresses supposition ("probably") or seeks agreement ("right?"), whereas ～でしょうか asks a genuine polite question without assuming the answer.
+        contrast: 明日は雨でしょう (It will probably rain tomorrow) vs. 明日は雨でしょうか (I wonder if it will rain tomorrow?)
+    Notes:
+    SyllabusRef: n4/deshou-ka
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0004"
+    GrammarPoint: お～ください・ご～ください
+    Level: N4
+    Meaning: please do ~ (respectful polite request)
+    Formation: お + V-ます-stem + ください / ご + する-verb noun + ください
+    Explanation: A respectful, polite way to ask or invite someone to do something, more formal than ～てください. Use お + V-ます-stem + ください with native Japanese verbs (such as お待ちください) and ご + する-verb noun + ください with Sino-Japanese する-verbs (such as ご注意ください). It is common in signs, announcements, customer service, and speech to superiors. Verbs with a single-mora ます-stem (like 見る or 来る) cannot use this pattern directly, and certain common verbs with dedicated honorifics (like 食べる and 飲む) also take special forms instead, such as ご覧（らん）ください (please take a look) and お召（め）し上（あ）がりください (please eat/drink).
+    Example1: こちらで 少[すこ]し<b>お 待[ま]ちください</b>。
+    Example1_Translation: Please wait here for a moment.
+    Example2: どうぞ、こちらのいすに<b>お 座[すわ]りください</b>。
+    Example2_Translation: Please have a seat in this chair.
+    Example3: ドアが 閉[し]まりますので、<b>ご 注意[ちゅうい]ください</b>。
+    Example3_Translation: The doors are closing, so please be careful.
+    Example4: 何[なに]か 質問[しつもん]がありましたら、いつでも<b>ご 連絡[れんらく]ください</b>。
+    Example4_Translation: If you have any questions, please contact me anytime.
+    Example5: こちらの 写真[しゃしん]をどうぞ<b>ご 覧[らん]ください</b>。
+    Example5_Translation: Please take a look at this photograph.
+    Related_Similar:
+      - grammar: ～てください
+        level: N5
+        note: Standard polite request; お～ください・ご～ください is more formal and respectful.
+      - grammar: ～ていただけませんか
+        level: N4
+        note: Humble polite request asking a favor ("could you kindly do ~ for me?"), whereas お～ください・ご～ください is an honorific request or polite invitation.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: お～になる・ご～になる
+        level: N4
+        note: Describes a respected person's action rather than making a polite request to them.
+        contrast: どうぞお座りください (Please have a seat) vs. 社長がお座りになりました (The president took a seat)
+      - grammar: お～する・ご～する
+        level: N4
+        note: Humble form describing the speaker's own action performed for a respected person, not a request to the listener.
+        contrast: ご連絡ください (Please contact me) vs. ご連絡します (I will contact you)
+    Notes:
+    SyllabusRef: n4/o-go-kudasai
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0005"
+    GrammarPoint: お～になる・ご～になる
+    Level: N4
+    Meaning: to do ~ (honorific form showing respect to the actor)
+    Formation: お + V-ます-stem + になる / ご + する-verb noun + になる
+    Explanation: A standard honorific (尊敬語（そんけいご）) pattern that elevates the action of a respected person, such as a teacher, boss, or customer. Attach お + V-ます-stem + になる to native Japanese verbs (for example, 読む → お読みになる) and ご + する-verb noun + になる to Sino-Japanese する-verbs (for example, 参加する → ご参加になる). Never use this form for your own actions or those of your in-group when speaking to outsiders. Verbs with a single-mora ます-stem (such as 見る, 来る, 寝る) and certain common verbs (such as 行く, 食べる, 言う) use special honorific verbs instead, like いらっしゃる, 召（め）し上（あ）がる, or おっしゃる.
+    Example1: 社長[しゃちょう]はもう<b>お 帰[かえ]りになりました</b>。
+    Example1_Translation: The company president has already gone home.
+    Example2: 先生[せんせい]、この 新聞[しんぶん]はもう<b>お 読[よ]みになりましたか</b>。
+    Example2_Translation: Teacher, have you already read this newspaper?
+    Example3: これは 先生[せんせい]が<b>お 書[か]きになった</b> 本[ほん]です。
+    Example3_Translation: This is a book that the teacher wrote.
+    Example4: 先生[せんせい]も 来週[らいしゅう]のパーティーに<b>ご 参加[さんか]になりますか</b>。
+    Example4_Translation: Will the teacher also attend next week's party?
+    Example5: 部長[ぶちょう]は 朝[あさ]の 八時[はちじ]に 大阪[おおさか]へ<b>ご 出発[しゅっぱつ]になりました</b>。
+    Example5_Translation: The department manager departed for Osaka at eight in the morning.
+    Related_Similar:
+      - grammar: ～れる・～られる (honorific)
+        level: N4
+        note: Passive form used as a lighter honorific for respected actions; お～になる・ご～になる is more polite and formal.
+    Related_Opposite:
+      - grammar: お～する・ご～する
+        level: N4
+        note: Humble form (謙譲語（けんじょうご）) that lowers the speaker's own action toward a respected person, whereas お～になる・ご～になる elevates the respected person's action.
+    Related_LookAlike:
+      - grammar: お～ください・ご～ください
+        level: N4
+        note: Makes a polite request to the listener rather than describing a respected person's action.
+        contrast: お読みください (Please read it) vs. お読みになりました (He/she read it)
+      - grammar: ～になる
+        level: N5
+        note: Describes a natural change of state ("become ~") after nouns and adjectives, whereas お～になる attaches to verb stems to form honorific verbs.
+        contrast: 先生になる (become a teacher) vs. お帰りになる (go home — honorific)
+    Notes:
+    SyllabusRef: n4/o-go-ni-naru
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0006"
+    GrammarPoint: Special honorific verbs
+    Level: N4
+    Meaning: irregular honorific (尊敬語（そんけいご）) verbs replacing common verbs for respected people
+    Formation: "いる / 行く / 来る → いらっしゃる; 食べる / 飲む → 召（め）し上（あ）がる; 言う → おっしゃる; 見る → ご覧（らん）になる; する → なさる; くれる → くださる; 知っている → ご存（ぞん）じだ"
+    Explanation: A core set of everyday verbs do not take the regular お～になる pattern and instead use dedicated honorific (尊敬語（そんけいご）) verbs to elevate the actions of a respected person. Key N4 equivalents include いらっしゃる (for いる, 行く, 来る), 召（め）し上（あ）がる (for 食べる, 飲む), おっしゃる (for 言う), ご覧（らん）になる (for 見る), なさる (for する), くださる (for くれる), and ご存（ぞん）じだ (for 知っている). Note that いらっしゃる, おっしゃる, なさる, and くださる form their polite ます-form irregularly with い instead of り (いらっしゃいます, おっしゃいます, なさいます, くださいます).
+    Example1: 社長[しゃちょう]は 今[いま]、 会議室[かいぎしつ]に<b>いらっしゃいます</b>。
+    Example1_Translation: The company president is in the conference room right now.
+    Example2: お 客[きゃく]さま、コーヒーを<b>召[め]し 上[あ]がりますか</b>。
+    Example2_Translation: Dear guest, would you like to drink some coffee?
+    Example3: 先生[せんせい]は 明日[あした]テストがあると<b>おっしゃいました</b>。
+    Example3_Translation: The teacher said there is a test tomorrow.
+    Example4: 部長[ぶちょう]はもうその 映画[えいが]を<b>ご 覧[らん]になりましたか</b>。
+    Example4_Translation: Has the department manager already seen that movie?
+    Example5: 社長[しゃちょう]は 週末[しゅうまつ]、いつもゴルフを<b>なさいます</b>。
+    Example5_Translation: The company president always plays golf on weekends.
+    Related_Similar:
+      - grammar: お～になる・ご～になる
+        level: N4
+        note: Productive honorific pattern for most regular verbs; special honorific verbs replace it for high-frequency verbs like 行く, 食べる, and 言う.
+      - grammar: ～れる・～られる (honorific)
+        level: N4
+        note: Lighter honorific form using passive conjugation; special honorific verbs express a higher degree of respect.
+    Related_Opposite:
+      - grammar: Special humble verbs
+        level: N4
+        note: Irregular humble (謙譲語（けんじょうご）) verbs such as 参る, いただく, and 申す that lower the speaker's own actions rather than elevating the subject's actions.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/special-honorific-verbs
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0007"
+    GrammarPoint: ～れる・～られる (honorific)
+    Level: N4
+    Meaning: to do ~ (lighter honorific form using passive conjugation)
+    Formation: "Group 1 (う-verb): V-あ-stem + れる / Group 2 (る-verb): V-stem + られる / irregular: する → される, 来る → 来（こ）られる"
+    Explanation: Uses the exact same conjugation as the passive form (受身（うけみ）) to express respect toward the person performing an action. It is lighter and more conversational than お～になる・ご～になる, and works broadly with almost any verb — including verbs that cannot take お～になる (such as single-mora stems like 来（く）る → 来（こ）られる). Because the form matches passive and (for Group 2 verbs) potential forms, context and particles distinguish the meaning; an honorific sentence keeps the normal active subject (a respected person marked with は or が) and direct object (marked with を).
+    Example1: 先生[せんせい]は 毎日[まいにち]、 電車[でんしゃ]で 学校[がっこう]へ<b>行[い]かれます</b>。
+    Example1_Translation: The teacher goes to school by train every day.
+    Example2: 社長[しゃちょう]はさっき<b>出[で]かけられました</b>。
+    Example2_Translation: The company president went out a little while ago.
+    Example3: 先生[せんせい]が 明日[あした]のテストのやり 方[かた]を<b>説明[せつめい]されます</b>。
+    Example3_Translation: The teacher will explain how tomorrow's test works.
+    Example4: 先生[せんせい]は 何時[なんじ]ごろ<b>来[こ]られますか</b>。
+    Example4_Translation: About what time will the teacher be arriving?
+    Example5: 部長[ぶちょう]は 今日[きょう]、 仕事[しごと]を<b>休[やす]まれる</b>そうです。
+    Example5_Translation: I heard the department manager is taking the day off work today.
+    Related_Similar:
+      - grammar: お～になる・ご～になる
+        level: N4
+        note: Expresses higher, more formal respect than ～れる・～られる, though it cannot be used with every verb.
+      - grammar: Special honorific verbs
+        level: N4
+        note: Dedicated honorific verbs (like いらっしゃる and 召し上がる) that show stronger respect than the passive-form honorific.
+    Related_Opposite:
+      - grammar: お～する・ご～する
+        level: N4
+        note: Humble form lowering the speaker's own action, whereas ～れる・～られる elevates the respected subject's action.
+    Related_LookAlike:
+      - grammar: ～れる・～られる (passive)
+        level: N4
+        note: Shares the exact same verb conjugation, but expresses that the subject receives an action from someone else (often marked with に) rather than honoring the actor.
+        contrast: 先生が話された (The teacher spoke — honorific) vs. 先生にほめられた (I was praised by the teacher — passive)
+      - grammar: ～られる (potential)
+        level: N4
+        note: Group 2 verbs and 来る share the ～られる form for ability ("can do"), distinguished by context and whether the sentence describes capability or a respected person's action.
+        contrast: 部長はもうすぐ来られます (The manager will arrive soon — honorific) vs. 明日も来られます (I can come tomorrow too — potential)
+    Notes:
+    SyllabusRef: n4/rareru-honorific
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0008"
+    GrammarPoint: お～する・ご～する
+    Level: N4
+    Meaning: to humbly do ~ (for a respected person)
+    Formation: お + V-ます-stem + する / ご + する-verb noun + する
+    Explanation: A standard humble (謙譲語（けんじょうご）) pattern that lowers the speaker's own action (or that of their in-group) when the action is directed toward or affects a respected person, thereby showing respect to that person. Use お + V-ます-stem + する with native Japanese verbs (such as 持つ → お持ちする) and ご + する-verb noun + する with Sino-Japanese する-verbs (such as 案内する → ご案内する). In even more formal speech, する is replaced with its humble counterpart いたす (お持ちいたします, ご案内いたします). Do not use this pattern for actions that do not affect a respected person, with single-mora verb stems (such as 見る or 来る), or with common verbs that have dedicated humble equivalents (such as 言う → 申（もう）す).
+    Example1: 重[おも]そうですね。お 荷物[にもつ]を<b>お 持[も]ちします</b>。
+    Example1_Translation: That looks heavy. Let me carry your luggage for you.
+    Example2: 先生[せんせい]、 駅[えき]まで 車[くるま]で<b>お 送[おく]りしましょうか</b>。
+    Example2_Translation: Teacher, shall I drive you to the station?
+    Example3: 私[わたし]が 会議室[かいぎしつ]まで<b>ご 案内[あんない]します</b>。
+    Example3_Translation: I will show you to the conference room.
+    Example4: 昨日[きのう]、 先生[せんせい]にメールで<b>ご 連絡[れんらく]しました</b>。
+    Example4_Translation: Yesterday, I contacted the teacher by email.
+    Example5: 明日[あした]、 社長[しゃちょう]に 新[あたら]しい 計画[けいかく]を<b>ご 説明[せつめい]する</b> 予定[よてい]です。
+    Example5_Translation: Tomorrow, I am scheduled to explain the new plan to the company president.
+    Related_Similar:
+      - grammar: Special humble verbs
+        level: N4
+        note: Irregular humble verbs (such as 参る, いただく, 申す) used instead of お～する・ご～する for common core verbs.
+    Related_Opposite:
+      - grammar: お～になる・ご～になる
+        level: N4
+        note: Honorific form that elevates a respected person's action, whereas お～する・ご～する lowers the speaker's own action directed toward them.
+    Related_LookAlike:
+      - grammar: お～ください・ご～ください
+        level: N4
+        note: Uses the same お/ご verb-stem structure to make a polite request to the listener rather than describing the speaker's own humble action.
+        contrast: ご連絡します (I will contact you — humble) vs. ご連絡ください (Please contact me — polite request)
+    Notes:
+    SyllabusRef: n4/o-go-suru
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0009"
+    GrammarPoint: Special humble verbs
+    Level: N4
+    Meaning: irregular humble (謙譲語（けんじょうご）) verbs replacing common verbs for the speaker's own actions
+    Formation: "行く / 来る → 参（まい）る; いる → おる; 食べる / 飲む / もらう → いただく; 言う → 申（もう）す / 申（もう）し上（あ）げる; 見る → 拝見（はいけん）する; する → いたす; 会う → お目（め）にかかる; 知っている → 存（ぞん）じている; 聞く / 訪ねる → 伺（うかが）う"
+    Explanation: A core group of everyday verbs have dedicated humble (謙譲語（けんじょうご）) verbs used to lower the speaker's own actions (or those of their in-group) when speaking politely or acting toward a respected person. Key N4 equivalents include 参（まい）る (for 行く, 来る), おる (for いる), いただく (for 食べる, 飲む, もらう), 申（もう）す (for 言う), 拝見（はいけん）する (for 見る), いたす (for する), 伺（うかが）う (for 聞く, 訪ねる), and 存（ぞん）じている (for 知っている). Use these only for yourself or your in-group (such as your company when talking to a client), never for the listener or a respected outsider.
+    Example1: 明日[あした]、 三時[さんじ]にそちらへ<b>参[まい]ります</b>。
+    Example1_Translation: I will come over to your place at three o'clock tomorrow.
+    Example2: はじめまして。 佐藤[さとう]と<b>申[もう]します</b>。
+    Example2_Translation: Nice to meet you. My name is Sato.
+    Example3: 先生[せんせい]から 日本語[にほんご]の 辞書[じしょ]を<b>いただきました</b>。
+    Example3_Translation: I humbly received a Japanese dictionary from my teacher.
+    Example4: 先生[せんせい]の 写真[しゃしん]を<b>拝見[はいけん]しました</b>。
+    Example4_Translation: I respectfully looked at the teacher's photos.
+    Example5: 社長[しゃちょう]、 少[すこ]しご 意見[いけん]を<b>伺[うかが]いたい</b>のですが。
+    Example5_Translation: President, I would humbly like to ask for your opinion.
+    Related_Similar:
+      - grammar: お～する・ご～する
+        level: N4
+        note: Productive humble pattern for regular verbs; special humble verbs replace it for high-frequency verbs like 行く, 言う, and 見る.
+    Related_Opposite:
+      - grammar: Special honorific verbs
+        level: N4
+        note: Irregular honorific verbs (like いらっしゃる, おっしゃる, ご覧になる) that elevate a respected person's action rather than lowering the speaker's own action.
+    Related_LookAlike:
+      - grammar: ～ていただく
+        level: N4
+        note: Uses いただく as an auxiliary verb after a て-form to mean humbly receiving someone's favor, whereas standalone いただく is the humble verb for eating, drinking, or receiving a thing.
+        contrast: お茶をいただきました (I had some tea) vs. 先生に教えていただきました (I had the teacher teach me)
+    Notes:
+    SyllabusRef: n4/special-humble-verbs
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review
+
+  - GrammarID: "019_0010"
+    GrammarPoint: ～ていただけませんか
+    Level: N4
+    Meaning: could you please do ~ for me?; would you mind doing ~? (very polite request)
+    Formation: V-て + いただけませんか (also V-て + いただけますか / V-て + いただけないでしょうか)
+    Explanation: A very polite, humble way to ask someone to do a favor for you. It puts V-て + いただく (humbly receive a favor) into the potential negative question form (いただけませんか, literally "could I not receive the favor of you doing ~?"). Because it frames the request around humbly receiving a favor and asks in the negative, it is softer and more respectful than ～てください or ～てくれませんか, making it ideal when asking favors of teachers, superiors, or strangers. Using ～ていただけますか is slightly more direct, while ～ていただけないでしょうか is even softer and more deferential.
+    Example1: すみません、この 漢字[かんじ]の 読[よ]み 方[かた]を<b>教[おし]えていただけませんか</b>。
+    Example1_Translation: Excuse me, could you please tell me how to read this kanji?
+    Example2: もう 少[すこ]しゆっくり<b>話[はな]していただけませんか</b>。
+    Example2_Translation: Could you please speak a little more slowly?
+    Example3: すみませんが、ここで 写真[しゃしん]を<b>撮[と]っていただけませんか</b>。
+    Example3_Translation: Excuse me, would you mind taking a photo for me here?
+    Example4: すみません、 窓[まど]を 少[すこ]し<b>開[あ]けていただけますか</b>。
+    Example4_Translation: Excuse me, could you please open the window a little?
+    Example5: 先生[せんせい]、この 作文[さくぶん]を<b>直[なお]していただけないでしょうか</b>。
+    Example5_Translation: Teacher, would it be possible for you to correct this composition for me?
+    Related_Similar:
+      - grammar: ～てくださいませんか
+        level: N4
+        note: Also a polite negative-question request ("would you please do ~ for me?"), slightly less formal than ～ていただけませんか.
+      - grammar: ～てくれませんか
+        level: N4
+        note: Polite request used with friends, peers, or family rather than superiors or strangers.
+      - grammar: お～ください・ご～ください
+        level: N4
+        note: Honorific request or invitation (e.g., "please have a seat"), whereas ～ていただけませんか humbly asks someone to do a favor for the speaker.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ていただく
+        level: N4
+        note: Statement expressing that you humbly received (or will receive) someone's favor, whereas ～ていただけませんか uses the potential negative question form to request a favor.
+        contrast: 先生に直していただきました (The teacher kindly corrected it for me) vs. 先生、直していただけませんか (Teacher, could you please correct this for me?)
+    Notes:
+    SyllabusRef: n4/te-itadakemasenka
+    Tags: JLPT::N4 JLPT::N4::ch19 needs_review

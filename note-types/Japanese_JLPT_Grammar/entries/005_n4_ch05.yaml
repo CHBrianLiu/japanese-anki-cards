@@ -1,0 +1,267 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "005_0001"
+    GrammarPoint: ～始める
+    Level: N4
+    Meaning: to start ~ing; to begin to ~
+    Formation: V-ます-stem + 始める（はじめる）
+    Explanation: Attaches to the ます-stem of a verb to express that an action or natural process starts or enters its initial stage. Unlike ～出す, which emphasizes a sudden or unexpected onset, ～始める is neutral and works naturally for planned, intentional actions as well as gradual changes. The resulting compound conjugates as an ichidan verb (始める) and generally pairs with durative verbs rather than purely instantaneous ones.
+    Example1: 去年[きょねん]から 日本語[にほんご]を<b>勉強[べんきょう]し 始[はじ]めました</b>。
+    Example1_Translation: I started studying Japanese last year.
+    Example2: 暖[あたた]かくなって、 桜[さくら]が<b>咲[さ]き 始[はじ]めた</b>。
+    Example2_Translation: It has gotten warm, and the cherry blossoms have started to bloom.
+    Example3: 昨日[きのう]の 夜[よる]から、この 小説[しょうせつ]を<b>読[よ]み 始[はじ]めました</b>。
+    Example3_Translation: I started reading this novel last night.
+    Example4: 来月[らいげつ]から 新[あたら]しい 会社[かいしゃ]で<b>働[はたら]き 始[はじ]める</b>つもりだ。
+    Example4_Translation: I plan to start working at a new company next month.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～出す
+        level: N4
+        note: Emphasizes a sudden, unexpected, or impulsive start, whereas ～始める is neutral and covers planned or gradual beginnings.
+      - grammar: ～かける・～かけ
+        level: N3
+        note: Indicates an action that has just started or was left unfinished mid-way, rather than neutrally marking the beginning of an ongoing action.
+    Related_Opposite:
+      - grammar: ～終わる
+        level: N4
+        note: Marks the completion of an action rather than its beginning.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/hajimeru
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0002"
+    GrammarPoint: ～出す
+    Level: N4
+    Meaning: to suddenly start ~ing; to break out ~ing
+    Formation: V-ます-stem + 出す（だす）
+    Explanation: Attaches to the ます-stem of a verb to express that an action or phenomenon begins suddenly, unexpectedly, or without warning. It is commonly used with weather changes, abrupt emotional reactions (such as crying or laughing), and sudden movements. Because of this suddenness nuance, it sounds unnatural for planned or scheduled starts—use ～始める instead. The compound conjugates as a godan verb (出す).
+    Example1: さっきまで 晴[は]れていたのに、 急[きゅう]に 雨[あめ]が<b>降[ふ]り 出[だ]しました</b>。
+    Example1_Translation: It was sunny just a moment ago, and yet it suddenly started raining.
+    Example2: そのおもしろい 話[はなし]を 聞[き]いて、みんなが<b>笑[わら]い 出[だ]した</b>。
+    Example2_Translation: Hearing that funny story, everyone burst out laughing.
+    Example3: 大[おお]きな 音[おと]にびっくりして、 赤[あか]ちゃんが<b>泣[な]き 出[だ]しました</b>。
+    Example3_Translation: Startled by the loud noise, the baby suddenly started crying.
+    Example4: 電車[でんしゃ]が 見[み]えると、 彼[かれ]は 駅[えき]の 方[ほう]へ<b>走[はし]り 出[だ]した</b>。
+    Example4_Translation: As soon as he saw the train, he suddenly took off running toward the station.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～始める
+        level: N4
+        note: Expresses starting an action neutrally and works for planned or gradual beginnings, whereas ～出す highlights a sudden or unexpected onset.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～出す (outward movement)
+        level: N4
+        note: Uses the same verb suffix 出す to indicate moving or bringing something outward rather than the sudden start of an action.
+        contrast: 急に走り出す (suddenly start running) vs. かばんから本を取り出す (take a book out of a bag)
+    Notes:
+    SyllabusRef: n4/dasu-onset
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0003"
+    GrammarPoint: ～続ける
+    Level: N4
+    Meaning: to keep ~ing; to continue to ~
+    Formation: V-ます-stem + 続ける（つづける）
+    Explanation: Attaches to the ます-stem of a verb to express continuing an action or process without stopping, or repeating it steadily over a period of time. It works with both intentional human actions (such as studying or walking) and ongoing natural phenomena (such as raining or blowing). The compound conjugates as an ichidan verb (続ける).
+    Example1: 昨日[きのう]の 夜[よる]から、ずっと 雨[あめ]が<b>降[ふ]り 続[つづ]けています</b>。
+    Example1_Translation: It has been raining continuously since last night.
+    Example2: 足[あし]が 痛[いた]くなったけれど、 駅[えき]まで<b>歩[ある]き 続[つづ]けた</b>。
+    Example2_Translation: My legs started hurting, but I kept walking all the way to the station.
+    Example3: 難[むずか]しくても、 毎日[まいにち] 日本語[にほんご]を<b>勉強[べんきょう]し 続[つづ]けたい</b>です。
+    Example3_Translation: Even though it's difficult, I want to keep studying Japanese every day.
+    Example4: 彼[かれ]は 一時間[いちじかん]も 友達[ともだち]を<b>待[ま]ち 続[つづ]けた</b>。
+    Example4_Translation: He kept waiting for his friend for a whole hour.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ていく
+        level: N4
+        note: Expresses an action or change continuing onward into the future from a reference point, whereas ～続ける focuses on doing an action uninterruptedly over a stretch of time.
+      - grammar: ～ている
+        level: N5
+        note: Describes an action currently in progress without emphasizing persistence or uninterrupted duration the way ～続ける does.
+    Related_Opposite:
+      - grammar: ～終わる
+        level: N4
+        note: Marks the completion of an action rather than its continuation.
+    Related_LookAlike:
+      - grammar: 続ける（つづける）
+        level: N4
+        note: Standalone transitive verb taking a noun object with を to express continuing an activity, rather than attaching to another verb's ます-stem.
+        contrast: 勉強を続ける (continue one's studies) vs. 勉強し続ける (keep on studying without stopping)
+    Notes:
+    SyllabusRef: n4/tsuzukeru
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0004"
+    GrammarPoint: ～終わる
+    Level: N4
+    Meaning: to finish ~ing; to complete ~ing
+    Formation: V-ます-stem + 終わる（おわる）
+    Explanation: Attaches to the ます-stem of a verb to show that an action has been carried through to its natural end. It pairs with activities that have a clear endpoint, such as reading a book, eating a meal, or writing a letter, and is frequently used with sequential forms like ～終わったら ("once you finish ~ing"). The compound conjugates as a godan verb (終わる).
+    Example1: この 本[ほん]を<b>読[よ]み 終[お]わったら</b>、 貸[か]してください。
+    Example1_Translation: When you finish reading this book, please lend it to me.
+    Example2: やっと 友達[ともだち]への 手紙[てがみ]を<b>書[か]き 終[お]わりました</b>。
+    Example2_Translation: I finally finished writing the letter to my friend.
+    Example3: 晩[ばん]ごはんを<b>食[た]べ 終[お]わってから</b>、 皿[さら]を 洗[あら]った。
+    Example3_Translation: After I finished eating dinner, I washed the dishes.
+    Example4: 昨日[きのう]、そのドラマを 全部[ぜんぶ]<b>見[み]終[お]わった</b>。
+    Example4_Translation: Yesterday I finished watching that entire drama.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～切る
+        level: N3
+        note: Emphasizes completing an action completely or to the very limit (often despite effort or large quantity), whereas ～終わる neutrally states that an action has finished.
+      - grammar: ～てしまう・～ちゃう・～じゃう
+        level: N4
+        note: Expresses completion often with a nuance of finality, thoroughness, or regret, whereas ～終わる simply marks the end of an activity.
+    Related_Opposite:
+      - grammar: ～始める
+        level: N4
+        note: Marks the start of an action rather than its completion.
+      - grammar: ～続ける
+        level: N4
+        note: Expresses continuing an action rather than bringing it to an end.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/owaru
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0005"
+    GrammarPoint: ～直す
+    Level: N4
+    Meaning: to do ~ again; to redo ~ (to fix or improve)
+    Formation: V-ます-stem + 直す（なおす）
+    Explanation: Attaches to the ます-stem of a verb to mean doing an action over again in order to correct a mistake, improve the result, or check something carefully. Unlike merely repeating an action with もう一度, ～直す carries the nuance of revising or achieving a better outcome (as in 書き直す "rewrite" or 考え直す "reconsider"). The compound conjugates as a godan verb (直す).
+    Example1: 字[じ]が 汚[きたな]いので、きれいに<b>書[か]き 直[なお]します</b>。
+    Example1_Translation: My handwriting is messy, so I'll rewrite it neatly.
+    Example2: その 計画[けいかく]はもう 少[すこ]し<b>考[かんが]え 直[なお]した</b>ほうがいいよ。
+    Example2_Translation: You should reconsider that plan a bit more.
+    Example3: 味[あじ]が 変[へん]だったので、スープを<b>作[つく]り 直[なお]しました</b>。
+    Example3_Translation: The flavor was strange, so I remade the soup.
+    Example4: メールを 送[おく]る 前[まえ]に、 最初[さいしょ]から<b>読[よ]み 直[なお]した</b>。
+    Example4_Translation: Before sending the email, I reread it from the beginning.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 直す（なおす）
+        level: N4
+        note: Standalone transitive verb meaning to repair an object or correct an error directly, rather than a verb suffix meaning to redo an action.
+        contrast: 自転車を直す (repair a bicycle) vs. 作文を書き直す (rewrite an essay)
+    Notes:
+    SyllabusRef: n4/naosu
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0006"
+    GrammarPoint: ～やすい
+    Level: N4
+    Meaning: easy to ~; tends to ~; prone to ~
+    Formation: V-ます-stem + やすい
+    Explanation: Attaches to the ます-stem of a verb to form an い-adjective expressing either that an action is easy to perform (usually with transitive or volitional verbs, such as 使いやすい "easy to use") or that something naturally tends or is prone to happen (usually with intransitive or non-volitional verbs, such as 割れやすい "breaks easily"). Because the resulting word behaves as a full い-adjective, it conjugates as ～やすくない, ～やすかった, ～やすく, and can directly modify nouns.
+    Example1: このペンは 軽[かる]くて、とても<b>書[か]きやすい</b>です。
+    Example1_Translation: This pen is light and very easy to write with.
+    Example2: 駅[えき]から 近[ちか]いので、この 町[まち]は<b>住[す]みやすい</b>。
+    Example2_Translation: Because it's close to the station, this town is easy to live in.
+    Example3: このガラスのコップは 薄[うす]いので、<b>割[わ]れやすい</b>です。
+    Example3_Translation: This glass cup is thin, so it breaks easily.
+    Example4: 白[しろ]い 服[ふく]は<b>汚[よご]れやすい</b>から、 気[き]をつけてね。
+    Example4_Translation: White clothes get dirty easily, so be careful.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～がち
+        level: N3
+        note: Expresses an undesirable tendency or frequent occurrence (with V-ます-stem or nouns), whereas ～やすい is neutral and covers both positive ease and general tendencies.
+    Related_Opposite:
+      - grammar: ～にくい
+        level: N4
+        note: Expresses that an action is difficult to do or unlikely to happen, directly opposite to ～やすい.
+      - grammar: ～づらい
+        level: N4
+        note: Expresses difficulty with a nuance of physical discomfort or emotional reluctance, contrasting with ～やすい.
+    Related_LookAlike:
+      - grammar: 安い（やすい）
+        level: N5
+        note: Standalone い-adjective meaning "cheap / inexpensive" rather than the verb suffix ～やすい meaning "easy to ~" or "prone to ~".
+        contrast: このかばんは安い (this bag is cheap) vs. このかばんは使いやすい (this bag is easy to use)
+    Notes:
+    SyllabusRef: n4/yasui
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0007"
+    GrammarPoint: ～にくい
+    Level: N4
+    Meaning: hard to ~; difficult to ~; unlikely to ~
+    Formation: V-ます-stem + にくい
+    Explanation: Attaches to the ます-stem of a verb to form an い-adjective expressing that an action is objectively hard to do (such as 読みにくい "hard to read") or that a change does not easily occur (such as 割れにくい "hard to break"). Unlike ～づらい, which highlights the speaker's physical discomfort or psychological awkwardness, ～にくい focuses on objective properties of the item or situation. It conjugates like a regular い-adjective (～にくくない, ～にくかった, ～にくく).
+    Example1: この 本[ほん]は 字[じ]が 小[ちい]さくて、<b>読[よ]みにくい</b>です。
+    Example1_Translation: This book has small print, so it is hard to read.
+    Example2: その 店[みせ]の 名前[なまえ]は 長[なが]くて<b>覚[おぼ]えにくい</b>。
+    Example2_Translation: That shop's name is long and hard to remember.
+    Example3: このプラスチックの 皿[さら]は 落[お]としても<b>割[わ]れにくい</b>です。
+    Example3_Translation: This plastic plate is hard to break even if you drop it.
+    Example4: この 靴[くつ]は 軽[かる]いから、 長[なが]く 歩[ある]いても<b>疲[つか]れにくい</b>。
+    Example4_Translation: These shoes are light, so you don't get tired easily even if you walk a long way.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～づらい
+        level: N4
+        note: Emphasizes personal physical discomfort or emotional reluctance/awkwardness, whereas ～にくい is more objective and can also describe low likelihood (e.g., 割れにくい).
+      - grammar: ～がたい
+        level: N3
+        note: Formal written-style expression for something psychologically or practically almost impossible (e.g., 信じがたい), stronger than everyday ～にくい.
+    Related_Opposite:
+      - grammar: ～やすい
+        level: N4
+        note: Expresses that an action is easy to do or tends to happen readily, directly opposite to ～にくい.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/nikui
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review
+
+  - GrammarID: "005_0008"
+    GrammarPoint: ～づらい
+    Level: N4
+    Meaning: hard to ~; awkward / uncomfortable to ~
+    Formation: V-ます-stem + づらい
+    Explanation: Attaches to the ます-stem of a verb to form an い-adjective meaning that doing the action involves psychological awkwardness, emotional reluctance, or physical discomfort. Derived from 辛い（つらい, "painful / tough"）, it highlights the subjective strain felt by the person performing the action (such as 言いづらい "awkward to say" or 歩きづらい "uncomfortable to walk in"). Unlike ～にくい, it generally attaches only to volitional human actions and cannot describe impersonal tendencies like 割れにくい.
+    Example1: 失敗[しっぱい]したことは、 親[おや]にちょっと<b>言[い]いづらい</b>です。
+    Example1_Translation: It's a bit awkward to tell my parents that I failed.
+    Example2: この 靴[くつ]は 小[ちい]さすぎて、とても<b>歩[ある]きづらい</b>。
+    Example2_Translation: These shoes are too small and really uncomfortable to walk in.
+    Example3: 忙[いそが]しそうな 先生[せんせい]には<b>質問[しつもん]しづらい</b>ですね。
+    Example3_Translation: It's hard to bring yourself to ask questions to a teacher who looks busy, isn't it?
+    Example4: のどが 痛[いた]くて、ごはんが<b>食[た]べづらかった</b>。
+    Example4_Translation: My throat hurt, so it was painful to eat my meal.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～にくい
+        level: N4
+        note: Expresses objective difficulty or low likelihood, whereas ～づらい highlights subjective physical discomfort or emotional reluctance and applies mainly to human actions.
+      - grammar: ～がたい
+        level: N3
+        note: Formal written expression for something psychologically or practically near-impossible (e.g., 許しがたい), much stiffer and stronger than everyday ～づらい.
+    Related_Opposite:
+      - grammar: ～やすい
+        level: N4
+        note: Expresses ease or readiness of an action, directly opposite to ～づらい.
+    Related_LookAlike:
+      - grammar: 辛い（つらい）
+        level: N3
+        note: Standalone い-adjective meaning "painful / hard to bear", from which the suffix ～づらい derives with sequential voicing (rendaku).
+        contrast: 毎日の練習はつらい (daily practice is tough) vs. この椅子は座りづらい (this chair is uncomfortable to sit in)
+    Notes:
+    SyllabusRef: n4/zurai
+    Tags: JLPT::N4 JLPT::N4::ch05 needs_review

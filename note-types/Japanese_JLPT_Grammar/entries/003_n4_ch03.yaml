@@ -1,0 +1,172 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "003_0001"
+    GrammarPoint: Potential form
+    Level: N4
+    Meaning: can do ~; to be able to ~
+    Formation: "う-verb (～u → ～eru) / る-verb (～る → ～られる) / する → できる / 来る（くる） → 来られる（こられる）"
+    Explanation: Expresses ability ("can do ~") or situational possibility ("it is possible to ~"). For う-verbs, shift the final u-row syllable to the e-row and add る (e.g., 書く → 書ける); for る-verbs, replace る with られる (often shortened to ～れる in casual speech, called ら抜き言葉). All potential verbs conjugate as る-verbs, and the direct object is typically marked with が rather than を (e.g., 漢字が読める).
+    Example1: 姉[あね]は 日本語[にほんご]の 新聞[しんぶん]が<b>読[よ]めます</b>。
+    Example1_Translation: My older sister can read Japanese newspapers.
+    Example2: 辛[から]いものがあまり<b>食[た]べられない</b>ので、うどんを 注文[ちゅうもん]しました。
+    Example2_Translation: Since I can't really eat spicy food, I ordered udon.
+    Example3: この 店[みせ]ではクレジットカードが<b>使[つか]えます</b>か。
+    Example3_Translation: Can I use a credit card at this shop?
+    Example4: 明日[あした]のパーティーに<b>来[こ]られる</b>かどうか、 連絡[れんらく]してください。
+    Example4_Translation: Please let me know whether you can come to tomorrow's party.
+    Example5: インターネットで 簡単[かんたん]に 予約[よやく]が<b>できる</b>から 便利[べんり]だ。
+    Example5_Translation: It's convenient because you can easily make a reservation online.
+    Related_Similar:
+      - grammar: ～ことができる
+        level: N4
+        note: Expresses the same ability or possibility using V-dict + ことができる; it sounds slightly more formal or explicit and avoids forms identical to the passive.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: Passive form (～れる・～られる)
+        level: N4
+        note: For る-verbs and 来る（くる）, the potential form (～られる) looks identical to the passive; distinguish them by context and particles (が for the object of ability vs. に for the passive agent).
+        contrast: ケーキが食べられる (can eat cake) vs. 兄にケーキを食べられた (had my cake eaten by my older brother)
+      - grammar: 見える・聞こえる
+        level: N4
+        note: Describes involuntary visual or auditory perception ("is visible / audible") rather than volitional ability (見られる "can watch", 聞ける "can listen to").
+        contrast: 窓から山が見える (a mountain is visible from the window) vs. このアプリで映画が見られる (you can watch movies on this app)
+    Notes:
+    SyllabusRef: n4/potential-form
+    Tags: JLPT::N4 JLPT::N4::ch03 needs_review
+
+  - GrammarID: "003_0002"
+    GrammarPoint: ～ことができる
+    Level: N4
+    Meaning: can do ~; to be able to ~
+    Formation: V-dict + ことができる
+    Explanation: Expresses ability ("can do ~") or situational possibility ("it is possible to ~") by nominalizing a dictionary-form verb with こと and pairing it with できる. Compared with the conjugated potential form, ～ことができる sounds slightly more formal, explicit, or written, and it avoids conjugating long or unfamiliar verbs. Because the verb stays inside the nominalized clause, its direct object normally keeps を (e.g., パソコンを直すことができる).
+    Example1: 兄[あに]は 自分[じぶん]でパソコンを<b>直[なお]すことができます</b>。
+    Example1_Translation: My older brother is able to fix computers himself.
+    Example2: この 部屋[へや]では、 写真[しゃしん]を<b>撮[と]ることができません</b>。
+    Example2_Translation: You cannot take photos in this room.
+    Example3: この 図書館[としょかん]では、 一度[いちど]に 本[ほん]を 五冊[ごさつ]まで<b>借[か]りることができる</b>。
+    Example3_Translation: At this library, you can borrow up to five books at one time.
+    Example4: 昨日[きのう]は 忙[いそが]しくて、 映画[えいが]を<b>見[み]ることができなかった</b>。
+    Example4_Translation: I was so busy yesterday that I wasn't able to watch the movie.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: Potential form
+        level: N4
+        note: Shorter, more conversational way to express the same ability or possibility (e.g., 泳げる vs. 泳ぐことができる); typically marks the object with が rather than を.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ことがある (experience)
+        level: N5
+        note: Uses past tense V-た + ことがある to express past life experience ("have done ~"), whereas ～ことができる uses V-dict to express ability or possibility.
+        contrast: 富士山に登ったことがある (I have climbed Mt. Fuji) vs. 富士山に登ることができる (you can climb Mt. Fuji)
+      - grammar: ～ことになる
+        level: N4
+        note: Uses V-dict / V-ない + ことになる to state an external decision or rule ("it has been decided that ~") rather than ability or possibility.
+        contrast: 日本へ行くことができる (can go to Japan) vs. 日本へ行くことになった (it was decided that I will go to Japan)
+    Notes:
+    SyllabusRef: n4/koto-ga-dekiru
+    Tags: JLPT::N4 JLPT::N4::ch03 needs_review
+
+  - GrammarID: "003_0003"
+    GrammarPoint: 見える・聞こえる
+    Level: N4
+    Meaning: to be visible; to be audible (involuntary perception)
+    Formation: N + が + 見える（みえる） / 聞こえる（きこえる）
+    Explanation: Expresses spontaneous, involuntary visual or auditory perception—something naturally enters your sight or hearing without deliberate effort. Unlike the volitional potential forms 見られる（みられる） ("can watch/see by choice or opportunity") and 聞ける（きける） ("can listen to"), 見える and 聞こえる focus on whether an object or sound is perceptible from one's vantage point. Both are intransitive verbs that mark the perceived thing with が.
+    Example1: 天気[てんき]がいい 日[ひ]には、この 窓[まど]から 富士山[ふじさん]が<b>見[み]えます</b>。
+    Example1_Translation: On clear days, you can see Mt. Fuji from this window.
+    Example2: 眼鏡[めがね]をかけないと、 黒板[こくばん]の 字[じ]がよく<b>見[み]えない</b>。
+    Example2_Translation: If I don't wear my glasses, I can't see the letters on the blackboard well.
+    Example3: 静[しず]かな 朝[あさ]は、 庭[にわ]から 鳥[とり]の 声[こえ]が<b>聞[き]こえる</b>。
+    Example3_Translation: On quiet mornings, you can hear birds singing from the garden.
+    Example4: 風[かぜ]の 音[おと]が 大[おお]きくて、 声[こえ]がよく<b>聞[き]こえません</b>。
+    Example4_Translation: The sound of the wind is so loud that I can't hear your voice clearly.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～がする
+        level: N4
+        note: Also expresses involuntary sensory perception, covering smells, tastes, sounds, and feelings (におい・味・音・気がする), whereas 見える and 聞こえる are specific to sight and hearing.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: Potential form
+        level: N4
+        note: 見られる (can watch) and 聞ける (can listen to) express volitional ability or opportunity, whereas 見える and 聞こえる express involuntary perception entering one's senses.
+        contrast: 部屋から海が見える (the sea is visible from the room) vs. このサイトで映画が見られる (you can watch movies on this site)
+      - grammar: ～に見える・～く見える
+        level: N4
+        note: Pairs 見える with に or く to express an impression or resemblance ("looks like ~ / seems ~") rather than literal visibility.
+        contrast: 遠くに山が見える (a mountain is visible in the distance) vs. 彼は若く見える (he looks young)
+    Notes:
+    SyllabusRef: n4/mieru-kikoeru
+    Tags: JLPT::N4 JLPT::N4::ch03 needs_review
+
+  - GrammarID: "003_0004"
+    GrammarPoint: ～がする
+    Level: N4
+    Meaning: to smell / taste / sound / feel like ~
+    Formation: "N (sensory noun: におい・音・声・味・気・寒気（さむけ） など) + がする"
+    Explanation: Expresses involuntarily sensing a smell (においがする), sound (音がする), voice (声がする), taste (味がする), or physical or intuitive feeling (気がする, 寒気（さむけ）がする). The sensory noun is normally marked with が (though は or も can replace が in negative or contrastive sentences), and an adjective or modifying phrase usually precedes it to specify the sensation (e.g., いいにおいがする, 変な音がする). Because it describes passive perception rather than an intentional action, が cannot be replaced with を.
+    Example1: 台所[だいどころ]からいい<b>においがします</b>ね。
+    Example1_Translation: There's a nice smell coming from the kitchen, isn't there?
+    Example2: このケーキは 少[すこ]しオレンジの<b>味[あじ]がする</b>。
+    Example2_Translation: This cake has a slight orange flavor.
+    Example3: さっき、 二階[にかい]から 変[へん]な<b>音[おと]がしました</b>。
+    Example3_Translation: A moment ago, there was a strange sound from the second floor.
+    Example4: 今日[きょう]は 午後[ごご]から 雨[あめ]が 降[ふ]る<b>気[き]がする</b>。
+    Example4_Translation: I have a feeling it's going to rain this afternoon.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: 見える・聞こえる
+        level: N4
+        note: Also expresses involuntary sensory perception, but is limited to sight (見える) and hearing (聞こえる), whereas ～がする extends to smell, taste, sound, and intuition.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: N + をする
+        level: N5
+        note: Uses を with する for deliberate actions or activities (e.g., 勉強をする, 料理をする), whereas ～がする uses が for involuntary sensory impressions.
+        contrast: 運動をする (do exercise) vs. 変な音がする (sense a strange sound)
+    Notes:
+    SyllabusRef: n4/ga-suru-senses
+    Tags: JLPT::N4 JLPT::N4::ch03 needs_review
+
+  - GrammarID: "003_0005"
+    GrammarPoint: ～に見える・～く見える
+    Level: N4
+    Meaning: to look like ~; to appear ~ (visual impression)
+    Formation: N + に見える / な-adj (stem) + に見える / い-adj (～い → ～く) + 見える
+    Explanation: 'Expresses how someone or something appears visually to the speaker ("looks ~" or "looks like ~"), often implying that the outward appearance may differ from reality. Attach に見える to nouns and な-adjective stems, and change the final い of an い-adjective to く before 見える (irregular: いい → よく見える "looks good", though よく見える more frequently means "is clearly visible"). The perceiver whose impression is described can optionally be marked with に (e.g., 私には～に見える).'
+    Example1: その 服[ふく]を 着[き]ると、とても<b>若[わか]く 見[み]えます</b>よ。
+    Example1_Translation: You look very young when you wear those clothes.
+    Example2: 遠[とお]くから 見[み]ると、あの 雲[くも]は 魚[さかな]<b>に 見[み]える</b>。
+    Example2_Translation: When seen from afar, that cloud looks like a fish.
+    Example3: 彼[かれ]は 毎日[まいにち] 忙[いそが]しそうですが、いつも<b>元気[げんき]に 見[み]えます</b>。
+    Example3_Translation: He seems busy every day, yet he always looks energetic.
+    Example4: 壁[かべ]を 白[しろ]くすると、 部屋[へや]が<b>広[ひろ]く 見[み]える</b>。
+    Example4_Translation: When you make the walls white, the room looks spacious.
+    Example5: 妹[いもうと]はまだ 高校生[こうこうせい]<b>に 見[み]えます</b>が、もう 大学生[だいがくせい]です。
+    Example5_Translation: My younger sister still looks like a high school student, but she's already a college student.
+    Related_Similar:
+      - grammar: ～そうです (appearance)
+        level: N4
+        note: Also expresses visual appearance ("looks ~") using adjective or verb stems + そう (e.g., おいしそう, 降りそう), whereas ～に見える・～く見える also attaches directly to nouns and often contrasts appearance with reality.
+      - grammar: ～みたいです
+        level: N4
+        note: Expresses resemblance or conjecture ("looks like ~ / seems like ~") in conversational speech based on broader cues rather than strictly visual impression.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 見える・聞こえる
+        level: N4
+        note: Without the ～に or ～く complement, 見える simply states that something is physically visible rather than describing how it appears.
+        contrast: 山が見える (a mountain is visible) vs. 山に見える (it looks like a mountain)
+      - grammar: ～く・～に (adverbs)
+        level: N4
+        note: Uses the same い-adj (～く) / な-adj (～に) form to modify action verbs for manner, whereas ～に見える・～く見える pairs specifically with 見える to state an appearance.
+        contrast: 静かに話す (speak quietly) vs. 静かに見える (look quiet)
+    Notes:
+    SyllabusRef: n4/ni-mieru
+    Tags: JLPT::N4 JLPT::N4::ch03 needs_review

@@ -1,0 +1,99 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "013_0001"
+    GrammarPoint: ～かどうか
+    Level: N4
+    Meaning: whether or not ~; if ~
+    Formation: Plain form (V / い-adj / な-adj stem / N, without だ) + かどうか
+    Explanation: Embeds a yes-or-no question inside a larger sentence, usually before verbs of knowing, checking, asking, or remembering (such as わかる, 知っている, 聞く, 調べる, 覚えている). Attach かどうか directly to the plain form of verbs and い-adjectives, and directly to the stem of な-adjectives and nouns without だ (past and negative endings like だったかどうか and じゃないかどうか remain). Do not use ～かどうか when the embedded question already contains a question word like いつ or だれ; use Question word + ～か instead.
+    Example1: 明日[あした]のパーティーに 田中[たなか]さんが 来[く]る<b>かどうか</b>、まだわかりません。
+    Example1_Translation: I still don't know whether or not Tanaka-san is coming to tomorrow's party.
+    Example2: この 料理[りょうり]がおいしい<b>かどうか</b>、まず 少[すこ]し 食[た]べてみます。
+    Example2_Translation: I will try eating a little first to see whether or not this dish is delicious.
+    Example3: 日曜日[にちようび]に 暇[ひま]<b>かどうか</b>、 友達[ともだち]に 聞[き]いた。
+    Example3_Translation: I asked my friend whether or not they are free on Sunday.
+    Example4: その 話[はなし]が 本当[ほんとう]<b>かどうか</b>、インターネットで 調[しら]べました。
+    Example4_Translation: I checked on the internet whether or not that story is true.
+    Example5: ドアのかぎをかけた<b>かどうか</b>、 覚[おぼ]えていない。
+    Example5_Translation: I don't remember whether or not I locked the door.
+    Related_Similar:
+      - grammar: Question word + ～か
+        level: N4
+        note: Embeds a content question containing a question word (such as いつ, どこ, だれ), whereas ～かどうか embeds a yes-or-no question.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～か～ (A or B)
+        level: N5
+        note: Lists two explicit alternatives ("A or B") rather than embedding an indirect yes-or-no question ("whether or not").
+        contrast: コーヒーか紅茶を飲みます (I will drink coffee or black tea) vs. コーヒーを飲むかどうか分かりません (I don't know whether or not they will drink coffee)
+    Notes:
+    SyllabusRef: n4/ka-dou-ka
+    Tags: JLPT::N4 JLPT::N4::ch13 needs_review
+
+  - GrammarID: "013_0002"
+    GrammarPoint: Question word + ～か
+    Level: N4
+    Meaning: embedded question (who/what/when/where/why/how ~)
+    Formation: Question word (だれ・なに・いつ・どこ・どうして・どんな・いくつ etc.) + ... + Plain form (V / い-adj / な-adj stem / N, without だ) + か
+    Explanation: Embeds a question containing an interrogative word inside a larger sentence, typically before verbs like わかる, 知っている, 覚えている, 聞く, or 教える. Use the plain form before か, and drop だ after nouns and な-adjectives (keep past and negative endings like だったか and じゃないか). Because a question word is already present, do not add どうか after か.
+    Example1: 次[つぎ]の 試験[しけん]が<b>いつ</b>ある<b>か</b> 教[おし]えてください。
+    Example1_Translation: Please tell me when the next exam is.
+    Example2: かぎを<b>どこ</b>に 置[お]いた<b>か</b>、 覚[おぼ]えていない。
+    Example2_Translation: I don't remember where I put the key.
+    Example3: このかばんが<b>だれ</b>のもの<b>か</b>、 知[し]っていますか。
+    Example3_Translation: Do you know whose bag this is?
+    Example4: 妹[いもうと]に、 誕生日[たんじょうび]に<b>何[なに]</b>が 欲[ほ]しい<b>か</b> 聞[き]いてみます。
+    Example4_Translation: I will try asking my younger sister what she wants for her birthday.
+    Example5: 彼[かれ]が<b>どんな</b> 音楽[おんがく]が 好[す]き<b>か</b>、 友達[ともだち]に 聞[き]いた。
+    Example5_Translation: I asked a friend what kind of music he likes.
+    Related_Similar:
+      - grammar: ～かどうか
+        level: N4
+        note: Embeds a yes-or-no question ("whether or not") when there is no question word, whereas Question word + ～か embeds a wh-question.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: Question word + か (indefinite pronoun)
+        level: N5
+        note: Attaches か directly to a question word to form an indefinite pronoun like だれか (someone), なにか (something), or どこか (somewhere), rather than closing an embedded question clause.
+        contrast: だれか来ました (Someone came) vs. だれが来たか分かりません (I don't know who came)
+    Notes:
+    SyllabusRef: n4/question-ka
+    Tags: JLPT::N4 JLPT::N4::ch13 needs_review
+
+  - GrammarID: "013_0003"
+    GrammarPoint: ～と言っていた・～と聞いた
+    Level: N4
+    Meaning: said that ~; heard that ~ (reporting speech or hearsay)
+    Formation: Plain form (V / い-adj / な-adj + だ / N + だ) + と言（い）っていた / と言（い）っていました / と聞（き）いた / と聞（き）きました
+    Explanation: Reports what someone said (～と言っていた) or what you heard from someone or another source (～と聞いた). Attach と to the plain form of the quoted clause—keeping だ after nouns and な-adjectives—or enclose a direct quote in 「…」 before と. The ～ていた form (言っていた) is standard for reporting someone's earlier statement because it presents their remark as information that still stands.
+    Example1: 山田[やまだ]さんは 明日[あした] 会社[かいしゃ]を 休[やす]む<b>と 言[い]っていました</b>。
+    Example1_Translation: Yamada-san said that he is taking tomorrow off from work.
+    Example2: ラジオの 天気予報[てんきよほう]で 明日[あした]は 雨[あめ]<b>だと 聞[き]きました</b>。
+    Example2_Translation: I heard on the radio weather forecast that it will rain tomorrow.
+    Example3: 姉[あね]は、この 町[まち]は 静[しず]か<b>だと 言[い]っていた</b>。
+    Example3_Translation: My older sister said that this town is quiet.
+    Example4: 友達[ともだち]から、 駅[えき]の 前[まえ]の 新[あたら]しい 店[みせ]は 安[やす]くておいしい<b>と 聞[き]いた</b>。
+    Example4_Translation: I heard from a friend that the new restaurant in front of the station is cheap and delicious.
+    Example5: 先生[せんせい]から、リーさんは 来月[らいげつ] 国[くに]に 帰[かえ]る<b>と 聞[き]きました</b>。
+    Example5_Translation: I heard from the teacher that Lee-san is returning to their home country next month.
+    Related_Similar:
+      - grammar: ～そうです (hearsay)
+        level: N4
+        note: Expresses hearsay ("I heard that ~") as a sentence-ending auxiliary without using a reporting verb like 言う or 聞く.
+      - grammar: ～って (quotative)
+        level: N4
+        note: Casual spoken counterpart of ～と used in everyday conversation (e.g., 来るって言っていた, おいしいって聞いた).
+      - grammar: ～と思う
+        level: N5
+        note: Uses the same quotative particle と after plain forms (including だ after nouns and な-adjectives), but reports a thought or opinion instead of speech or hearsay.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～と言う (naming)
+        level: N5
+        note: Uses と + 言う to state what something is called ("is called ~"), rather than reporting what someone said.
+        contrast: これは日本語で「傘」と言います (This is called "kasa" in Japanese) vs. 姉は傘を買ったと言っていました (My older sister said she bought an umbrella)
+    Notes:
+    SyllabusRef: n4/to-itte-ita-to-kiita
+    Tags: JLPT::N4 JLPT::N4::ch13 needs_review

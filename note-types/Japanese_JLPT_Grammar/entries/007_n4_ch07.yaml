@@ -1,0 +1,167 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "007_0001"
+    GrammarPoint: Time span + に + frequency
+    Level: N4
+    Meaning: ~ times per [time period]; rate or frequency per unit of time
+    Formation: Time span + に + Number / 何 + counter (e.g., 回（かい）, 度（ど）, 本（ほん）)
+    Explanation: Expresses how many times an action happens—or what quantity applies—within a given span of time, using the particle に to mean "per". Common time spans such as 一日（いちにち）, 一週間（いっしゅうかん）, and 一年（いちねん） are followed by a frequency counter like 回（かい） or 度（ど）, or by an object counter when stating a rate (such as buses per hour). Because frequency expressions function adverbially, no particle is attached after the counter.
+    Example1: 健康[けんこう]のために、<b>一週間[いっしゅうかん]に 三回[さんかい]</b> 運動[うんどう]しています。
+    Example1_Translation: For my health, I exercise three times a week.
+    Example2: この 薬[くすり]は<b>一日[いちにち]に 三回[さんかい]</b>、 食事[しょくじ]の 後[あと]で 飲[の]んでください。
+    Example2_Translation: Please take this medicine three times a day, after meals.
+    Example3: 家族[かぞく]みんなで<b>一年[いちねん]に 一度[いちど]</b> 海[うみ]へ 旅行[りょこう]に 行[い]く。
+    Example3_Translation: Our whole family goes on a trip to the beach once a year.
+    Example4: 空港[くうこう]へのバスは<b>一時間[いちじかん]に 二本[にほん]</b> 出[で]ている。
+    Example4_Translation: Two buses per hour depart for the airport.
+    Example5: <b>一週間[いっしゅうかん]に 何回[なんかい]</b> 料理[りょうり]を 作[つく]りますか。
+    Example5_Translation: How many times a week do you cook?
+    Related_Similar:
+      - grammar: ～ごとに
+        level: N4
+        note: Emphasizes regular repetition at every fixed interval or unit ("every ~"), whereas Time span + に + frequency counts how many times something happens within a period.
+      - grammar: ～おきに
+        level: N4
+        note: Expresses equal spacing between repeated occurrences ("at intervals of ~ / every other ~") rather than a total count per time span.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: に (point in time)
+        level: N5
+        note: Marks the specific point in time when an event occurs rather than a duration over which frequency is measured.
+        contrast: 七時に起きる (wake up at 7 o'clock) vs. 一日に三回薬を飲む (take medicine three times a day)
+    Notes:
+    SyllabusRef: n4/frequency-per-period
+    Tags: JLPT::N4 JLPT::N4::ch07 needs_review
+
+  - GrammarID: "007_0002"
+    GrammarPoint: ～ごとに
+    Level: N4
+    Meaning: every ~; for each ~; every time ~
+    Formation: N + ごとに / Time span・Quantity + ごとに / V-dict + ごとに
+    Explanation: Expresses regular repetition at fixed intervals ("every ~"), variation across individual units ("for each ~"), or a recurring event or gradual change each time an action occurs (with V-dict). Unlike ～おきに, which counts the gap left between occurrences for days or years, ～ごとに treats each interval directly as one full cycle (so 四年ごとに unambiguously means every four years). It is neutral in register and widely used in both speech and writing.
+    Example1: オリンピックは<b>四年[よねん]ごとに</b>あります。
+    Example1_Translation: The Olympics are held every four years.
+    Example2: 長[なが]く 勉強[べんきょう]する 時[とき]は、<b>一時間[いちじかん]ごとに</b> 休[やす]んだほうがいいです。
+    Example2_Translation: When studying for a long time, it is better to take a break every hour.
+    Example3: <b>国[くに]ごとに</b> 文化[ぶんか]や 習慣[しゅうかん]が 違[ちが]います。
+    Example3_Translation: Culture and customs differ for each country.
+    Example4: この 公園[こうえん]は<b>季節[きせつ]ごとに</b> 景色[けしき]が 変[か]わる。
+    Example4_Translation: The scenery in this park changes with every season.
+    Example5: 彼[かれ]の 日本語[にほんご]は<b>会[あ]うごとに</b> 上手[じょうず]になっている。
+    Example5_Translation: His Japanese gets better every time I meet him.
+    Related_Similar:
+      - grammar: ～おきに
+        level: N4
+        note: Expresses equal spacing between occurrences; for minutes or hours it overlaps with ～ごとに, but for days and years it counts the skipped gap rather than the full cycle.
+      - grammar: ～たびに
+        level: N3
+        note: Means "every time ~" like V-dict + ごとに, but highlights an event recurring on each occasion rather than progressive change or fixed numerical intervals.
+      - grammar: Time span + に + frequency
+        level: N4
+        note: States how many times something happens within a period (e.g., 一週間に三回) rather than repeating at each interval or unit.
+      - grammar: ～ずつ
+        level: N4
+        note: Specifies the equal amount allotted to each person or done in each step ("~ each / ~ at a time"), whereas ～ごとに focuses on repeating at each interval or distinguishing by unit ("every ~ / for each ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ごと
+        level: N2
+        note: Attaches to a noun without に to mean "whole / together with ~" (including the part normally removed), rather than "every ~ / each ~".
+        contrast: りんごを皮ごと食べる (eat an apple with the skin on) vs. 季節ごとに景色が変わる (the scenery changes with each season)
+    Notes:
+    SyllabusRef: n4/goto-ni
+    Tags: JLPT::N4 JLPT::N4::ch07 needs_review
+
+  - GrammarID: "007_0003"
+    GrammarPoint: ～おきに
+    Level: N4
+    Meaning: at intervals of ~; every other ~
+    Formation: Number + counter (time / distance / unit) + おきに
+    Explanation: Expresses equal spacing between repeated actions, events, or objects, derived from the verb 置く（おく, to leave a space or interval）. With days, years, or discrete units, ～おきに counts the skipped interval in between, so 一日おきに means "every other day" and 一つおきに means "every other one". With continuous spans like minutes or hours (e.g., 五分おきに), everyday usage treats it similarly to ～ごとに ("at five-minute intervals"). Unlike ～ごとに, it attaches only to numbers with counters, never to verbs or plain nouns.
+    Example1: 父[ちち]は<b>一日[いちにち]おきに</b> 公園[こうえん]を 走[はし]っています。
+    Example1_Translation: My father runs in the park every other day.
+    Example2: 朝[あさ]の 電車[でんしゃ]は<b>五分[ごふん]おきに</b> 来[く]るから 便利[べんり]だ。
+    Example2_Translation: The morning trains come at five-minute intervals, so it's convenient.
+    Example3: この 部屋[へや]では、 席[せき]に<b>一[ひと]つおきに</b> 座[すわ]ってください。
+    Example3_Translation: In this room, please sit in every other seat.
+    Example4: 道[みち]の 横[よこ]に、 木[き]が<b>三[さん]メートルおきに</b> 並[なら]んでいる。
+    Example4_Translation: Trees are lined up at three-meter intervals along the side of the road.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ごとに
+        level: N4
+        note: Means "every ~" and attaches to time spans, nouns, or verbs; unlike ～おきに, it counts the whole cycle rather than the skipped interval (e.g., 二日ごとに = every 2 days vs. 二日おきに = every 3rd day).
+      - grammar: Time span + に + frequency
+        level: N4
+        note: Counts how many occurrences fit inside a period (e.g., 一週間に二回) rather than spacing out equal intervals between occurrences.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ておく
+        level: N4
+        note: Uses the same verb 置く（おく） after a verb て-form to mean doing something in advance as preparation, rather than expressing regular intervals after a counter.
+        contrast: 予約しておく (make a reservation in advance) vs. 一日おきに走る (run every other day)
+    Notes:
+    SyllabusRef: n4/oki-ni
+    Tags: JLPT::N4 JLPT::N4::ch07 needs_review
+
+  - GrammarID: "007_0004"
+    GrammarPoint: ～ずつ
+    Level: N4
+    Meaning: each; at a time; little by little
+    Formation: Number + counter + ずつ / 少し・ちょっと + ずつ
+    Explanation: Indicates equal distribution ("~ each / ~ per person") or steady, incremental progression ("~ at a time / little by little"). It attaches directly to a number with a counter (such as 二枚ずつ, 一つずつ, 五ページずつ) or to a small-amount adverb like 少しずつ. Because the phrase acts adverbially, no particle is placed immediately after ずつ before the verb.
+    Example1: この 紙[かみ]を 一人[ひとり]<b>二枚[にまい]ずつ</b> 取[と]ってください。
+    Example1_Translation: Please take two sheets of this paper each.
+    Example2: 毎日[まいにち] 練習[れんしゅう]していたら、<b>少[すこ]しずつ</b> 上手[じょうず]になってきた。
+    Example2_Translation: As I kept practicing every day, I've been getting better little by little.
+    Example3: 質問[しつもん]がたくさんあるので、<b>一[ひと]つずつ</b> 答[こた]えます。
+    Example3_Translation: There are many questions, so I will answer them one at a time.
+    Example4: 寝[ね]る 前[まえ]に、 小説[しょうせつ]を<b>五[ご]ページずつ</b> 読[よ]んでいる。
+    Example4_Translation: Before going to bed, I read the novel five pages at a time.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ごとに
+        level: N4
+        note: Focuses on repeating at each interval or distinguishing by unit ("every ~ / for each ~"), whereas ～ずつ specifies the equal amount allotted to each person or done in each step.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/zutsu
+    Tags: JLPT::N4 JLPT::N4::ch07 needs_review
+
+  - GrammarID: "007_0005"
+    GrammarPoint: ～かかる (time and cost)
+    Level: N4
+    Meaning: to take (time); to cost (money)
+    Formation: Time duration・Amount of money + (が) + かかる
+    Explanation: Expresses how much time an activity or journey takes, or how much money something costs. Specific durations and amounts (such as 十五分 or 三万円) function adverbially and typically precede かかる directly without が, whereas general nouns like 時間（じかん） and お金（かね） take が (時間がかかる, お金がかかる). Because かかる is intransitive, the time or cost—not the person—serves as the grammatical subject.
+    Example1: 家[いえ]から 駅[えき]まで 歩[ある]いて<b>十五分[じゅうごふん]かかります</b>。
+    Example1_Translation: It takes fifteen minutes on foot from my house to the station.
+    Example2: パソコンの 修理[しゅうり]に<b>三万円[さんまんえん]かかった</b>。
+    Example2_Translation: Repairing the computer cost 30,000 yen.
+    Example3: この 料理[りょうり]は 準備[じゅんび]に<b>時間[じかん]がかかります</b>。
+    Example3_Translation: This dish takes time to prepare.
+    Example4: 車[くるま]を 持[も]っていると、 毎年[まいとし]<b>お 金[かね]がかかる</b>。
+    Example4_Translation: If you own a car, it costs money every year.
+    Example5: ここから 空港[くうこう]まで、 電車[でんしゃ]で<b>どのぐらいかかりますか</b>。
+    Example5_Translation: About how long does it take to get to the airport from here by train?
+    Related_Similar:
+      - grammar: ～かける (to spend time/money)
+        level: N4
+        note: Transitive counterpart emphasizing a person intentionally spending or investing time or money on something (時間をかける), whereas ～かかる is intransitive and states what is required.
+      - grammar: ～する (price)
+        level: N5
+        note: States the purchase price of an item itself (この靴は一万円する), whereas ～かかる describes expenses, fees, repairs, and overall costs of an activity.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: かかる (other meanings)
+        level: N4
+        note: The verb かかる has many other everyday uses such as a lock fastening (鍵がかかる) or a phone ringing (電話がかかる); a time or money expression identifies the "take/cost" meaning.
+        contrast: 十分かかる (take ten minutes) vs. 鍵がかかる (be locked)
+    Notes:
+    SyllabusRef: n4/ga-kakaru
+    Tags: JLPT::N4 JLPT::N4::ch07 needs_review

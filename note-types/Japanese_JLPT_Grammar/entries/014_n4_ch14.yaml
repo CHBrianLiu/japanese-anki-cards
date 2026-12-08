@@ -1,0 +1,339 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "014_0001"
+    GrammarPoint: Volitional form (～(よ)う)
+    Level: N4
+    Meaning: let's ~; shall we / shall I ~; I think I'll ~ (casual suggestion, invitation, offer, or self-directed intention)
+    Formation: "う-verb (～u → ～o + う) / る-verb (～る → ～よう) / irregular: する → しよう, 来る（くる） → こよう"
+    Explanation: The plain equivalent of ～ましょう, used among friends and family to propose doing something together ("let's ~"), offer help ("shall I ~?"), or state a spontaneous decision to oneself ("I think I'll ~"). For う-verbs, shift the final u-row kana to the o-row and add う (e.g., 行く → 行こう, 飲む → 飲もう); for る-verbs, replace る with よう (e.g., 食べる → 食べよう); and memorize the irregular forms する → しよう and 来る（くる） → こよう. It also serves as the base for patterns like ～(よ)うと思う and ～(よ)うとする.
+    Example1: 天気[てんき]がいいから、 公園[こうえん]へ<b>行[い]こう</b>よ。
+    Example1_Translation: The weather is nice, so let's go to the park!
+    Example2: おなかがすいたね。 駅[えき]の 前[まえ]で 昼[ひる]ごはんを<b>食[た]べよう</b>。
+    Example2_Translation: I'm hungry. Let's eat lunch in front of the station.
+    Example3: 明日[あした]テストがあるから、 一緒[いっしょ]に<b>勉強[べんきょう]しよう</b>。
+    Example3_Translation: We have a test tomorrow, so let's study together.
+    Example4: この 店[みせ]、とてもおいしいな。また 今度[こんど]も<b>来[こ]よう</b>。
+    Example4_Translation: This restaurant is really delicious. I think I'll come here again next time.
+    Example5: 重[おも]そうだね。 荷物[にもつ]を<b>持[も]とう</b>か。
+    Example5_Translation: That looks heavy. Shall I carry your bag for you?
+    Related_Similar:
+      - grammar: ～ましょう
+        level: N5
+        note: Polite equivalent of the volitional form used to make suggestions ("let's ~") or offers ("shall I ~?") in polite speech.
+      - grammar: ～(よ)うと思います
+        level: N4
+        note: Combines the volitional form with と思う to state a personal intention or plan rather than making a direct suggestion.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ようです (inference)
+        level: N4
+        note: Attaches to plain forms (or N + の) to express inference or resemblance ("it seems like ~"), rather than being a verb conjugation expressing volition.
+        contrast: 食べよう (Let's eat) vs. 食べるようです (It seems they will eat)
+    Notes:
+    SyllabusRef: n4/volitional-form
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0002"
+    GrammarPoint: ～(よ)うと思います
+    Level: N4
+    Meaning: I think I will ~; I intend to ~; I'm planning to ~
+    Formation: V-volitional + と思います / と思っています
+    Explanation: Expresses the speaker's intention or plan to do something. Using と思います typically conveys a decision made on the spot or a general personal intention, while the progressive form と思っています implies an ongoing intention that the speaker has been considering for some time (and is also used to report a third party's intention). In casual speech, と思います shortens to と思う.
+    Example1: 今日[きょう]は 疲[つか]れましたから、 早[はや]く<b>寝[ね]ようと 思[おも]います</b>。
+    Example1_Translation: I'm tired today, so I think I'll go to bed early.
+    Example2: 大学[だいがく]を 卒業[そつぎょう]したら、 外国[がいこく]で<b>働[はたら]こうと 思[おも]っています</b>。
+    Example2_Translation: After I graduate from university, I'm thinking of working abroad.
+    Example3: 部屋[へや]が 汚[きたな]いから、 週末[しゅうまつ]に<b>掃除[そうじ]しようと 思[おも]う</b>。
+    Example3_Translation: My room is messy, so I think I'll clean it on the weekend.
+    Example4: 兄[あに]は 来年[らいねん]、 新[あたら]しい 車[くるま]を<b>買[か]おうと 思[おも]っています</b>。
+    Example4_Translation: My older brother is thinking of buying a new car next year.
+    Example5: 日本語[にほんご]が 話[はな]せるようになりたいから、 毎日[まいにち]<b>練習[れんしゅう]しようと 思[おも]っている</b>。
+    Example5_Translation: Because I want to become able to speak Japanese, I've been intending to practice every day.
+    Related_Similar:
+      - grammar: ～つもりです
+        level: N5
+        note: Expresses a firmer, more settled intention ("intend to ~") than ～(よ)うと思います, which sounds more tentative or spontaneous.
+      - grammar: ～予定です
+        level: N4
+        note: Describes an arranged schedule or formal plan rather than a personal intention or thought.
+      - grammar: ～ことにする
+        level: N4
+        note: Emphasizes actively making a concrete decision, whereas ～(よ)うと思います expresses an intention that may still be under consideration.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～と思います
+        level: N5
+        note: Follows a plain-form clause (not the volitional form) to express an opinion or conjecture ("I think that ~") rather than a personal intention.
+        contrast: 行くと思います (I think they will go) vs. 行こうと思います (I think I will go)
+    Notes:
+    SyllabusRef: n4/you-to-omou
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0003"
+    GrammarPoint: ～予定です
+    Level: N4
+    Meaning: to be scheduled to ~; to be planned to ~
+    Formation: V-dict + 予定です（予定だ） / N + の + 予定です（予定だ）
+    Explanation: States a fixed schedule, itinerary, or official plan ("is scheduled to ~" / "is planned for ~"). It attaches directly to a verb's dictionary form or to a noun via の. Because 予定（よてい） focuses on an established arrangement rather than personal willpower, it is commonly used for travel itineraries, meetings, events, and work schedules, and can freely describe both one's own plans and others' or organizations' schedules.
+    Example1: 来週[らいしゅう]の 月曜日[げつようび]に 大阪[おおさか]へ<b>行[い]く 予定[よてい]です</b>。
+    Example1_Translation: I am scheduled to go to Osaka next Monday.
+    Example2: 夏休[なつやす]みの 旅行[りょこう]は 一週間[いっしゅうかん]<b>の 予定[よてい]です</b>。
+    Example2_Translation: Our summer vacation trip is scheduled to be one week.
+    Example3: さっき 聞[き]いたけど、 飛行機[ひこうき]は 五時[ごじ]に<b>着[つ]く 予定[よてい]だ</b>よ。
+    Example3_Translation: I just heard that the airplane is scheduled to arrive at five o'clock.
+    Example4: 本当[ほんとう]は 海[うみ]へ<b>行[い]く 予定[よてい]でした</b>が、 雨[あめ]でやめました。
+    Example4_Translation: We were originally scheduled to go to the beach, but we canceled because of the rain.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～つもりです
+        level: N5
+        note: Expresses personal intention or resolve ("I intend to ~"), whereas ～予定です expresses a set schedule or official plan and can be used for events and timetables.
+      - grammar: ～(よ)うと思います
+        level: N4
+        note: Expresses a personal, often tentative intention rather than a confirmed schedule.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/yotei-da
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0004"
+    GrammarPoint: ～ことにする
+    Level: N4
+    Meaning: to decide to ~; to make it a rule to ~
+    Formation: V-dict + ことにする / V-ない + ことにする
+    Explanation: Expresses a personal, deliberate decision made by the speaker (or subject) to do or not do an action. The past tense ～ことにした reports a decision already made ("decided to ~"), while the progressive ～ことにしている expresses an ongoing personal rule or habit that one has decided to follow ("make it a rule to ~"). Attach it to the dictionary form for positive decisions and to the ない-form for decisions not to do something.
+    Example1: 運動[うんどう]のために、 駅[えき]まで<b>歩[ある]くことにしました</b>。
+    Example1_Translation: For exercise, I decided to walk to the station.
+    Example2: お 金[かね]がないから、 今月[こんげつ]は 新[あたら]しい 服[ふく]を<b>買[か]わないことにした</b>。
+    Example2_Translation: I don't have money, so I decided not to buy new clothes this month.
+    Example3: いろいろ 考[かんが]えましたが、やっぱり 日本[にほん]で<b>働[はたら]くことにします</b>。
+    Example3_Translation: I thought about it a lot, and I'm deciding to work in Japan after all.
+    Example4: 寝[ね]る 前[まえ]に、 必[かなら]ず 日本語[にほんご]の 本[ほん]を<b>読[よ]むことにしています</b>。
+    Example4_Translation: I make it a rule to always read a Japanese book before going to bed.
+    Example5: 体[からだ]に 悪[わる]いから、 夜[よる]は 甘[あま]いものを<b>食[た]べないことにしている</b>。
+    Example5_Translation: Because it's bad for my health, I make it a rule not to eat sweet things at night.
+    Related_Similar:
+      - grammar: ～にする
+        level: N4
+        note: Selects a noun option ("decide on [noun]"), whereas ～ことにする decides on an action expressed by a verb.
+      - grammar: ～(よ)うと思います
+        level: N4
+        note: Expresses an intention or thought ("I think I will ~"), whereas ～ことにする highlights a clear, active decision.
+    Related_Opposite:
+      - grammar: ～ことになる
+        level: N4
+        note: Expresses a decision or outcome determined by external circumstances or someone else rather than the speaker's own choice.
+    Related_LookAlike:
+      - grammar: ～ことになる
+        level: N4
+        note: Differs only in する vs. なる, shifting the nuance from a personal decision (～ことにする) to an externally decided arrangement (～ことになる).
+        contrast: 日本へ行くことにした (I decided to go to Japan) vs. 日本へ行くことになった (It was decided that I would go to Japan)
+    Notes:
+    SyllabusRef: n4/koto-ni-suru
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0005"
+    GrammarPoint: ～ことになる
+    Level: N4
+    Meaning: it has been decided that ~; it turns out that ~; it is the rule that ~
+    Formation: V-dict + ことになる / V-ない + ことになる
+    Explanation: Expresses a decision, arrangement, or outcome brought about by external circumstances, a group, or an authority rather than the speaker's own unilateral choice. The past form ～ことになった announces a newly reached decision ("it has been decided that ~"), while the progressive ～ことになっている states an established rule, regulation, or scheduled arrangement ("it is the rule/custom that ~"). Even when the speaker was involved in the decision, ～ことになる is often used to sound modest or objective.
+    Example1: 来月[らいげつ]から 東京[とうきょう]で<b>働[はたら]くことになりました</b>。
+    Example1_Translation: It has been decided that I will work in Tokyo starting next month.
+    Example2: 台風[たいふう]が 来[く]るから、 明日[あした]は 海[うみ]へ<b>行[い]かないことになった</b>。
+    Example2_Translation: Because a typhoon is coming, it was decided that we won't go to the beach tomorrow.
+    Example3: この 学校[がっこう]では、 教室[きょうしつ]で 日本語[にほんご]だけ<b>話[はな]すことになっています</b>。
+    Example3_Translation: At this school, the rule is that you speak only Japanese in the classroom.
+    Example4: 日本[にほん]では、 家[いえ]の 中[なか]で 靴[くつ]を<b>履[は]かないことになっている</b>。
+    Example4_Translation: In Japan, the custom is that you don't wear shoes inside the house.
+    Example5: ここで 電車[でんしゃ]を 降[お]りると、 駅[えき]から 二十分[にじゅっぷん]も<b>歩[ある]くことになります</b>。
+    Example5_Translation: If we get off the train here, it will mean walking a full twenty minutes from the station.
+    Related_Similar:
+      - grammar: ～ことになっています
+        level: N4
+        note: Resulting-state form focusing specifically on an established rule, social custom, or prearranged schedule.
+      - grammar: ～予定です
+        level: N4
+        note: States a planned schedule or timetable, whereas ～ことになっている emphasizes an established rule, policy, or decided arrangement.
+    Related_Opposite:
+      - grammar: ～ことにする
+        level: N4
+        note: Expresses a decision made by the speaker's own choice rather than an external decision, rule, or resulting outcome.
+    Related_LookAlike:
+      - grammar: ～ことにする
+        level: N4
+        note: Differs only in なる vs. する, shifting from an externally decided outcome or rule (～ことになる) to a personal decision (～ことにする).
+        contrast: 東京で働くことになった (It was decided that I would work in Tokyo) vs. 東京で働くことにした (I decided to work in Tokyo)
+      - grammar: ～ようになる
+        level: N4
+        note: Expresses a gradual change in ability or habit ("come to be able to / start to"), whereas ～ことになる expresses a decision, rule, or logical result.
+        contrast: 日本語を話すようになった (came to speak Japanese) vs. 日本語を話すことになった (it was decided to speak Japanese)
+    Notes:
+    SyllabusRef: n4/koto-ni-naru
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0006"
+    GrammarPoint: ～ことになっています
+    Level: N4
+    Meaning: it is the rule that ~; it is arranged/scheduled that ~; it is supposed to ~
+    Formation: V-dict + ことになっています（ことになっている） / V-ない + ことになっています（ことになっている）
+    Explanation: The resulting-state form of ～ことになる, used to describe an established rule, regulation, social custom, or prearranged schedule ("it is the rule that ~" / "is supposed to ~"). Unlike ～ことにしています, which states a personal habit chosen by the speaker, ～ことになっています presents the arrangement as an external system or standing decision. It attaches to the dictionary form for required or scheduled actions and to the ない-form for rules against doing something.
+    Example1: このクラスでは、 毎週[まいしゅう]の 金曜日[きんようび]に 宿題[しゅくだい]を<b>出[だ]すことになっています</b>。
+    Example1_Translation: In this class, the rule is that we hand in homework every Friday.
+    Example2: この 会社[かいしゃ]では、 休[やす]みの 日[ひ]に 仕事[しごと]のメールを<b>送[おく]らないことになっています</b>。
+    Example2_Translation: At this company, the rule is that you don't send work emails on days off.
+    Example3: 来週[らいしゅう]の 会議[かいぎ]は、 午前十時[ごぜんじゅうじ]から<b>始[はじ]まることになっています</b>。
+    Example3_Translation: Next week's meeting is supposed to start at ten in the morning.
+    Example4: うちでは、 晩[ばん]ごはんのあとで 弟[おとうと]が 皿[さら]を<b>洗[あら]うことになっている</b>。
+    Example4_Translation: In my family, the rule is that my younger brother washes the dishes after dinner.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ことになる
+        level: N4
+        note: Base form focusing on the moment an external decision or outcome happens (often past ～ことになった), whereas ～ことになっています describes the resulting standing rule or schedule.
+      - grammar: ～予定です
+        level: N4
+        note: Expresses a planned schedule or timetable, whereas ～ことになっています also covers rules, regulations, and official arrangements.
+    Related_Opposite:
+      - grammar: ～ことにしています
+        level: N4
+        note: Describes a personal rule or habit chosen by oneself rather than an external rule or institutional arrangement.
+    Related_LookAlike:
+      - grammar: ～ことにしています
+        level: N4
+        note: Differs only in なる vs. する, distinguishing an external rule or schedule (～ことになっています) from a self-imposed habit (～ことにしています).
+        contrast: 九時に来ることになっています (The rule/schedule is to arrive at nine) vs. 九時に来ることにしています (I make it a personal rule to arrive at nine)
+    Notes:
+    SyllabusRef: n4/koto-ni-natte-iru
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0007"
+    GrammarPoint: ～ようになる
+    Level: N4
+    Meaning: to come to ~; to become able to ~; to start to ~
+    Formation: V-dict (often potential) + ようになる (negative changes normally use V-なくなる)
+    Explanation: Expresses a gradual change of state, ability, or habit over time—something that was previously not the case becomes true ("come to ~" / "become able to ~"). It frequently pairs with potential verbs to describe newly acquired skills (e.g., 話せるようになる, "become able to speak"), or with non-potential verbs to describe new habits or circumstances ("come to ~"). Note that negative changes of state, ability, or habit ("stopped ~ing" / "no longer ~") normally use V-なくなる (e.g., 食べなくなる, 読めなくなる) rather than V-ないようになる.
+    Example1: たくさん 練習[れんしゅう]して、 自転車[じてんしゃ]に<b>乗[の]れるようになりました</b>。
+    Example1_Translation: By practicing a lot, I became able to ride a bicycle.
+    Example2: 日本[にほん]に 来[き]てから、よく 魚[さかな]を<b>食[た]べるようになった</b>。
+    Example2_Translation: Since coming to Japan, I've come to eat fish often.
+    Example3: めがねをかけて、 黒板[こくばん]の 字[じ]がよく<b>見[み]えるようになりました</b>。
+    Example3_Translation: After putting on glasses, I became able to see the letters on the blackboard clearly.
+    Example4: もっと 勉強[べんきょう]して、 日本語[にほんご]の 新聞[しんぶん]が<b>読[よ]めるようになりたいです</b>。
+    Example4_Translation: I want to study more and become able to read Japanese newspapers.
+    Example5: 新[あたら]しい 橋[はし]ができたから、 駅[えき]まで 十分[じゅっぷん]で<b>行[い]けるようになった</b>。
+    Example5_Translation: Because a new bridge was built, it has become possible to get to the station in ten minutes.
+    Related_Similar:
+      - grammar: ～くなる・～になる
+        level: N5
+        note: Expresses a change of state with adjectives and nouns (e.g., 暖かくなる), whereas ～ようになる expresses a change in ability, habit, or state with verbs.
+    Related_Opposite:
+      - grammar: ～ようにする
+        level: N4
+        note: Expresses deliberate, ongoing effort to achieve or avoid an action rather than a gradual change that comes about over time.
+    Related_LookAlike:
+      - grammar: ～ことになる
+        level: N4
+        note: Expresses an external decision, rule, or outcome rather than a gradual change in ability or habit.
+        contrast: 日本語が話せるようになった (became able to speak Japanese) vs. 日本語で話すことになった (it was decided that we would speak in Japanese)
+      - grammar: ～ようにする
+        level: N4
+        note: Differs only in する vs. なる, shifting from a resulting change (～ようになる) to conscious effort (～ようにする).
+        contrast: 野菜を食べるようになった (came to eat vegetables) vs. 野菜を食べるようにする (make an effort to eat vegetables)
+    Notes:
+    SyllabusRef: n4/you-ni-naru
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0008"
+    GrammarPoint: ～ようにする
+    Level: N4
+    Meaning: to try to ~; to make sure to ~; to make an effort to ~
+    Formation: V-dict + ようにする / V-ない + ようにする
+    Explanation: Expresses conscious, deliberate effort to bring about or avoid an action ("try to ~" / "make sure to ~"). It is very commonly used in the progressive form ～ようにしている to describe an ongoing personal effort or healthy habit, and in the request form ～ようにしてください to politely remind or advise someone to be careful to do (or not do) something. Attach it to the dictionary form for positive efforts and to the ない-form for things one tries to avoid.
+    Example1: 体[からだ]のために、たくさん 野菜[やさい]を<b>食[た]べるようにしています</b>。
+    Example1_Translation: For my health, I try to eat plenty of vegetables.
+    Example2: 寝[ね]られなくなるから、 夜[よる]はコーヒーを<b>飲[の]まないようにしている</b>。
+    Example2_Translation: Because I won't be able to sleep, I try not to drink coffee at night.
+    Example3: 大事[だいじ]なテストなので、 明日[あした]は<b>遅[おく]れないようにしてください</b>。
+    Example3_Translation: It's an important test, so please make sure not to be late tomorrow.
+    Example4: 部屋[へや]を 出[で]るときは、 必[かなら]ず 電気[でんき]を<b>消[け]すようにしてください</b>。
+    Example4_Translation: When leaving the room, please make sure to turn off the lights.
+    Example5: これからはもっと 早[はや]く<b>起[お]きるようにする</b>よ。
+    Example5_Translation: From now on, I'll make sure to wake up earlier.
+    Related_Similar:
+      - grammar: ～ことにする
+        level: N4
+        note: Expresses a firm, concrete decision ("decide to ~"), whereas ～ようにする emphasizes ongoing effort or trying to be careful ("try to / make sure to ~").
+    Related_Opposite:
+      - grammar: ～ようになる
+        level: N4
+        note: Describes a gradual change that happens over time rather than a deliberate effort by the subject.
+    Related_LookAlike:
+      - grammar: ～ことにする
+        level: N4
+        note: Both express personal volition, but ～ことにする states a clear decision while ～ようにする expresses making a conscious effort.
+        contrast: 毎日走ることにした (I decided to run every day) vs. 毎日走るようにしている (I try to run every day)
+      - grammar: ～ようになる
+        level: N4
+        note: Differs only in なる vs. する, distinguishing an achieved change (～ようになる) from active effort (～ようにする).
+        contrast: 早く起きるようになった (came to wake up early) vs. 早く起きるようにする (make an effort to wake up early)
+    Notes:
+    SyllabusRef: n4/you-ni-suru
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0009"
+    GrammarPoint: だんだん・どんどん
+    Level: N4
+    Meaning: gradually (だんだん); rapidly / steadily / vigorously (どんどん)
+    Formation: だんだん + V / Adj (～くなる・～になる) | どんどん + V (action/change) / Adj (～くなる・～になる)
+    Explanation: Both are adverbs that describe progressive change, often paired with ～くなる・～になる or ～ていく・～てくる. だんだん emphasizes a slow, gradual, step-by-step change over time ("gradually" / "little by little"), such as seasons turning warmer or skills slowly improving. どんどん emphasizes rapid, vigorous, or continuous momentum ("rapidly" / "steadily" / "without hesitation"), and can also encourage someone to act freely (e.g., どんどん質問してください, "please feel free to ask questions without hesitation").
+    Example1: もうすぐ 春[はる]なので、<b>だんだん</b> 暖[あたた]かくなってきました。
+    Example1_Translation: Spring is almost here, so it has gradually been getting warmer.
+    Example2: たくさん 練習[れんしゅう]して、ピアノが<b>だんだん</b> 上手[じょうず]になった。
+    Example2_Translation: Through lots of practice, I gradually got better at the piano.
+    Example3: 最近[さいきん]、 駅前[えきまえ]に 新[あたら]しいビルが<b>どんどん</b> 建[た]っています。
+    Example3_Translation: Recently, new buildings are going up rapidly in front of the station.
+    Example4: 雨[あめ]が<b>どんどん</b> 強[つよ]くなってきたから、 傘[かさ]を 買[か]った。
+    Example4_Translation: The rain started getting rapidly heavier, so I bought an umbrella.
+    Example5: わからないことがあったら、<b>どんどん</b> 質問[しつもん]してください。
+    Example5_Translation: If there is anything you don't understand, please feel free to ask questions without hesitation.
+    Related_Similar:
+      - grammar: ますます
+        level: N3
+        note: Means "more and more / increasingly" for something already underway, whereas だんだん describes gradual progression and どんどん emphasizes fast, energetic momentum.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/dandan-dondon
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review
+
+  - GrammarID: "014_0010"
+    GrammarPoint: やっと・とうとう
+    Level: N4
+    Meaning: at last / finally with relief (やっと); finally / at last / in the end (とうとう)
+    Formation: やっと + V (usually past) / とうとう + V (usually past)
+    Explanation: Both mean "finally" or "at last" when a long-awaited or long-developing outcome is reached, usually with a past-tense predicate. やっと carries a strong nuance of relief or satisfaction after effort, struggle, or waiting, and is used only for positive or desired outcomes (it can also mean "barely"). とうとう focuses neutrally on reaching an inevitable or long-expected conclusion and is frequently used for negative, sad, or bittersweet outcomes—such as something breaking, ending, or rain starting—as well as long-awaited milestones.
+    Example1: 三時間[さんじかん]も 探[さが]して、<b>やっと</b> 鍵[かぎ]が 見[み]つかりました。
+    Example1_Translation: After searching for three whole hours, I finally found my key.
+    Example2: ずっと 勉強[べんきょう]して、<b>やっと</b> 試験[しけん]に 合格[ごうかく]した。
+    Example2_Translation: I studied continuously and finally passed the exam.
+    Example3: 十年[じゅうねん]も 使[つか]ったパソコンが、<b>とうとう</b> 壊[こわ]れてしまいました。
+    Example3_Translation: The computer I had used for ten years finally broke down.
+    Example4: 一時間[いちじかん]も 待[ま]ったけど、 友達[ともだち]は<b>とうとう</b> 来[こ]なかった。
+    Example4_Translation: I waited a whole hour, but in the end my friend never came.
+    Example5: 楽[たの]しかった 夏休[なつやす]みも、<b>とうとう</b> 終[お]わってしまいました。
+    Example5_Translation: Our fun summer vacation has finally come to an end.
+    Related_Similar:
+      - grammar: ついに
+        level: N3
+        note: Close synonym of とうとう meaning "finally / at last" for both positive and negative results, though ついに sounds slightly more formal or dramatic.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/yatto-toutou
+    Tags: JLPT::N4 JLPT::N4::ch14 needs_review

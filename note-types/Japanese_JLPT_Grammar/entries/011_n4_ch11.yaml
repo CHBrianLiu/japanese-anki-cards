@@ -1,0 +1,370 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "011_0001"
+    GrammarPoint: ～て・～くて・～で・～なくて (reason)
+    Level: N4
+    Meaning: because of ~; due to ~ (triggering a state or reaction)
+    Formation: "V-て / V-なくて / い-adj (～い → ～くて) / な-adj (stem) + で / N + で"
+    Explanation: Uses the て-form of verbs, adjectives, or nouns to state a direct cause or trigger for the result in the second clause. The second clause normally expresses an uncontrollable emotion, physical reaction, inability, or resulting state rather than a deliberate choice. Unlike ～から or ～ので, it generally cannot be followed by commands, requests, or invitations.
+    Example1: そのニュースを<b>聞[き]いて</b>、びっくりしました。
+    Example1_Translation: I was surprised to hear that news.
+    Example2: この 問題[もんだい]は<b>難[むずか]しくて</b>、よくわかりません。
+    Example2_Translation: This problem is so difficult that I don't really understand it.
+    Example3: 仕事[しごと]が<b>大変[たいへん]で</b>、 昨日[きのう]は 寝[ね]られなかった。
+    Example3_Translation: Work was so tough that I couldn't sleep yesterday.
+    Example4: 台風[たいふう]<b>で</b>、 電車[でんしゃ]が 止[と]まってしまった。
+    Example4_Translation: The train stopped because of the typhoon.
+    Example5: 駅[えき]までの 道[みち]が<b>わからなくて</b>、 困[こま]りました。
+    Example5_Translation: I didn't know the way to the station, so I was at a loss.
+    Related_Similar:
+      - grammar: ～から
+        level: N5
+        note: States a subjective reason and can freely precede volitional actions, requests, or invitations, whereas ～て-reason is limited to natural results or reactions.
+      - grammar: ～ので
+        level: N5
+        note: Gives a softer, objective reason and allows volitional main clauses, while ～て-reason links a trigger directly to an uncontrollable outcome or feeling.
+      - grammar: ～ため・～ために (cause)
+        level: N4
+        note: Formal or written expression of cause used in news and announcements, whereas ～て・～くて・～で・～なくて is everyday and conversational.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～て (sequence / listing)
+        level: N5
+        note: Uses the same て-form simply to connect sequential actions or parallel states without a cause-and-effect link.
+        contrast: 朝起きて顔を洗う (wake up and wash one's face) vs. ニュースを聞いて驚く (be surprised upon hearing the news)
+    Notes:
+    SyllabusRef: n4/te-reason
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0002"
+    GrammarPoint: ～し
+    Level: N4
+    Meaning: and (what's more); because ~ (listing reasons or traits)
+    Formation: "V-plain / い-adj / な-adj + だ / N + だ + し (polite: V-ます / ～です + し)"
+    Explanation: Lists one or more reasons, qualities, or facts that support a conclusion, implying "and besides that, there are other reasons too." It often appears in pairs (～し、～し), though a single ～し can also softly give one reason while hinting at additional unstated factors. Listed items normally share the same positive or negative evaluative direction, and も frequently replaces は or が in added clauses.
+    Example1: この 店[みせ]は<b>安[やす]いし</b>、 料理[りょうり]も<b>おいしいし</b>、よく 来[き]ます。
+    Example1_Translation: This restaurant is cheap and the food is delicious too, so I come here often.
+    Example2: あのホテルは<b>静[しず]かだし</b>、 駅[えき]からも 歩[ある]いて<b>行[い]けるし</b>、とても 便利[べんり]だ。
+    Example2_Translation: That hotel is quiet and you can walk there from the station too, so it's very convenient.
+    Example3: 今日[きょう]は 仕事[しごと]が<b>休[やす]みだし</b>、 映画[えいが]でも 見[み]に 行[い]きませんか。
+    Example3_Translation: I have work off today anyway, so why don't we go see a movie?
+    Example4: 雨[あめ]も<b>降[ふ]っているし</b>、 少[すこ]し<b>疲[つか]れたし</b>、 今日[きょう]は 家[いえ]で 休[やす]もう。
+    Example4_Translation: It's raining and I'm a little tired too, so let's rest at home today.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～から
+        level: N5
+        note: Presents a single direct reason, whereas ～し enumerates multiple contributing reasons or hints at other unstated ones.
+      - grammar: ～ので
+        level: N5
+        note: Gives one objective cause in a polite, softened way rather than stacking multiple supporting points.
+      - grammar: それに
+        level: N4
+        note: Sentence-initial conjunction ("moreover; besides") that adds another point in a separate sentence, often paired with ～し.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/shi-reasons
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0003"
+    GrammarPoint: それに
+    Level: N4
+    Meaning: moreover; besides; in addition
+    Formation: Sentence 1。それに、Sentence 2
+    Explanation: A sentence-initial conjunction that adds another fact or reason reinforcing the same impression or conclusion as the previous sentence. Both sentences must point in the same positive or negative evaluative direction (for instance, two appealing traits or two drawbacks). It works naturally in both everyday conversation and writing.
+    Example1: このかばんは 軽[かる]いです。<b>それに</b>、 値段[ねだん]も 安[やす]いです。
+    Example1_Translation: This bag is light. Moreover, the price is low too.
+    Example2: 今日[きょう]は 風[かぜ]が 強[つよ]い。<b>それに</b>、とても 寒[さむ]い。
+    Example2_Translation: The wind is strong today. Besides, it's very cold.
+    Example3: 山田[やまだ]さんは 英語[えいご]が 上手[じょうず]です。<b>それに</b>、 歌[うた]もとてもうまいです。
+    Example3_Translation: Yamada-san is good at English. In addition, she is also a great singer.
+    Example4: この 部屋[へや]は 少[すこ]し 暗[くら]いです。<b>それに</b>、 駅[えき]から 遠[とお]いので 困[こま]ります。
+    Example4_Translation: This room is a bit dark. On top of that, it's far from the station, which is inconvenient.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～し
+        level: N4
+        note: Joins multiple supporting points inside a single sentence, whereas それに begins a new sentence to add an extra point.
+      - grammar: また
+        level: N5
+        note: Adds another fact or item neutrally ("also; furthermore") without それに's sense of piling on another reason for the same evaluation.
+      - grammar: しかも
+        level: N3
+        note: Adds an even more striking or emphatic point ("moreover; and what's more") than それに.
+    Related_Opposite:
+      - grammar: それでも
+        level: N4
+        note: Introduces a contrasting outcome ("even so; nevertheless") instead of adding another supporting point.
+    Related_LookAlike:
+      - grammar: それで
+        level: N4
+        note: Means "therefore; because of that" (cause and result) rather than adding a parallel point ("moreover").
+        contrast: 雨が降っている。それに、風も強い。(It's raining. Besides, the wind is strong.) vs. 雨が降っている。それで、試合が中止になった。(It's raining. So the match was canceled.)
+      - grammar: それから
+        level: N5
+        note: Means "and then; after that" (chronological sequence or neutral listing) rather than stacking a reinforcing reason.
+        contrast: 宿題をした。それから、テレビを見た。(I did homework. After that, I watched TV.) vs. この店は安い。それに、おいしい。(This shop is cheap. Moreover, it's delicious.)
+    Notes:
+    SyllabusRef: n4/sore-ni
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0004"
+    GrammarPoint: それで
+    Level: N4
+    Meaning: so; therefore; because of that; and then
+    Formation: Sentence 1。それで、Sentence 2
+    Explanation: A conjunction showing that the event or state in the second sentence occurred as a natural consequence of the first sentence. Unlike だから, it is mainly followed by factual results or past events rather than commands, requests, invitations, or strong personal judgments. In conversation, it can also prompt the other speaker to continue ("And so? What happened next?").
+    Example1: 電車[でんしゃ]が 遅[おく]れました。<b>それで</b>、 会議[かいぎ]に 間[ま]に 合[あ]いませんでした。
+    Example1_Translation: The train was delayed. Because of that, I didn't make it to the meeting on time.
+    Example2: 昨日[きのう]は 頭[あたま]が 痛[いた]かった。<b>それで</b>、 早[はや]く 帰[かえ]って 寝[ね]た。
+    Example2_Translation: I had a headache yesterday. So I went home early and went to sleep.
+    Example3: 財布[さいふ]を 家[いえ]に 忘[わす]れてしまいました。<b>それで</b>、 友達[ともだち]にお 金[かね]を 借[か]りました。
+    Example3_Translation: I accidentally left my wallet at home. As a result, I borrowed money from a friend.
+    Example4: 「 昨日[きのう]、 大学[だいがく]の 試験[しけん]を 受[う]けました。」「<b>それで</b>、どうでしたか。」
+    Example4_Translation: "'I took the university exam yesterday.' 'And so, how did it go?'"
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: だから
+        level: N5
+        note: Stronger causal conjunction ("therefore; so") that freely introduces commands, invitations, and subjective opinions, whereas それで reports factual outcomes.
+      - grammar: そのため
+        level: N3
+        note: Formal written equivalent ("for that reason; consequently") common in news, reports, and announcements.
+    Related_Opposite:
+      - grammar: それでも
+        level: N4
+        note: Introduces an outcome contrary to expectation ("even so; still") rather than a natural consequence.
+    Related_LookAlike:
+      - grammar: それに
+        level: N4
+        note: Adds another parallel fact or reason ("moreover; besides") instead of stating a consequence.
+        contrast: 雨が降った。それに、寒かった。(It rained. Besides, it was cold.) vs. 雨が降った。それで、出かけなかった。(It rained. So I didn't go out.)
+      - grammar: それでは
+        level: N5
+        note: Means "well then; in that case" (transitioning, concluding, or parting) rather than linking cause and effect.
+        contrast: それで、遅れました。(Because of that, I was late.) vs. それでは、始めましょう。(Well then, let's begin.)
+    Notes:
+    SyllabusRef: n4/sore-de
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0005"
+    GrammarPoint: ～ため・～ために (cause)
+    Level: N4
+    Meaning: because of ~; due to ~; as a result of ~
+    Formation: V-plain / い-adj / な-adj + な / N + の + ため(に)
+    Explanation: States a cause or reason in a somewhat formal, objective tone, commonly heard in news, public announcements, and written explanations. Both ～ため (usually followed by a comma) and ～ために express cause, with ～ため sounding slightly stiffer and more written. Because it reports an objective cause, it is generally not followed by commands, requests, or invitations.
+    Example1: 大雪[おおゆき]<b>のため</b>、 電車[でんしゃ]が 遅[おく]れています。
+    Example1_Translation: Due to heavy snow, the trains are delayed.
+    Example2: 事故[じこ]<b>のために</b>、 道[みち]がとても 混[こ]んでいました。
+    Example2_Translation: Due to an accident, the road was very congested.
+    Example3: 強[つよ]い 雨[あめ]が<b>降[ふ]ったために</b>、 試合[しあい]は 中止[ちゅうし]になった。
+    Example3_Translation: As a result of the heavy rain falling, the match was canceled.
+    Example4: この 店[みせ]は 値段[ねだん]が<b>安[やす]いため</b>、いつも 人[ひと]が 多[おお]いです。
+    Example4_Translation: Because the prices at this shop are low, there are always many people.
+    Example5: この 辺[あた]りは<b>不便[ふべん]なため</b>、 車[くるま]が 必要[ひつよう]です。
+    Example5_Translation: Because this area is inconvenient, a car is necessary.
+    Related_Similar:
+      - grammar: ～ので
+        level: N5
+        note: Expresses an objective reason in everyday spoken and written Japanese, whereas ～ため(に) sounds more formal and report-like.
+      - grammar: ～て・～くて・～で・～なくて (reason)
+        level: N4
+        note: Conversational, direct cause-and-effect link, whereas ～ため(に) is formal and typical of announcements or explanations.
+      - grammar: ～せいで
+        level: N3
+        note: Blames a cause specifically for an undesirable outcome, whereas ～ため(に) states a cause neutrally and objectively.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ために (purpose)
+        level: N4
+        note: Uses the same word with V-dict (volitional) or N + の to express an active goal ("in order to ~") rather than a cause, and never takes past tense or adjectives.
+        contrast: 日本へ行くために貯金する (save money in order to go to Japan) vs. 大雪のために電車が止まった (the train stopped because of heavy snow)
+    Notes:
+    SyllabusRef: n4/tame-cause
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0006"
+    GrammarPoint: ～のに (although)
+    Level: N4
+    Meaning: although ~; even though ~; despite ~
+    Formation: V-plain / い-adj / な-adj + な / N + な + のに
+    Explanation: Connects two clauses when the actual result runs counter to what would normally be expected, conveying surprise, disappointment, frustration, or regret. Unlike ～が or ～けれど, it contrasts realized facts and is generally not followed by commands, requests, invitations, or volitional endings. Be careful to insert な (not だ) after both な-adjectives and nouns before のに.
+    Example1: 急[いそ]いで<b>走[はし]ったのに</b>、 電車[でんしゃ]に 間[ま]に 合[あ]いませんでした。
+    Example1_Translation: Even though I ran in a hurry, I didn't make it for the train.
+    Example2: この 料理[りょうり]は 値段[ねだん]が<b>高[たか]いのに</b>、あまりおいしくない。
+    Example2_Translation: Even though this dish is expensive, it's not very tasty.
+    Example3: 彼[かれ]は 歌[うた]が<b>上手[じょうず]なのに</b>、 人[ひと]の 前[まえ]では 全然[ぜんぜん] 歌[うた]いません。
+    Example3_Translation: Even though he is good at singing, he never sings in front of people.
+    Example4: 今日[きょう]は 日曜日[にちようび]<b>なのに</b>、 会社[かいしゃ]へ 行[い]かなければならない。
+    Example4_Translation: Even though today is Sunday, I have to go to the office.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～が・～けれど
+        level: N5
+        note: Neutral contrastive conjunctions ("but; although") that can precede requests or opinions and lack ～のに's emotional nuance of surprise or dissatisfaction.
+      - grammar: ～ても
+        level: N4
+        note: Expresses a hypothetical or general concession ("even if ~"), whereas ～のに contrasts an actual fact with an unexpected result.
+      - grammar: ～にもかかわらず
+        level: N2
+        note: Formal written equivalent ("despite; in spite of") used in articles and reports rather than everyday conversation.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のに (for doing)
+        level: N4
+        note: Attaches only to V-dict to express the purpose or task something is useful or needed for ("for doing ~"), rather than unexpected contrast.
+        contrast: 毎日練習したのに負けた (even though I practiced every day, I lost) vs. この辞書は漢字を調べるのに便利だ (this dictionary is convenient for looking up kanji)
+    Notes:
+    SyllabusRef: n4/noni-although
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0007"
+    GrammarPoint: それでも
+    Level: N4
+    Meaning: even so; nevertheless; still
+    Formation: Sentence 1。それでも、Sentence 2
+    Explanation: A sentence-initial conjunction showing that the outcome, state, or decision in the second sentence holds true despite the obstacle or fact mentioned in the first. Unlike ～のに, it freely precedes personal determinations and volitional intentions as well as factual outcomes. It conveys stronger persistence or contrast than plain でも or しかし.
+    Example1: 日本語[にほんご]の 漢字[かんじ]は 難[むずか]しいです。<b>それでも</b>、 毎日[まいにち] 勉強[べんきょう]を 続[つづ]けています。
+    Example1_Translation: Japanese kanji are difficult. Even so, I keep studying every day.
+    Example2: 昨日[きのう]は 強[つよ]い 雨[あめ]が 降[ふ]っていた。<b>それでも</b>、 試合[しあい]は 中止[ちゅうし]にならなかった。
+    Example2_Translation: Heavy rain was falling yesterday. Nevertheless, the match was not canceled.
+    Example3: たくさん 失敗[しっぱい]しました。<b>それでも</b>、 最後[さいご]まであきらめません。
+    Example3_Translation: I failed many times. Even so, I won't give up until the end.
+    Example4: 薬[くすり]を 飲[の]んで 少[すこ]し 休[やす]んだ。<b>それでも</b>、 熱[ねつ]が 下[さ]がらない。
+    Example4_Translation: I took medicine and rested a bit. Still, my fever won't go down.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: でも・しかし
+        level: N5
+        note: General contrastive conjunctions ("but; however"), whereas それでも specifically emphasizes persisting or occurring despite the preceding fact ("even so").
+      - grammar: ～ても
+        level: N4
+        note: Links a concessive clause within a single sentence ("even if / even though ~"), whereas それでも begins a new sentence referring back to the first.
+    Related_Opposite:
+      - grammar: それで
+        level: N4
+        note: Introduces a natural consequence ("therefore; because of that") rather than a result that defies expectation.
+      - grammar: それに
+        level: N4
+        note: Adds another reinforcing point ("moreover; besides") instead of contrasting with the previous sentence.
+    Related_LookAlike:
+      - grammar: それとも
+        level: N3
+        note: Presents an alternative choice in a question ("or; or else") rather than expressing concession ("even so").
+        contrast: コーヒーにしますか。それとも、お茶にしますか。(Coffee, or tea?) vs. 雨が降っている。それでも、出かける。(It's raining. Even so, I'm going out.)
+      - grammar: それで
+        level: N4
+        note: Expresses cause and effect ("so; because of that"), differing only by the absence of も.
+        contrast: 体調が悪かった。それで、休んだ。(I felt sick. So I took the day off.) vs. 体調が悪かった。それでも、仕事に行った。(I felt sick. Even so, I went to work.)
+    Notes:
+    SyllabusRef: n4/sore-demo
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0008"
+    GrammarPoint: ～ために (purpose)
+    Level: N4
+    Meaning: in order to ~; for the sake of ~; for ~
+    Formation: "V-dict (volitional) / N + の + ために (noun modifier: ～ための + N)"
+    Explanation: Expresses a clear, deliberate purpose ("in order to ~") or beneficiary ("for the sake of ~"). With a verb, it requires a controllable, volitional action in dictionary form and the same subject in both clauses; for non-volitional outcomes or different subjects, use ～ように instead. When modifying a noun directly, change ために to ための.
+    Example1: 日本[にほん]で<b>働[はたら]くために</b>、 日本語[にほんご]を 勉強[べんきょう]しています。
+    Example1_Translation: I am studying Japanese in order to work in Japan.
+    Example2: 健康[けんこう]<b>のために</b>、 毎朝[まいあさ] 公園[こうえん]を 歩[ある]いています。
+    Example2_Translation: For the sake of my health, I walk in the park every morning.
+    Example3: 新[あたら]しいパソコンを<b>買[か]うために</b>、アルバイトを 始[はじ]めた。
+    Example3_Translation: I started a part-time job in order to buy a new computer.
+    Example4: 家族[かぞく]<b>のために</b>、 毎日[まいにち] 晩[ばん]ごはんを 作[つく]っている。
+    Example4_Translation: I make dinner every day for my family.
+    Example5: これは 外国[がいこく]へ<b>行[い]くための</b> 準備[じゅんび]です。
+    Example5_Translation: These are preparations for going abroad.
+    Related_Similar:
+      - grammar: ～ように (goal)
+        level: N4
+        note: Expresses a desired outcome with non-volitional, potential, or negative verbs (or different subjects), whereas ～ために requires a volitional verb with the same subject.
+      - grammar: ～のに (for doing)
+        level: N4
+        note: Indicates what something is useful, necessary, or takes time/money for ("for doing ~"), rather than an agent's active intention.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ため・～ために (cause)
+        level: N4
+        note: Uses the same word to state a formal cause ("because of ~; due to ~") and allows past tense and adjectives, whereas purpose ～ために takes only V-dict or N + の.
+        contrast: 大学に入るために勉強する (study in order to enter university) vs. 病気のために学校を休んだ (missed school because of illness)
+    Notes:
+    SyllabusRef: n4/tame-ni-purpose
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0009"
+    GrammarPoint: ～ように (goal)
+    Level: N4
+    Meaning: so that ~; in order that ~ (desired outcome)
+    Formation: V-dict (non-volitional / potential) / V-ない + ように
+    Explanation: Expresses a desired state or outcome ("so that ~") that the speaker cannot directly force, so they perform the action in the main clause to bring it about. It attaches to non-volitional verbs (such as potential forms, わかる, 見える, 聞こえる, 間に合う) or negative verbs (V-ない, "so as not to ~"), and allows the two clauses to have different subjects. Unlike ～ために (purpose), it never attaches to nouns with の.
+    Example1: 日本語[にほんご]が 上手[じょうず]に<b>話[はな]せるように</b>、 毎日[まいにち] 練習[れんしゅう]しています。
+    Example1_Translation: I practice every day so that I can speak Japanese well.
+    Example2: 後[うし]ろの 人[ひと]にも<b>聞[き]こえるように</b>、 大[おお]きい 声[こえ]で 話[はな]しました。
+    Example2_Translation: I spoke in a loud voice so that the people in the back could hear too.
+    Example3: 傘[かさ]を<b>忘[わす]れないように</b>、 玄関[げんかん]に 置[お]いておいた。
+    Example3_Translation: I put my umbrella in the entryway so that I wouldn't forget it.
+    Example4: 風邪[かぜ]を<b>ひかないように</b>、 暖[あたた]かい 服[ふく]を 着[き]てください。
+    Example4_Translation: Please wear warm clothes so that you don't catch a cold.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ために (purpose)
+        level: N4
+        note: Expresses a direct purpose with a volitional verb and the same subject, whereas ～ように is used with non-volitional, potential, or negative verbs, or when subjects differ.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ような・～ように (similarity)
+        level: N4
+        note: Expresses likeness or manner ("like ~; just as ~") and attaches to nouns with のように, rather than expressing a goal ("so that ~").
+        contrast: 鳥のように飛ぶ (fly like a bird) vs. 聞こえるように話す (speak so that you can be heard)
+      - grammar: ～ように言う
+        level: N4
+        note: Reports an indirect request or instruction ("tell someone to ~") rather than a goal clause.
+        contrast: 忘れないようにメモする (take notes so as not to forget) vs. 忘れないように言う (tell someone not to forget)
+      - grammar: ～ようになる
+        level: N4
+        note: Describes a change in ability or habit ("come to be able to ~") rather than taking action toward a desired outcome.
+        contrast: 話せるように練習する (practice so that I can speak) vs. 話せるようになる (become able to speak)
+    Notes:
+    SyllabusRef: n4/you-ni-goal
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review
+
+  - GrammarID: "011_0010"
+    GrammarPoint: ～のに (for doing)
+    Level: N4
+    Meaning: for doing ~; in order to ~ (use, necessity, time, or cost)
+    Formation: V-dict + のに
+    Explanation: Combines the nominalizer の with に to mark the task or purpose for which something is used, useful, required, or takes time or money. The main clause typically ends with an evaluative expression (such as 便利だ, いい, 役に立つ), an expression of necessity (必要だ), or a verb of usage, time, or cost (使う, かかる). Unlike ～ために (purpose), it describes a tool's function or what a task demands rather than an agent's deliberate effort.
+    Example1: この 辞書[じしょ]は 漢字[かんじ]を<b>調[しら]べるのに</b>とても 便利[べんり]です。
+    Example1_Translation: This dictionary is very convenient for looking up kanji.
+    Example2: このはさみは 紙[かみ]を<b>切[き]るのに</b> 使[つか]います。
+    Example2_Translation: These scissors are used for cutting paper.
+    Example3: 家[いえ]から 駅[えき]まで<b>歩[ある]くのに</b>、 二十分[にじゅっぷん]くらいかかる。
+    Example3_Translation: It takes about twenty minutes to walk from home to the station.
+    Example4: この 料理[りょうり]を<b>作[つく]るのに</b>、 卵[たまご]と 牛乳[ぎゅうにゅう]が 必要[ひつよう]だ。
+    Example4_Translation: Eggs and milk are needed to make this dish.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ために (purpose)
+        level: N4
+        note: Expresses a person's active, intentional goal ("in order to ~"), whereas ～のに pairs with predicates of usefulness, necessity, time, or cost ("for doing ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のに (although)
+        level: N4
+        note: Expresses unexpected contrast ("even though ~") and attaches to past/negative verbs, adjectives, and nouns (with な), whereas purpose ～のに attaches only to V-dict.
+        contrast: 早く起きたのに遅刻した (even though I woke up early, I was late) vs. 駅まで歩くのに十分かかる (it takes ten minutes to walk to the station)
+    Notes:
+    SyllabusRef: n4/noni-purpose
+    Tags: JLPT::N4 JLPT::N4::ch11 needs_review

@@ -1,0 +1,216 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "016_0001"
+    GrammarPoint: ～てあげる
+    Level: N4
+    Meaning: to do something for someone (as a favor)
+    Formation: V-て + あげる
+    Explanation: Expresses that the speaker (or someone close to the speaker) performs an action as a favor for another person, or that one third party does a favor for another. The beneficiary is generally marked with に (except when the verb marks the person with を or の, such as 友達を手伝ってあげる or 友達の荷物を運んであげる). Because it highlights doing a favor from the giver's perspective, using ～てあげる directly toward superiors or people you are not close to can sound patronizing; it is mainly used with friends, family, children, or pets.
+    Example1: 私[わたし]は 妹[いもうと]に 英語[えいご]を<b>教[おし]えてあげました</b>。
+    Example1_Translation: I taught my younger sister English for her.
+    Example2: わからない 漢字[かんじ]があったら、 辞書[じしょ]で<b>調[しら]べてあげる</b>よ。
+    Example2_Translation: If there's a kanji you don't know, I'll look it up in the dictionary for you.
+    Example3: 明日[あした]は 母[はは]の 誕生日[たんじょうび]なので、 晩[ばん]ごはんを<b>作[つく]ってあげます</b>。
+    Example3_Translation: Tomorrow is my mother's birthday, so I'm going to cook dinner for her.
+    Example4: 姉[あね]は 弟[おとうと]に 本[ほん]を<b>読[よ]んであげた</b>。
+    Example4_Translation: My older sister read a book for our younger brother.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ましょうか
+        level: N5
+        note: Politely offers to do something for someone ("Shall I ~?") without the patronizing nuance of ～てあげる, making it preferred with strangers or superiors.
+      - grammar: ～てやる
+        level: N4
+        note: Casual counterpart used when doing an action for someone younger or lower in status, animals, or plants.
+      - grammar: ～てさしあげる
+        level: N4
+        note: Humble counterpart for doing a favor for a superior, though softer offers like ～ましょうか are usually preferred in direct speech.
+    Related_Opposite:
+      - grammar: ～てくれる
+        level: N4
+        note: Expresses the reverse direction — someone else does a favor for the speaker or the speaker's in-group.
+      - grammar: ～てもらう
+        level: N4
+        note: Expresses receiving a favor from someone else (with the recipient as the subject) rather than giving one.
+    Related_LookAlike:
+      - grammar: あげる
+        level: N5
+        note: Expresses giving a physical object (N をあげる) rather than performing an action as a favor (V-て + あげる).
+        contrast: 友達に本をあげる (give a book to a friend) vs. 友達に本を読んであげる (read a book for a friend)
+    Notes:
+    SyllabusRef: n4/te-ageru
+    Tags: JLPT::N4 JLPT::N4::ch16 needs_review
+
+  - GrammarID: "016_0002"
+    GrammarPoint: ～てくれる
+    Level: N4
+    Meaning: someone does something for me / my in-group (as a favor)
+    Formation: V-て + くれる
+    Explanation: Expresses that another person performs an action as a favor for the speaker or someone in the speaker's in-group (such as a family member). The giver is the grammatical subject (marked with は or が), and the speaker (私に) is normally omitted because the direction toward the speaker's side is built into くれる. It carries a nuance of gratitude for the giver's kindness.
+    Example1: 友達[ともだち]が 日本語[にほんご]の 宿題[しゅくだい]を<b>手伝[てつだ]ってくれました</b>。
+    Example1_Translation: My friend helped me with my Japanese homework.
+    Example2: 雨[あめ]が 降[ふ]っていたので、 兄[あに]が 駅[えき]まで 車[くるま]で<b>送[おく]ってくれた</b>。
+    Example2_Translation: Because it was raining, my older brother drove me to the station.
+    Example3: 山田[やまだ]さんはいつも 新[あたら]しい 言葉[ことば]の 意味[いみ]を<b>教[おし]えてくれます</b>。
+    Example3_Translation: Yamada-san always teaches me the meaning of new words.
+    Example4: 明日[あした]、 田中[たなか]さんが 空港[くうこう]まで 迎[むか]えに<b>来[き]てくれる</b>。
+    Example4_Translation: Tomorrow, Tanaka-san is coming to the airport to pick me up.
+    Example5: 隣[となり]の 人[ひと]が 妹[いもうと]の 自転車[じてんしゃ]を<b>直[なお]してくれました</b>。
+    Example5_Translation: Our neighbor fixed my younger sister's bicycle for her.
+    Related_Similar:
+      - grammar: ～てもらう
+        level: N4
+        note: Describes the same favor from the recipient's perspective as subject (私は友達に手伝ってもらった) rather than the giver's perspective (友達が手伝ってくれた).
+      - grammar: ～てくださる
+        level: N4
+        note: Honorific counterpart used when a superior (such as a teacher or boss) does a favor for the speaker.
+    Related_Opposite:
+      - grammar: ～てあげる
+        level: N4
+        note: Expresses the reverse direction — the speaker (or someone close) does a favor for another person.
+    Related_LookAlike:
+      - grammar: くれる
+        level: N5
+        note: Expresses someone giving a physical object to the speaker's side (N をくれる) rather than performing an action as a favor (V-て + くれる).
+        contrast: 友達がお土産をくれた (My friend gave me a souvenir) vs. 友達が写真を撮ってくれた (My friend took a photo for me)
+    Notes:
+    SyllabusRef: n4/te-kureru
+    Tags: JLPT::N4 JLPT::N4::ch16 needs_review
+
+  - GrammarID: "016_0003"
+    GrammarPoint: ～てもらう
+    Level: N4
+    Meaning: to have someone do something for one; to receive the favor of someone doing ~
+    Formation: "(Recipient は/が) Giver に/から + V-て + もらう"
+    Explanation: Expresses receiving a favor from someone, framed from the recipient's perspective as the grammatical subject. The person who performs the action is marked with に (or から, especially when referring to a group or avoiding a double に). Unlike ～てくれる, which emphasizes the giver's spontaneous kindness, ～てもらう highlights the recipient receiving the benefit—often after asking for or arranging it.
+    Example1: 私[わたし]は 先生[せんせい]に 作文[さくぶん]を<b>直[なお]してもらいました</b>。
+    Example1_Translation: I had my teacher correct my essay.
+    Example2: 友達[ともだち]に 駅[えき]の 前[まえ]で 写真[しゃしん]を<b>撮[と]ってもらった</b>。
+    Example2_Translation: I had my friend take a photo for me in front of the station.
+    Example3: パソコンが 壊[こわ]れたので、 兄[あに]に<b>見[み]てもらいます</b>。
+    Example3_Translation: My computer broke, so I'm going to have my older brother take a look at it.
+    Example4: 今度[こんど]、 姉[あね]に 日本[にほん]の 料理[りょうり]を<b>教[おし]えてもらう</b>。
+    Example4_Translation: Next time, I'm going to have my older sister teach me Japanese cooking.
+    Example5: 会社[かいしゃ]から 新[あたら]しい 住所[じゅうしょ]に 荷物[にもつ]を<b>送[おく]ってもらいました</b>。
+    Example5_Translation: I had my company send the package to my new address.
+    Related_Similar:
+      - grammar: ～てくれる
+        level: N4
+        note: Describes the same favor with the giver as subject (友達が写真を撮ってくれた) instead of the recipient as subject (友達に写真を撮ってもらった).
+      - grammar: ～ていただく
+        level: N4
+        note: Humble counterpart used when receiving a favor from a superior, customer, or someone you want to show high respect to.
+    Related_Opposite:
+      - grammar: ～てあげる
+        level: N4
+        note: Expresses giving a favor to someone else rather than receiving a favor from someone.
+    Related_LookAlike:
+      - grammar: もらう
+        level: N5
+        note: Marks receiving a physical object (N をもらう) rather than receiving an action done as a favor (V-て + もらう).
+        contrast: 友達に本をもらった (I received a book from my friend) vs. 友達に本を読んでもらった (I had my friend read a book for me)
+    Notes:
+    SyllabusRef: n4/te-morau
+    Tags: JLPT::N4 JLPT::N4::ch16 needs_review
+
+  - GrammarID: "016_0004"
+    GrammarPoint: ～てくれませんか・～てもらえませんか
+    Level: N4
+    Meaning: could you please ~?; would you mind doing ~ for me?
+    Formation: V-て + くれませんか / V-て + もらえませんか
+    Explanation: Polite expressions for making requests by asking whether the listener is willing to do something for you. Both are softer and more polite than ～てください because the negative question leaves room for the listener to decline. ～てもらえませんか (using the potential form of もらう) sounds slightly more polite and indirect than ～てくれませんか, making it better suited to people you are less close to, while ～てくれませんか fits classmates, colleagues, or acquaintances.
+    Example1: すみません、この 漢字[かんじ]の 読[よ]み 方[かた]を<b>教[おし]えてくれませんか</b>。
+    Example1_Translation: Excuse me, could you please tell me how to read this kanji?
+    Example2: もう 少[すこ]しゆっくり<b>話[はな]してもらえませんか</b>。
+    Example2_Translation: Could you please speak a little more slowly?
+    Example3: 暑[あつ]いので、 窓[まど]を<b>開[あ]けてくれませんか</b>。
+    Example3_Translation: It's hot, so could you please open the window?
+    Example4: すみませんが、この 荷物[にもつ]をちょっと<b>持[も]ってもらえませんか</b>。
+    Example4_Translation: Excuse me, could you please hold this luggage for a moment?
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てください
+        level: N5
+        note: A direct polite request ("Please do ~"), whereas ～てくれませんか・～てもらえませんか frame the request as a question for greater softness.
+      - grammar: ～ていただけませんか
+        level: N4
+        note: Humble, extra-polite equivalent of ～てもらえませんか, used with superiors, teachers, customers, or strangers in formal situations.
+      - grammar: ～てくれない・～てもらえない
+        level: N4
+        note: Plain/casual equivalents used when making requests to close friends or family.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てくれる・～てもらう
+        level: N4
+        note: Statement forms describing receiving a favor rather than negative-question forms used to request one.
+        contrast: 友達が手伝ってくれる (My friend helps me) vs. 手伝ってくれませんか (Could you please help me?)
+    Notes:
+    SyllabusRef: n4/te-kuremasenka-moraemasenka
+    Tags: JLPT::N4 JLPT::N4::ch16 needs_review
+
+  - GrammarID: "016_0005"
+    GrammarPoint: ～てくれてありがとう
+    Level: N4
+    Meaning: thank you for doing ~ (for me)
+    Formation: V-て + くれてありがとう（ございます）
+    Explanation: Expresses specific gratitude for an action someone did for the speaker (or the speaker's in-group). Because the action is a favor directed toward the speaker, it uses the て-form of ～てくれる (～てくれて) followed by ありがとう (casual) or ありがとうございます (polite). For a completed favor in the past, ありがとうございました is also commonly used.
+    Example1: 今日[きょう]は 忙[いそが]しいのに、<b>来[き]てくれてありがとう</b>。
+    Example1_Translation: Thank you for coming today even though you're busy.
+    Example2: いつも 親切[しんせつ]に<b>教[おし]えてくれてありがとうございます</b>。
+    Example2_Translation: Thank you for always teaching me so kindly.
+    Example3: 昨日[きのう]は 仕事[しごと]を<b>手伝[てつだ]ってくれてありがとうございました</b>。
+    Example3_Translation: Thank you very much for helping me with my work yesterday.
+    Example4: おいしい 料理[りょうり]を<b>作[つく]ってくれてありがとう</b>。
+    Example4_Translation: Thank you for making such delicious food.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てくださってありがとうございます
+        level: N4
+        note: Honorific equivalent used when thanking a superior, teacher, or customer for doing a favor for you.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てすみません
+        level: N4
+        note: Also pairs a V-て clause with a polite social expression, but apologizes for the speaker's own action (without くれて) rather than thanking someone else for a favor.
+        contrast: 待ってくれてありがとう (Thank you for waiting for me) vs. 遅れてすみません (I'm sorry for being late)
+    Notes:
+    SyllabusRef: n4/te-kurete-arigatou
+    Tags: JLPT::N4 JLPT::N4::ch16 needs_review
+
+  - GrammarID: "016_0006"
+    GrammarPoint: ～てすみません
+    Level: N4
+    Meaning: I'm sorry for doing ~; I apologize for ~
+    Formation: "V-て + すみません / V-なくて + すみません (casual: ～てごめん / ～てごめんなさい)"
+    Explanation: Expresses an apology while stating the specific action or reason in the て-form. It can also attach to the negative て-form (V-なくてすみません) to apologize for failing to do something (for example, 返事をしなくてすみません, "I'm sorry for not replying"). For a past incident that has already ended, すみませんでした is often used, while casual speech uses ～てごめん or ～てごめんなさい.
+    Example1: 約束[やくそく]の 時間[じかん]に<b>遅[おく]れてすみません</b>。
+    Example1_Translation: I'm sorry for being late for our appointment.
+    Example2: 借[か]りた 傘[かさ]を<b>忘[わす]れてすみませんでした</b>。
+    Example2_Translation: I'm very sorry for forgetting the umbrella I borrowed.
+    Example3: ずっと<b>連絡[れんらく]しなくてすみません</b>。
+    Example3_Translation: I'm sorry for not contacting you for so long.
+    Example4: 遅[おそ]い 時間[じかん]に<b>電話[でんわ]してすみません</b>。
+    Example4_Translation: I'm sorry for calling at such a late hour.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てごめん・～てごめんなさい
+        level: N4
+        note: Casual way to apologize for an action, used with family, close friends, or children.
+      - grammar: ～て申（もう）し訳（わけ）ありません
+        level: N3
+        note: Formal apology used in business contexts or for serious mistakes.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てくれてありがとう
+        level: N4
+        note: Also links a V-て reason clause to a social expression, but includes くれて to thank another person for a favor rather than apologizing for your own action.
+        contrast: 遅れてすみません (I'm sorry for being late) vs. 待ってくれてありがとう (Thank you for waiting for me)
+    Notes:
+    SyllabusRef: n4/te-sumimasen
+    Tags: JLPT::N4 JLPT::N4::ch16 needs_review

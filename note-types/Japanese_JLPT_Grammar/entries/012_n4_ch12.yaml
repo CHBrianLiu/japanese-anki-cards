@@ -1,0 +1,413 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "012_0001"
+    GrammarPoint: ～そうです (appearance)
+    Level: N4
+    Meaning: looks ~; seems ~; appears to be about to ~ (based on direct visual or immediate impression)
+    Formation: "V-ます-stem / い-adj (～い → stem) / な-adj (stem) + そうです・そうだ (irregular: いい → よさそう, ない → なさそう)"
+    Explanation: Expresses a direct, subjective impression based on what you see or immediately sense ("looks ~" with adjectives, or "looks like it is about to ~" with verbs). Unlike hearsay ～そうです, it attaches to the stem rather than the plain form and cannot directly follow nouns; it also conjugates like a な-adjective (e.g., ～そうな N, ～そうに V). Note the irregular stems いい → よさそう and ない → なさそう.
+    Example1: 空[そら]が 暗[くら]くなってきたから、もうすぐ 雨[あめ]が<b>降[ふ]りそうです</b>。
+    Example1_Translation: The sky has gotten dark, so it looks like it is going to rain soon.
+    Example2: この 料理[りょうり]はとても<b>おいしそうです</b>ね。
+    Example2_Translation: This dish looks very delicious, doesn't it?
+    Example3: あの 仕事[しごと]はちょっと<b>大変[たいへん]そうだ</b>ね。
+    Example3_Translation: That job looks a bit tough, doesn't it?
+    Example4: 新[あたら]しい 先生[せんせい]は 優[やさ]しくて、とても<b>よさそうな</b> 人[ひと]です。
+    Example4_Translation: The new teacher is kind and looks like a very good person.
+    Example5: 今[いま]は 忙[いそが]しくて、 昼[ひる]ごはんを 食[た]べる 時間[じかん]が<b>なさそうです</b>。
+    Example5_Translation: I'm busy right now, so it looks like I won't have time to eat lunch.
+    Related_Similar:
+      - grammar: ～ようです (inference)
+        level: N4
+        note: Expresses a reasoned inference from sensory evidence or broader circumstances, whereas ～そうです (appearance) conveys an immediate visual impression.
+      - grammar: ～みたいです
+        level: N4
+        note: Conversational equivalent of ～ようです for appearances and inferences; unlike ～そうです (appearance), it attaches to plain forms and can directly follow nouns.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～そうです (hearsay)
+        level: N4
+        note: Attaches to the full plain form (not the stem) to report secondhand information rather than a direct visual impression.
+        contrast: 雨が降りそうだ (looks like it is about to rain) vs. 雨が降るそうだ (I heard it will rain)
+    Notes:
+    SyllabusRef: n4/sou-da-appearance
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0002"
+    GrammarPoint: ～そうです (hearsay)
+    Level: N4
+    Meaning: I heard that ~; they say that ~ (reporting secondhand information)
+    Formation: "Plain form (V / い-adj / な-adj + だ / N + だ) + そうです・そうだ"
+    Explanation: Reports information heard from someone else or learned from media such as the news, often paired with ～によると (according to ~). Unlike appearance ～そうです, it attaches to the full plain form (requiring だ after nouns and な-adjectives), places tense and negation inside the preceding clause rather than on そうです itself, and cannot modify nouns as ～そうな.
+    Example1: 天気予報[てんきよほう]では、 明日[あした]は 雪[ゆき]が<b>降[ふ]るそうです</b>。
+    Example1_Translation: According to the weather forecast, they say it will snow tomorrow.
+    Example2: 友達[ともだち]の 話[はなし]では、あの 映画[えいが]はとても<b>おもしろいそうです</b>。
+    Example2_Translation: From what my friend told me, that movie is very interesting.
+    Example3: 山田[やまだ]さんは 料理[りょうり]がとても<b>上手[じょうず]だそうです</b>。
+    Example3_Translation: I heard that Yamada-san is very good at cooking.
+    Example4: 来週[らいしゅう]の 月曜日[げつようび]は、 図書館[としょかん]が 休[やす]み<b>だそうだ</b>。
+    Example4_Translation: I heard that the library is closed next Monday.
+    Example5: 佐藤[さとう]さんは 先月[せんげつ]、<b>結婚[けっこん]したそうだ</b>。
+    Example5_Translation: I heard that Sato-san got married last month.
+    Related_Similar:
+      - grammar: ～らしいです (report)
+        level: N4
+        note: Also reports secondhand information, but sounds less certain and allows speaker conjecture, whereas ～そうです reports the source more directly.
+      - grammar: ～とのことです
+        level: N3
+        note: Formal, polite way to relay a message or announcement heard from another person, common in workplace and written Japanese.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～そうです (appearance)
+        level: N4
+        note: Attaches to verb or adjective stems to describe direct visual appearance or an imminent event rather than hearsay.
+        contrast: おいしいそうです (I heard it is delicious) vs. おいしそうです (it looks delicious)
+    Notes:
+    SyllabusRef: n4/sou-da-hearsay
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0003"
+    GrammarPoint: ～ようです (inference)
+    Level: N4
+    Meaning: it seems that ~; it appears that ~ (inference from sensory clues or circumstances)
+    Formation: "Plain form (V / い-adj / な-adj + な / N + の) + ようです・ようだ"
+    Explanation: Expresses a speaker's subjective inference or conjecture based on direct sensory evidence (sight, sound, smell, or observable clues). Unlike ～そうです (hearsay), the speaker draws the conclusion themselves; unlike ～みたいです, it is more neutral and slightly formal, fitting both speech and writing. It conjugates like a な-adjective (e.g., ～ような N, ～ように V).
+    Example1: 道[みち]がぬれているから、 夜[よる]の 間[あいだ]に 雨[あめ]が<b>降[ふ]ったようです</b>。
+    Example1_Translation: The road is wet, so it seems it rained during the night.
+    Example2: 外[そと]の 人[ひと]たちがコートを 着[き]ているから、 今日[きょう]はとても<b>寒[さむ]いようです</b>。
+    Example2_Translation: The people outside are wearing coats, so it seems very cold today.
+    Example3: 山田[やまだ]さんは 毎週[まいしゅう]この 店[みせ]に 来[く]るから、ラーメンが 本当[ほんとう]に<b>好[す]きなようだ</b>。
+    Example3_Translation: Yamada-san comes to this shop every week, so it seems they really like ramen.
+    Example4: 何回[なんかい]も 電話[でんわ]したのに 出[で]ないから、 田中[たなか]さんは 留守[るす]<b>のようです</b>。
+    Example4_Translation: I called many times and yet they didn't answer, so it seems Tanaka-san isn't home.
+    Example5: 鍵[かぎ]が 見[み]つからない。どこかに<b>落[お]としたようだ</b>。
+    Example5_Translation: I can't find my key. It seems I dropped it somewhere.
+    Related_Similar:
+      - grammar: ～みたいです
+        level: N4
+        note: Conversational equivalent of ～ようです with the same inference meaning, but attaches directly to nouns and な-adjective stems without の or な.
+      - grammar: ～らしいです (report)
+        level: N4
+        note: Conveys conjecture or secondhand report based more on indirect information or what one heard, rather than direct sensory clues.
+      - grammar: ～そうです (appearance)
+        level: N4
+        note: Expresses an immediate visual impression from stems rather than a reasoned inference from observable clues.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ように (goal)
+        level: N4
+        note: Follows verbs to express a goal ("so that ~") or indirect requests rather than inference.
+        contrast: 雨が降ったようだ (it seems it rained) vs. 風邪をひかないように気をつける (be careful so as not to catch a cold)
+    Notes:
+    SyllabusRef: n4/you-da-inference
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0004"
+    GrammarPoint: ～みたいです
+    Level: N4
+    Meaning: it seems that ~; it looks like ~; just like ~ (conversational inference or resemblance)
+    Formation: "Plain form (V / い-adj) / な-adj (stem) / N + みたいです・みたいだ (modifier: ～みたいな + N, ～みたいに + V / Adj)"
+    Explanation: The conversational counterpart to ～ようです, used for either conjecture based on observable clues ("it seems that ~") or resemblance/simile ("just like ~"). Unlike ～ようです, it attaches directly to nouns and な-adjective stems without の or な, and is favored in everyday speech rather than formal writing. It conjugates like a な-adjective (～みたいな N, ～みたいに V / Adj).
+    Example1: 駅[えき]の 前[まえ]に 人[ひと]が 集[あつ]まっていますね。 事故[じこ]が<b>あったみたいです</b>。
+    Example1_Translation: People are gathering in front of the station. It looks like there was an accident.
+    Example2: さっきからずっとせきをしているよ。 風邪[かぜ]<b>みたいだ</b>ね。
+    Example2_Translation: You've been coughing nonstop for a while now. It looks like a cold, huh?
+    Example3: この 店[みせ]の 前[まえ]はいつも 人[ひと]が 並[なら]んでいるから、すごく<b>おいしいみたいです</b>。
+    Example3_Translation: People are always lined up in front of this shop, so it seems really delicious.
+    Example4: 田中[たなか]さんは 毎日[まいにち]とても 忙[いそが]しいと 言[い]っていたけど、 今日[きょう]は<b>暇[ひま]みたいだ</b>。
+    Example4_Translation: Tanaka-san said they're very busy every day, but today they seem free.
+    Example5: まだ 二月[にがつ]なのに、 今日[きょう]は 春[はる]<b>みたいに</b> 暖[あたた]かいです。
+    Example5_Translation: Even though it is still February, it is warm just like spring today.
+    Related_Similar:
+      - grammar: ～ようです (inference)
+        level: N4
+        note: More neutral and slightly formal equivalent of ～みたいです; requires の after nouns and な after な-adjectives.
+      - grammar: ～そうです (appearance)
+        level: N4
+        note: Attaches to verb or adjective stems for immediate visual impressions and cannot follow nouns directly, whereas ～みたいです attaches to plain forms or nouns directly.
+      - grammar: ～らしいです (report)
+        level: N4
+        note: Expresses conjecture from indirect information or hearsay with a more detached tone than ～みたいです.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 見たいです
+        level: N5
+        note: Desiderative form of 見る ("want to see / watch") that sounds identical to みたいです in speech, but is a verb rather than a conjecture or simile suffix.
+        contrast: あの映画を見たいです (I want to watch that movie) vs. 映画みたいです (it is just like a movie)
+    Notes:
+    SyllabusRef: n4/mitai-da
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0005"
+    GrammarPoint: ～らしいです (report)
+    Level: N4
+    Meaning: apparently ~; it seems that ~; I heard that ~ (conjecture or report from indirect information)
+    Formation: "Plain form (V / い-adj) / な-adj (stem) / N + らしいです・らしい"
+    Explanation: Expresses secondhand information or conjecture based on indirect sources such as rumors, news, or external clues ("apparently ~" / "I heard ~"). Unlike ～そうです (hearsay), it sounds slightly less certain and omits だ after nouns and な-adjectives; unlike ～ようです and ～みたいです, it relies more on outside reports or objective evidence than on the speaker's direct sensory impression, and is generally not used for the speaker's own personal feelings.
+    Example1: 友達[ともだち]に 聞[き]いたんですが、 来月[らいげつ]、 駅[えき]の 前[まえ]に 新[あたら]しい 本屋[ほんや]ができる<b>らしいです</b>。
+    Example1_Translation: I heard from a friend that apparently a new bookstore is opening in front of the station next month.
+    Example2: 今年[ことし]の 夏[なつ]は 去年[きょねん]より<b>暑[あつ]いらしいです</b>。
+    Example2_Translation: Apparently this summer is going to be hotter than last year.
+    Example3: あの 病院[びょういん]の 先生[せんせい]は、とても 親切[しんせつ]<b>らしい</b>よ。
+    Example3_Translation: Apparently the doctor at that hospital is very kind.
+    Example4: 木村[きむら]さんのお 兄[にい]さんは、 医者[いしゃ]<b>らしい</b>よ。
+    Example4_Translation: Apparently Kimura-san's older brother is a doctor.
+    Example5: 森[もり]さんは 昨日[きのう]の 試験[しけん]に<b>合格[ごうかく]したらしいです</b>。
+    Example5_Translation: Apparently Mori-san passed yesterday's exam.
+    Related_Similar:
+      - grammar: ～そうです (hearsay)
+        level: N4
+        note: Reports secondhand information more directly from a specific source and requires だ after nouns and な-adjectives.
+      - grammar: ～ようです (inference)
+        level: N4
+        note: Expresses the speaker's own inference from direct sensory clues rather than indirect reports or rumors.
+      - grammar: ～みたいです
+        level: N4
+        note: Conversational equivalent of ～ようです, leaning toward direct observation and personal impression rather than detached report.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～らしい (typical)
+        level: N4
+        note: Attaches only to nouns to mean "typical of ~" or "befitting ~" as an authentic quality, rather than reporting secondhand conjecture.
+        contrast: 今日は春らしい天気だ (today's weather is typical of spring) vs. 明日は雨らしい (apparently it will rain tomorrow)
+    Notes:
+    SyllabusRef: n4/rashii-report
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0006"
+    GrammarPoint: ～らしい (typical)
+    Level: N4
+    Meaning: typical of ~; like a true ~; befitting ~ (possessing characteristic qualities of a noun)
+    Formation: "N + らしい (conjugates as an い-adjective: ～らしくない, ～らしく + V)"
+    Explanation: Attaches directly to a noun to describe something that genuinely shows the expected, characteristic, or admirable qualities of that noun (common with seasons, people, roles, and places). Unlike report ～らしい, it follows only nouns, presupposes that the subject actually belongs to or matches that category, and freely takes the negative ～らしくない ("unlike ~") and adverbial ～らしく ("in a ~-like way").
+    Example1: 暖[あたた]かくなって、やっと 春[はる]<b>らしい</b> 天気[てんき]になりました。
+    Example1_Translation: It has gotten warm, and the weather has finally become typical of spring.
+    Example2: 困[こま]っている 人[ひと]をすぐ 手伝[てつだ]うのは、 本当[ほんとう]に 田中[たなか]さん<b>らしい</b>ね。
+    Example2_Translation: Helping someone in trouble right away is truly just like Tanaka-san, isn't it?
+    Example3: 今日[きょう]は 元気[げんき]がないですね。 鈴木[すずき]さん<b>らしくないです</b>よ。
+    Example3_Translation: You don't seem to have much energy today. That's not like you, Suzuki-san.
+    Example4: ほかの 人[ひと]と 比[くら]べないで、 自分[じぶん]<b>らしく</b> 生[い]きたいです。
+    Example4_Translation: Without comparing myself to other people, I want to live true to myself.
+    Example5: 京都[きょうと]には、 日本[にほん]<b>らしい</b> 古[ふる]いお 寺[てら]がたくさんある。
+    Example5_Translation: In Kyoto, there are many old temples that feel quintessentially Japanese.
+    Related_Similar:
+      - grammar: ～っぽい
+        level: N3
+        note: Means "-ish" or having a tendency or resemblance (often casual or slightly negative, like 子供っぽい "childish"), whereas ～らしい highlights authentic or ideal qualities.
+      - grammar: ～みたいです
+        level: N4
+        note: Expresses superficial resemblance to something the subject is not, whereas ～らしい describes typical qualities of something that actually belongs to that category.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～らしいです (report)
+        level: N4
+        note: Attaches to plain forms (verbs, adjectives, nouns) to express secondhand report or conjecture rather than typical characteristics of a noun.
+        contrast: 今日は冬らしい寒さだ (today has typical winter coldness) vs. 明日は寒いらしい (apparently it will be cold tomorrow)
+    Notes:
+    SyllabusRef: n4/rashii-typical
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0007"
+    GrammarPoint: ～と言われています
+    Level: N4
+    Meaning: it is said that ~; is widely known to be ~
+    Formation: "Plain form (V / い-adj / な-adj + だ / N + だ) + と言われています・と言われている"
+    Explanation: Combines the quotation particle と with the passive progressive 言われている (is being said) to express common knowledge, widely held beliefs, or reputations ("it is said that ~"). Because it states what people in general say rather than a single informant, it sounds more general and objective than ～そうです (hearsay).
+    Example1: 毎日[まいにち] 歩[ある]くことは 体[からだ]にいい<b>と 言[い]われています</b>。
+    Example1_Translation: It is said that walking every day is good for your body.
+    Example2: このお 寺[てら]は 三百年[さんびゃくねん]ぐらい 前[まえ]に 建[た]てられた<b>と 言[い]われています</b>。
+    Example2_Translation: It is said that this temple was built about three hundred years ago.
+    Example3: 健康[けんこう]のためには、 毎日[まいにち]よく 寝[ね]ることが 大切[たいせつ]<b>だと 言[い]われている</b>。
+    Example3_Translation: It is said that sleeping well every day is important for your health.
+    Example4: 犬[いぬ]は 人間[にんげん]の 一番[いちばん]いい 友達[ともだち]<b>だと 言[い]われている</b>。
+    Example4_Translation: It is said that dogs are humans' best friends.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～そうです (hearsay)
+        level: N4
+        note: Reports secondhand information from a specific source ("I heard ~"), whereas ～と言われています expresses what people in general say or believe.
+      - grammar: ～らしいです (report)
+        level: N4
+        note: Expresses conjecture or rumor based on indirect information, sounding less established than general knowledge expressed by ～と言われています.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～と言います
+        level: N5
+        note: Active voice reporting what a specific person said or what something is called, rather than passive progressive general belief ("it is said that ~").
+        contrast: 体にいいと言います (says it is good for the body) vs. 体にいいと言われています (it is said to be good for the body)
+    Notes:
+    SyllabusRef: n4/to-iwarete-iru
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0008"
+    GrammarPoint: ～かもしれません
+    Level: N4
+    Meaning: might ~; may ~; perhaps ~ (expressing possibility or uncertainty)
+    Formation: "Plain form (V / い-adj) / な-adj (stem) / N + かもしれません・かもしれない"
+    Explanation: Expresses a moderate or low possibility ("might ~" / "maybe ~") when the speaker is unsure whether something is true or will happen. Unlike ～ようです and ～そうです (hearsay), it attaches directly to nouns and な-adjective stems without だ, の, or な; in casual speech, it is often shortened to ～かも.
+    Example1: 雲[くも]が 多[おお]いから、 夕方[ゆうがた]から 雨[あめ]が 降[ふ]る<b>かもしれません</b>。
+    Example1_Translation: There are a lot of clouds, so it might rain starting in the evening.
+    Example2: 電車[でんしゃ]が 遅[おく]れているので、 会議[かいぎ]に 間[ま]に 合[あ]わない<b>かもしれません</b>。
+    Example2_Translation: Because the train is delayed, I might not make it in time for the meeting.
+    Example3: この 問題[もんだい]は 一年生[いちねんせい]には 少[すこ]し 難[むずか]しい<b>かもしれない</b>。
+    Example3_Translation: This problem might be a little difficult for first-year students.
+    Example4: 駅[えき]から 遠[とお]いから、そこに 住[す]むのは 少[すこ]し 不便[ふべん]<b>かもしれない</b>ね。
+    Example4_Translation: Since it is far from the station, living there might be a bit inconvenient.
+    Example5: 昨日[きのう]から 頭[あたま]が 痛[いた]いんです。 風邪[かぜ]<b>かもしれません</b>。
+    Example5_Translation: My head has been hurting since yesterday. It might be a cold.
+    Related_Similar:
+      - grammar: ～でしょう・～だろう
+        level: N4
+        note: Expresses stronger probability or supposition ("probably ~"), whereas ～かもしれません indicates lower certainty ("might ~").
+      - grammar: ～おそれがある
+        level: N2
+        note: Formal expression for a risk or possibility of an undesirable outcome, whereas ～かもしれません is neutral and everyday.
+    Related_Opposite:
+      - grammar: ～はずです
+        level: N4
+        note: Expresses strong logical expectation ("should be ~" / "must be ~") rather than uncertain possibility.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/kamoshirenai
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0009"
+    GrammarPoint: ～はずです
+    Level: N4
+    Meaning: should be ~; is expected to ~; must be ~ (strong logical expectation)
+    Formation: "Plain form (V / い-adj / な-adj + な / N + の) + はずです・はずだ"
+    Explanation: Expresses a strong expectation or logical deduction ("should ~" / "is supposed to ~") grounded in objective facts, schedules, or reasoning. Because はず behaves as a noun, it requires な after な-adjectives and の after nouns; the past form ～はずだった means "was supposed to ~ (but did not happen)". Unlike べき (moral obligation), はず describes expected reality rather than duty.
+    Example1: 田中[たなか]さんは 一時間[いちじかん]ぐらい 前[まえ]に 家[いえ]を 出[で]たから、もうすぐ 着[つ]く<b>はずです</b>。
+    Example1_Translation: Tanaka-san left home about an hour ago, so they should arrive soon.
+    Example2: この 映画[えいが]は 去年[きょねん]とても 人気[にんき]があったから、きっとおもしろい<b>はずです</b>。
+    Example2_Translation: This movie was very popular last year, so it should definitely be interesting.
+    Example3: 彼女[かのじょ]は 日本[にほん]に 五年[ごねん]も 住[す]んでいたから、 日本語[にほんご]が 上手[じょうず]<b>なはずだ</b>。
+    Example3_Translation: She lived in Japan for five whole years, so she should be good at Japanese.
+    Example4: 今日[きょう]は 水曜日[すいようび]だから、あの 美術館[びじゅつかん]は 休[やす]み<b>のはずです</b>。
+    Example4_Translation: Today is Wednesday, so that art museum should be closed.
+    Example5: かばんの 中[なか]に 傘[かさ]を 入[い]れた<b>はずだった</b>のに、 見[み]つからない。
+    Example5_Translation: I was sure I had put my umbrella in my bag, yet I cannot find it.
+    Related_Similar:
+      - grammar: ～に違いない
+        level: N3
+        note: Expresses strong personal conviction ("must be ~" / "no doubt ~"), whereas ～はずです emphasizes objective, logical expectation based on known facts.
+      - grammar: ～でしょう・～だろう
+        level: N4
+        note: Expresses general probability or supposition without necessarily pointing to a concrete factual basis like ～はずです.
+    Related_Opposite:
+      - grammar: ～はずがありません
+        level: N4
+        note: Strong negative counterpart meaning "there is no way that ~" / "cannot possibly be ~".
+      - grammar: ～かもしれません
+        level: N4
+        note: Expresses uncertain possibility ("might ~") rather than strong expectation.
+    Related_LookAlike:
+      - grammar: ～べきです
+        level: N3
+        note: Expresses moral duty or strong recommendation ("ought to ~"), whereas ～はずです expresses logical expectation ("is expected to ~").
+        contrast: もうすぐ着くはずだ (is expected to arrive soon) vs. もっと早く来るべきだ (ought to come earlier)
+    Notes:
+    SyllabusRef: n4/hazu-da
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0010"
+    GrammarPoint: ～はずがありません
+    Level: N4
+    Meaning: there is no way that ~; cannot possibly be ~ (strong logical denial)
+    Formation: "Plain form (V / い-adj / な-adj + な / N + の) + はずがありません・はずがない"
+    Explanation: Negates はず to express strong disbelief or logical impossibility ("there is no way ~" / "it cannot possibly be ~") based on facts or reasoning. Like ～はずです, it requires な after な-adjectives and の after nouns; in casual speech, が is often dropped (～はずない). Note the contrast with ～ないはずです ("should not ~"), which states a softer negative expectation rather than outright impossibility.
+    Example1: 約束[やくそく]を 守[まも]る 彼[かれ]が、 連絡[れんらく]しないで 休[やす]む<b>はずがありません</b>。
+    Example1_Translation: Someone who keeps his promises like him could never be absent without contacting us.
+    Example2: 駅[えき]から 歩[ある]いて 三分[さんぷん]のアパートが、こんなに 安[やす]い<b>はずがありません</b>。
+    Example2_Translation: There is no way an apartment three minutes on foot from the station is this cheap.
+    Example3: あの 試験[しけん]は 大学生[だいがくせい]でも 難[むずか]しいのに、 小学生[しょうがくせい]には 簡単[かんたん]<b>なはずがない</b>。
+    Example3_Translation: That exam is difficult even for university students, so there is no way it is easy for elementary school students.
+    Example4: さっき 駅[えき]で 会[あ]ったばかりだから、 彼[かれ]が 病気[びょうき]<b>のはずがない</b>。
+    Example4_Translation: I just saw him at the station a moment ago, so there is no way he is sick.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～わけがない
+        level: N3
+        note: Also means "there is no way ~", often emphasizing impossibility based on common sense or general reasoning, whereas ～はずがない focuses on contradiction with specific known facts.
+    Related_Opposite:
+      - grammar: ～はずです
+        level: N4
+        note: Affirmative counterpart expressing strong logical expectation ("should be ~" / "must be ~").
+    Related_LookAlike:
+      - grammar: ～ないはずです
+        level: N4
+        note: Negates the inner clause ("should not ~" / "is expected not to ~"), which is softer than negating はず itself ("there is no way ~").
+        contrast: 忘れないはずだ (is expected not to forget) vs. 忘れるはずがない (there is no way they would forget)
+    Notes:
+    SyllabusRef: n4/hazu-ga-nai
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0011"
+    GrammarPoint: ～じゃない？・～んじゃない？
+    Level: N4
+    Meaning: isn't it ~?; don't you think ~?; I bet ~ (casual confirmation or gentle suggestion)
+    Formation: "N / な-adj (stem) + じゃない？ / Plain form (V / い-adj / な-adj + な / N + な) + んじゃない？"
+    Explanation: Casual spoken expressions (with rising intonation) used to seek agreement, confirm a guess, or offer a gentle opinion ("isn't it ~?" / "don't you think ~?"). Bare ～じゃない？ attaches to nouns and な-adjective stems for guesses and confirmation (for verbs, bare ～じゃない is limited to pointing out an obvious or already-known fact), whereas ～んじゃない？ adds explanatory の (contracted to ん, requiring な after nouns and な-adjectives) and is required for conjectures or suggestions with verbs and い-adjectives. Polite equivalents include ～じゃないですか and ～んじゃないですか.
+    Example1: あそこを 歩[ある]いている 人[ひと]、 佐藤[さとう]さん<b>じゃない</b>？
+    Example1_Translation: Isn't that person walking over there Sato-san?
+    Example2: この 町[まち]は 静[しず]かだし、 買[か]い 物[もの]もできて 便利[べんり]<b>じゃない</b>？
+    Example2_Translation: This town is quiet and you can shop here too—isn't it convenient?
+    Example3: 道[みち]がとても 混[こ]んでいるから、バスは 遅[おく]れる<b>んじゃない</b>？
+    Example3_Translation: The road is really crowded, so don't you think the bus will be late?
+    Example4: コートを 着[き]ないで 外[そと]に 出[で]たら、 寒[さむ]い<b>んじゃないですか</b>。
+    Example4_Translation: If you go outside without wearing a coat, won't it be cold?
+    Example5: 店[みせ]の 電気[でんき]が 消[き]えているよ。 今日[きょう]は 休[やす]み<b>なんじゃない</b>？
+    Example5_Translation: The shop's lights are off. Don't you think it is closed today?
+    Related_Similar:
+      - grammar: ～でしょう・～だろう
+        level: N4
+        note: Seeking confirmation with rising intonation (～でしょう？) is slightly softer and more standard or polite than casual ～じゃない？.
+      - grammar: ～かもしれません
+        level: N4
+        note: Expresses an uncertain possibility neutrally, whereas ～んじゃない？ gently invites the listener to agree with your guess or suggestion.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～じゃない (negation)
+        level: N5
+        note: Falling-intonation negative copula ("is not ~") rather than rising-intonation confirmation or conjecture ("isn't it ~?").
+        contrast: 田中さんじゃない。(It is not Tanaka-san.) vs. 田中さんじゃない？ (Isn't that Tanaka-san?)
+    Notes:
+    SyllabusRef: n4/janai-n-janai
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review
+
+  - GrammarID: "012_0012"
+    GrammarPoint: ～かな
+    Level: N4
+    Meaning: I wonder if ~; maybe ~ (thinking aloud or softly wondering)
+    Formation: "Plain form (V / い-adj) / な-adj (stem) / N + かな (softer/musing: ～かなあ)"
+    Explanation: Sentence-ending particle used when wondering aloud, asking oneself a question, or posing a soft, indirect question to someone close ("I wonder ~"). It attaches to plain forms, dropping だ after nouns and な-adjectives, and is common in casual speech and internal monologue (often lengthened to かなあ when musing).
+    Example1: 明日[あした]は 晴[は]れる<b>かな</b>。 友達[ともだち]と 海[うみ]に 行[い]く 約束[やくそく]をしているんだ。
+    Example1_Translation: I wonder if it will be sunny tomorrow. I have plans to go to the beach with my friends.
+    Example2: 田中[たなか]さんはもう 駅[えき]に 着[つ]いた<b>かな</b>。
+    Example2_Translation: I wonder if Tanaka-san has already arrived at the station.
+    Example3: この 荷物[にもつ]、 一人[ひとり]で 運[はこ]ぶにはちょっと 重[おも]い<b>かなあ</b>。
+    Example3_Translation: I wonder if this luggage is a bit too heavy to carry by myself.
+    Example4: 今[いま]から 電話[でんわ]しても、 大丈夫[だいじょうぶ]<b>かな</b>。
+    Example4_Translation: I wonder if it is still okay to call now.
+    Example5: あそこに 立[た]っているのは、 隣[となり]の 部屋[へや]の 人[ひと]<b>かな</b>。
+    Example5_Translation: I wonder if the person standing over there is the one from the next room.
+    Related_Similar:
+      - grammar: ～かしら
+        level: N4
+        note: Expresses "I wonder ~" with a softer, traditionally feminine or literary nuance, whereas ～かな is gender-neutral and everyday.
+      - grammar: ～でしょうか
+        level: N4
+        note: Polite question ending used when wondering or asking respectfully, serving as the polite counterpart to casual ～かな.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～かどうか
+        level: N4
+        note: Embeds a yes/no question ("whether or not ~") inside a larger clause, whereas ～かな ends a sentence to express wondering aloud.
+        contrast: 明日晴れるかな (I wonder if it will be sunny tomorrow) vs. 明日晴れるかどうか知らない (I do not know whether it will be sunny tomorrow)
+    Notes:
+    SyllabusRef: n4/kana
+    Tags: JLPT::N4 JLPT::N4::ch12 needs_review

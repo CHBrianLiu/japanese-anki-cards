@@ -1,0 +1,310 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "008_0001"
+    GrammarPoint: Quantity + も
+    Level: N4
+    Meaning: as many as ~; as much as ~; a whole ~ (surprisingly large amount)
+    Formation: Quantity / Number + Counter + も
+    Explanation: Attaches も after a number, counter, or amount expression to emphasize that the speaker feels the quantity is surprisingly large ("as much as ~" or "as many as ~"). Unlike a plain quantity without も, it expresses the speaker's subjective impression of excess rather than neutrally reporting a number. Used naturally in both spoken and written Japanese.
+    Example1: 昨日[きのう]は 駅[えき]で 友達[ともだち]を<b>二時間[にじかん]も</b> 待[ま]ちました。
+    Example1_Translation: Yesterday I waited for my friend at the station for as long as two hours.
+    Example2: 運動[うんどう]の 後[あと]で、 弟[おとうと]は 冷[つめ]たい 水[みず]を<b>五杯[ごはい]も</b> 飲[の]んだ。
+    Example2_Translation: After exercising, my younger brother drank as many as five glasses of cold water.
+    Example3: この 小[ちい]さいケーキは<b>二千円[にせんえん]も</b>します。
+    Example3_Translation: This small cake costs as much as 2,000 yen.
+    Example4: 今日[きょう]のパーティーには<b>二十人[にじゅうにん]も</b> 集[あつ]まった。
+    Example4_Translation: As many as twenty people gathered for today's party.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+    Related_Opposite:
+      - grammar: ～しか～ない
+        level: N4
+        note: Emphasizes that a quantity is surprisingly small or insufficient ("only ~"), contrasting with Quantity + も's emphasis on a large amount.
+      - grammar: ～だけ
+        level: N5
+        note: Limits a quantity neutrally ("only ~") without the sense of excess or surprise conveyed by Quantity + も.
+    Related_LookAlike:
+      - grammar: ～も (also)
+        level: N5
+        note: Means "also" or "too" after a regular noun rather than emphasizing a surprisingly large amount after a quantity expression.
+        contrast: 私も行きます (I will go too) vs. 二時間も待ちました (I waited for as long as two hours)
+    Notes:
+    SyllabusRef: n4/quantity-mo
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0002"
+    GrammarPoint: ～しか～ない
+    Level: N4
+    Meaning: only ~; nothing but ~ (with negative verb)
+    Formation: "N / Quantity + しか + V-ない (replaces が・を; follows に・で・と・から)"
+    Explanation: Expresses "only ~" with a subjective nuance that the amount or scope is insufficient or smaller than hoped. It must always pair with a negative predicate (～ない / ～ません), yet the overall meaning is affirmative ("there is only ~"). When attaching to a subject or direct object, しか replaces が and を, whereas other particles like に, で, and と stay before しか.
+    Example1: 今朝[けさ]は 時間[じかん]がなくて、コーヒー<b>しか</b> 飲[の]み<b>ませんでした</b>。
+    Example1_Translation: I didn't have time this morning, so I only drank coffee.
+    Example2: 財布[さいふ]の 中[なか]に 五百円[ごひゃくえん]<b>しかありません</b>。
+    Example2_Translation: I only have 500 yen in my wallet.
+    Example3: 私[わたし]はひらがなとカタカナ<b>しか</b> 読[よ]め<b>ない</b>。
+    Example3_Translation: I can only read hiragana and katakana.
+    Example4: この 話[はなし]は 家族[かぞく]<b>にしか</b> 言[い]わ<b>なかった</b>。
+    Example4_Translation: I only told this story to my family.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～だけ
+        level: N5
+        note: States "only ~" neutrally and pairs with affirmative verbs, whereas ～しか～ない requires a negative verb and stresses insufficiency.
+      - grammar: ～ばかり
+        level: N4
+        note: Means "only ~ / nothing but ~" with a nuance of excessive repetition or bias rather than scarcity.
+    Related_Opposite:
+      - grammar: Quantity + も
+        level: N4
+        note: Emphasizes that a quantity is surprisingly large ("as many/much as ~"), contrasting with ～しか～ない's emphasis on a small amount.
+    Related_LookAlike:
+      - grammar: ～しかない
+        level: N3
+        note: Attaches to V-dict to mean "have no choice but to ~", rather than attaching to a noun or quantity with a negative verb to mean "only ~".
+        contrast: 水しか飲まない (drink only water) vs. 歩くしかない (have no choice but to walk)
+    Notes:
+    SyllabusRef: n4/shika-nai
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0003"
+    GrammarPoint: ～ばかり
+    Level: N4
+    Meaning: only ~; nothing but ~; full of ~
+    Formation: N + ばかり (+ だ / V)
+    Explanation: Indicates that someone focuses exclusively on one thing or that a place/group consists almost entirely of one thing ("nothing but ~"). It often carries a critical, annoyed, or surprised nuance about excess or imbalance, unlike neutral ～だけ. When modifying a direct object or subject, ばかり typically replaces を or が (e.g., お菓子ばかり食べる).
+    Example1: 弟[おとうと]は 毎日[まいにち] 甘[あま]いお 菓子[かし]<b>ばかり</b> 食[た]べています。
+    Example1_Translation: My younger brother eats nothing but sweets every day.
+    Example2: 彼[かれ]は 勉強[べんきょう]しないで、ゲーム<b>ばかり</b>している。
+    Example2_Translation: He doesn't study and does nothing but play video games.
+    Example3: この 店[みせ]は 若[わか]い 人[ひと]<b>ばかりだ</b>。
+    Example3_Translation: This shop has nothing but young people.
+    Example4: 最近[さいきん]、 仕事[しごと]で 失敗[しっぱい]<b>ばかり</b>しています。
+    Example4_Translation: Lately, I've been making nothing but mistakes at work.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～だけ
+        level: N5
+        note: Expresses a neutral limit ("only ~") without implying excess, imbalance, or disapproval.
+      - grammar: ～しか～ない
+        level: N4
+        note: Requires a negative verb and stresses that an amount is too small rather than over-concentrated on one thing.
+      - grammar: ～てばかりいる
+        level: N3
+        note: Attaches to V-て to emphasize repeatedly doing only one action, whereas N + ばかり highlights focusing exclusively on one noun or thing.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～たばかりです
+        level: N4
+        note: Attaches to V-た to mean "just finished doing ~", rather than N + ばかり meaning "nothing but ~".
+        contrast: ご飯を食べたばかりです (I just ate) vs. お菓子ばかり食べています (I eat nothing but sweets)
+      - grammar: ～ばかりだ (continuing change)
+        level: N3
+        note: Follows V-dict to describe a situation steadily changing in one (usually negative) direction rather than "nothing but N".
+        contrast: 仕事ばかりしている (doing nothing but work) vs. 仕事は増えるばかりだ (work only keeps increasing)
+    Notes:
+    SyllabusRef: n4/bakari-only
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0004"
+    GrammarPoint: ～だけで
+    Level: N4
+    Meaning: just by ~; with only ~; merely ~
+    Formation: V-dict / V-た + だけで / N + だけで
+    Explanation: Combines だけ ("only") with the particle で ("by means of / with") to mean "just by doing ~" or "with ~ alone", emphasizing how little effort, time, or material is needed to bring about a result. It attaches directly to nouns or plain verb forms (most commonly V-dict or V-た). Natural across everyday conversation, instructions, and written explanations.
+    Example1: このボタンを<b>押[お]すだけで</b>、お 湯[ゆ]が 出[で]ます。
+    Example1_Translation: Hot water comes out just by pressing this button.
+    Example2: 友達[ともだち]の 顔[かお]を<b>見[み]るだけで</b>、 元気[げんき]になる。
+    Example2_Translation: Just seeing my friend's face cheers me up.
+    Example3: この 料理[りょうり]は 卵[たまご]と 塩[しお]<b>だけで</b> 作[つく]れます。
+    Example3_Translation: You can make this dish with just eggs and salt.
+    Example4: 少[すこ]し<b>歩[ある]いただけで</b>、 足[あし]が 痛[いた]くなった。
+    Example4_Translation: My legs started hurting just from walking a little.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～だけ
+        level: N5
+        note: Expresses "only ~" as a general limiter, whereas ～だけで specifically marks the sole means, cause, or minimal condition ("just by ~").
+    Related_Opposite:
+      - grammar: ～だけでなく・～ばかりでなく
+        level: N3
+        note: Means "not only ~ (but also ~)", adding extra factors rather than stating that one minimal factor alone is enough.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/dake-de
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0005"
+    GrammarPoint: Question word + でも
+    Level: N4
+    Meaning: any ~; anyone; anything; anywhere; anytime
+    Formation: Question word (誰・何・どこ・いつ・どれ) + (particle) + でも
+    Explanation: Attaches でも to an interrogative word to express total inclusion ("anyone / anything / anywhere / anytime") in affirmative statements. When a particle such as に, と, or から is required, it comes between the question word and でも (e.g., 誰（だれ）とでも, どこにでも), while が and を are replaced by でも and location で usually merges into どこでも. Used broadly in both polite and plain speech.
+    Example1: この 図書館[としょかん]は<b>誰[だれ]でも</b> 使[つか]えます。
+    Example1_Translation: Anyone can use this library.
+    Example2: わからないことがあったら、<b>何[なん]でも</b> 聞[き]いてね。
+    Example2_Translation: If there is something you don't understand, ask me anything.
+    Example3: スマートフォンがあれば、<b>どこでも</b> 地図[ちず]を 見[み]られます。
+    Example3_Translation: If you have a smartphone, you can look at a map anywhere.
+    Example4: 時間[じかん]がある 時[とき]は、<b>いつでも</b> 遊[あそ]びに 来[き]てください。
+    Example4_Translation: When you have time, please come visit anytime.
+    Example5: 彼女[かのじょ]は 優[やさ]しいから、<b>誰[だれ]とでも</b>すぐ 友達[ともだち]になれる。
+    Example5_Translation: She is kind, so she can immediately become friends with anyone.
+    Related_Similar:
+    Related_Opposite:
+      - grammar: Question word + も + ない
+        level: N5
+        note: Expresses total negation ("nobody / nothing / nowhere") with a negative verb, whereas Question word + でも expresses total inclusion in affirmative statements.
+    Related_LookAlike:
+      - grammar: Question word + か
+        level: N5
+        note: Refers to an unspecified single item ("someone / something / somewhere") rather than "anyone / anything / anywhere".
+        contrast: 誰か来ました (someone came) vs. 誰でも来られます (anyone can come)
+      - grammar: ～でも (suggestion)
+        level: N4
+        note: Follows a regular noun to offer a casual example or suggestion ("~ or something") rather than following a question word to mean "any ~".
+        contrast: お茶でも飲みませんか (Would you like tea or something?) vs. 何でも飲みます (I will drink anything)
+    Notes:
+    SyllabusRef: n4/question-demo
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0006"
+    GrammarPoint: ～まで (even)
+    Level: N4
+    Meaning: even ~ (to an unexpected extreme)
+    Formation: "N + (particle) + まで (replaces が・を; follows に・で・から)"
+    Explanation: Marks an extreme or unexpected example ("even ~") to show that something went further than normally anticipated. Like しか, it replaces が and を when marking a subject or direct object, but follows particles such as に or で (e.g., 隣（となり）の部屋（へや）にまで). Frequently used in surprising or regrettable contexts across both spoken and written Japanese.
+    Example1: 忙[いそが]しくて、 自分[じぶん]の 誕生日[たんじょうび]<b>まで</b> 忘[わす]れていました。
+    Example1_Translation: I was so busy that I had even forgotten my own birthday.
+    Example2: あの 映画[えいが]を 見[み]て、いつもは 泣[な]かない 父[ちち]<b>まで</b> 泣[な]いた。
+    Example2_Translation: After watching that movie, even my father, who doesn't usually cry, cried.
+    Example3: 大[おお]きな 声[こえ]だったので、 隣[となり]の 部屋[へや]<b>にまで</b> 聞[き]こえました。
+    Example3_Translation: Because it was a loud voice, it could be heard even in the next room.
+    Example4: 雨[あめ]がひどくて、 靴[くつ]の 中[なか]<b>まで</b> 濡[ぬ]れてしまった。
+    Example4_Translation: The rain was so heavy that even the inside of my shoes got wet.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～さえ
+        level: N3
+        note: Also means "even ~", but tends to highlight a minimum expected baseline (often with a negative outcome) and sounds slightly more emphatic or formal than ～まで.
+      - grammar: ～も (also)
+        level: N5
+        note: Simply adds another item ("also / too") without the surprise or sense of reaching an unexpected extreme that ～まで conveys.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～まで (until / as far as)
+        level: N5
+        note: Marks a spatial or temporal endpoint ("until ~ / to ~") rather than highlighting an extreme case ("even ~").
+        contrast: 五時まで働く (work until five o'clock) vs. 日曜日にまで働く (work even on Sundays)
+      - grammar: ～までに
+        level: N4
+        note: Sets a deadline by which an action must be completed ("by ~") rather than emphasizing an unexpected extreme.
+        contrast: 金曜日までに出す (submit by Friday) vs. 誕生日まで忘れた (forgot even my birthday)
+    Notes:
+    SyllabusRef: n4/made-even
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0007"
+    GrammarPoint: ～以上
+    Level: N4
+    Meaning: ~ or more; at least ~; more than ~ (inclusive)
+    Formation: Number + Counter / N + 以上（いじょう）(+ の + N / に) / V-plain + 以上（いじょう）に
+    Explanation: Expresses an inclusive lower limit ("~ or more" / "at least ~"), meaning the stated number or standard itself is included (so 十人（じゅうにん）以上（いじょう） means ten people or more, not eleven). It can function adverbially, modify a noun with の, or follow a verb/noun with に to mean "more than ~" (e.g., 思（おも）った以上（いじょう）に). Common in both everyday speech and formal signs or rules.
+    Example1: 毎日[まいにち] 一時間[いちじかん]<b>以上[いじょう]</b> 日本語[にほんご]を 勉強[べんきょう]しています。
+    Example1_Translation: I study Japanese for an hour or more every day.
+    Example2: この 部屋[へや]は 十人[じゅうにん]<b>以上[いじょう]の</b> 会議[かいぎ]に 使[つか]えます。
+    Example2_Translation: This room can be used for meetings of ten or more people.
+    Example3: テストで 八十点[はちじゅってん]<b>以上[いじょう]</b> 取[と]れたら 合格[ごうかく]だ。
+    Example3_Translation: If you can get 80 points or higher on the test, you pass.
+    Example4: 今日[きょう]の 試験[しけん]は 思[おも]った<b>以上[いじょう]</b>に 難[むずか]しかった。
+    Example4_Translation: Today's exam was difficult well beyond what I had expected.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～を超える
+        level: N3
+        note: Strictly excludes the stated number ("exceeding ~ / over ~"), whereas ～以上 includes the boundary value ("~ or more").
+    Related_Opposite:
+      - grammar: ～以下
+        level: N4
+        note: Expresses an inclusive upper limit ("~ or less / at most ~"), directly contrasting with ～以上 ("~ or more").
+      - grammar: ～未満
+        level: N3
+        note: Means "strictly less than ~" (excluding the stated number), contrasting with ～以上's inclusive lower bound.
+    Related_LookAlike:
+      - grammar: ～以上（は）
+        level: N2
+        note: Follows a clause to mean "now that ~ / since ~" (expressing logical responsibility) rather than indicating a numeric minimum.
+        contrast: 三人以上 (three or more people) vs. 約束した以上は守る (now that I promised, I will keep it)
+    Notes:
+    SyllabusRef: n4/ijou
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0008"
+    GrammarPoint: ～以下
+    Level: N4
+    Meaning: ~ or less; at most ~; ~ or under (inclusive)
+    Formation: Number + Counter / N + 以下（いか）(+ の + N / に / だ)
+    Explanation: Expresses an inclusive upper limit ("~ or less" / "at most ~"), meaning the stated number or standard itself is included (so 千円（せんえん）以下（いか） includes 1,000 yen as well as lower amounts). Like ～以上（いじょう）, it can modify nouns with の, combine with で or に, or end a predicate with だ / です. Used widely in both conversation and written notices or rules.
+    Example1: 六歳[ろくさい]<b>以下[いか]の</b> 子[こ]どもは 無料[むりょう]です。
+    Example1_Translation: Children aged six or under are free of charge.
+    Example2: 昼[ひる]ごはんはいつも 千円[せんえん]<b>以下[いか]</b>にします。
+    Example2_Translation: I always keep my lunch to 1,000 yen or less.
+    Example3: テストが 六十点[ろくじゅってん]<b>以下[いか]</b>だったら、もう 一度[いちど] 受[う]けなければならない。
+    Example3_Translation: If your test score is 60 points or below, you have to take it again.
+    Example4: この 荷物[にもつ]は 十[じゅう]キロ<b>以下[いか]だ</b>。
+    Example4_Translation: This luggage is 10 kilograms or under.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～未満
+        level: N3
+        note: Means "strictly under / less than ~" (excluding the stated number), whereas ～以下 includes the boundary value ("~ or less").
+    Related_Opposite:
+      - grammar: ～以上
+        level: N4
+        note: Expresses an inclusive lower limit ("~ or more / at least ~"), directly contrasting with ～以下 ("~ or less").
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n4/ika
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review
+
+  - GrammarID: "008_0009"
+    GrammarPoint: ～以外
+    Level: N4
+    Meaning: other than ~; except for ~; besides ~
+    Formation: N + 以外（いがい）(+ の + N / に / は)
+    Explanation: Means "other than ~" or "except for ~", excluding the preceding noun from the rest of a group. It attaches directly to nouns and frequently appears as ～以外の + N ("N other than ~"), ～以外に ("besides ~ / apart from ~"), or ～以外は ("except for ~"). In affirmative questions or statements it often asks about additions ("besides ~"), while with negatives it highlights the sole exception.
+    Example1: 日曜日[にちようび]<b>以外[いがい]は</b>、 毎日[まいにち] 仕事[しごと]があります。
+    Example1_Translation: Except for Sundays, I have work every day.
+    Example2: 田中[たなか]さん<b>以外[いがい]の</b> 人[ひと]はみんな 来[き]ました。
+    Example2_Translation: Everyone other than Tanaka-san came.
+    Example3: 英語[えいご]<b>以外[いがい]に</b>、 話[はな]せる 外国語[がいこくご]はある？
+    Example3_Translation: Besides English, are there any foreign languages you can speak?
+    Example4: 彼[かれ]は 肉[にく]<b>以外[いがい]</b>、あまり 食[た]べない。
+    Example4_Translation: Other than meat, he doesn't eat much.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～のほかに
+        level: N3
+        note: Focuses on adding something extra ("in addition to ~ / besides ~"), whereas ～以外 primarily excludes an item ("other than ~ / except for ~").
+      - grammar: ～を除いて
+        level: N2
+        note: More formal expression meaning "excluding ~ / with the exception of ~", common in written announcements and rules.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 意外（いがい）
+        level: N3
+        note: Homophone (いがい) written with different kanji meaning "unexpected / surprising", unrelated to ～以外 ("other than ~").
+        contrast: 日曜日以外は仕事 (work except Sunday) vs. 意外な結果 (an unexpected result)
+    Notes:
+    SyllabusRef: n4/igai
+    Tags: JLPT::N4 JLPT::N4::ch08 needs_review

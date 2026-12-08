@@ -1,0 +1,111 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N4::Grammar
+
+entries:
+  - GrammarID: "020_0001"
+    GrammarPoint: または
+    Level: N4
+    Meaning: or; alternatively
+    Formation: N1 + または + N2 / Clause 1 + か、または + Clause 2 / Sentence 1。または、Sentence 2。
+    Explanation: A formal conjunction meaning "or" that connects two or more alternatives—such as nouns, noun-headed phrases (like ～場合), or clauses (typically joined with か、または or across sentences)—from which one applies or may be chosen. It is commonly used in written instructions, signs, forms, and polite announcements rather than casual everyday speech (where か or それとも is preferred). When listing three or more choices, または is placed before the final option.
+    Example1: 黒[くろ]<b>または</b> 青[あお]のペンで 名前[なまえ]を 書[か]いてください。
+    Example1_Translation: Please write your name with a black or blue pen.
+    Example2: 質問[しつもん]がある 方[かた]は、 電話[でんわ]<b>または</b>メールで 連絡[れんらく]してください。
+    Example2_Translation: If you have any questions, please contact us by phone or email.
+    Example3: 学校[がっこう]を 休[やす]むときは、 電話[でんわ]をかけるか、<b>または</b>メールで 連絡[れんらく]しなければならない。
+    Example3_Translation: When you are absent from school, you must either call or contact them by email.
+    Example4: 雨[あめ]が 降[ふ]った 場合[ばあい]、<b>または</b> 風[かぜ]が 強[つよ]い 場合[ばあい]は、 試合[しあい]を 中止[ちゅうし]します。
+    Example4_Translation: If it rains, or if the wind is strong, we will cancel the match.
+    Example5: テストの 日[ひ]は、 月曜日[げつようび]、 水曜日[すいようび]、<b>または</b> 金曜日[きんようび]から 選[えら]ぶことができる。
+    Example5_Translation: You can choose the test date from Monday, Wednesday, or Friday.
+    Related_Similar:
+      - grammar: ～か～
+        level: N5
+        note: Everyday particle for connecting alternatives ("A or B") in both spoken and written Japanese, whereas または is more formal and common in notices and written instructions.
+      - grammar: それとも
+        level: N4
+        note: Used exclusively in questions to ask the listener to choose between options ("A, or B?"), whereas または is used in statements and instructions.
+      - grammar: あるいは
+        level: N3
+        note: Also a formal "or" in writing and speeches, often carrying a softer or slightly more speculative nuance ("or perhaps") than the procedural または.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: また
+        level: N5
+        note: Adverb meaning "again" or "also", rather than the conjunction または ("or").
+        contrast: また来てください (Please come again) vs. 電話またはメールで連絡してください (Please contact us by phone or email)
+    Notes:
+    SyllabusRef: n4/matawa
+    Tags: JLPT::N4 JLPT::N4::ch20 needs_review
+
+  - GrammarID: "020_0002"
+    GrammarPoint: ～とか～とか
+    Level: N4
+    Meaning: things like ~ and ~; such as ~ and ~
+    Formation: N + とか + N + とか / V-plain + とか + V-plain + とか (+ する)
+    Explanation: Lists two or more representative examples of nouns or actions while implying that other similar items or activities exist beyond those mentioned. Compared to ～や～など, ～とか～とか is more conversational and casual, and it can directly attach to plain-form verbs as well as nouns (unlike や, which only connects nouns). When listing verb actions, the sequence is typically wrapped up with する (e.g., ～とか～とかする). Repeating とか after each listed item is standard, though the final とか is sometimes omitted in casual speech.
+    Example1: 昨日[きのう]スーパーで 野菜[やさい]<b>とか</b> 果物[くだもの]<b>とか</b> 買[か]ったよ。
+    Example1_Translation: Yesterday I bought things like vegetables and fruit at the supermarket.
+    Example2: パーティーで、すし<b>とか</b>ケーキ<b>とか</b>、いろいろ 食[た]べました。
+    Example2_Translation: At the party, I ate various things like sushi and cake.
+    Example3: 暇[ひま]なときは 映画[えいが]を 見[み]る<b>とか</b>、 音楽[おんがく]を 聞[き]く<b>とか</b>しています。
+    Example3_Translation: When I have free time, I do things like watch movies and listen to music.
+    Example4: もっと 早[はや]く 寝[ね]る<b>とか</b>、 毎日[まいにち] 運動[うんどう]する<b>とか</b>した 方[ほう]がいいよ。
+    Example4_Translation: You should do things like go to bed earlier and exercise every day.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～や～など
+        level: N5
+        note: Gives non-exhaustive examples of nouns ("~ and ~, etc.") in a more neutral or formal register, whereas ～とか～とか is more conversational and also works with plain-form verbs.
+      - grammar: ～たり～たりする
+        level: N5
+        note: Lists representative actions using the verb た-form + り (V-た + り), whereas ～とか～とか can list both nouns and plain-form verbs.
+    Related_Opposite:
+      - grammar: ～と～
+        level: N5
+        note: Lists nouns exhaustively (only the items named), whereas ～とか～とか gives an open-ended sample implying other items exist.
+    Related_LookAlike:
+      - grammar: ～とか (hearsay)
+        level: N3
+        note: Attaches once at the end of a clause to report uncertain hearsay ("I heard that ~"), rather than listing examples.
+        contrast: 野菜とか果物とかを買いました (I bought things like vegetables and fruit) vs. 田中さんは引っ越したとか (I heard Tanaka moved, or something like that)
+    Notes:
+    SyllabusRef: n4/toka-toka
+    Tags: JLPT::N4 JLPT::N4::ch20 needs_review
+
+  - GrammarID: "020_0003"
+    GrammarPoint: たとえば
+    Level: N4
+    Meaning: for example; for instance
+    Formation: たとえば + N / たとえば + Clause
+    Explanation: An adverb used at the start of a sentence or clause to introduce one or more concrete examples illustrating a general point. It is frequently paired with listing expressions such as ～や～など, ～たり～たり, or ～とか～とか, and is often written in hiragana (though its kanji form 例（たと）えば is also common).
+    Example1: 私[わたし]はスポーツが 好[す]きです。<b>たとえば</b>、テニスやサッカーをよくします。
+    Example1_Translation: I like sports. For example, I often play tennis and soccer.
+    Example2: この 店[みせ]は 安[やす]くて 便利[べんり]だ。<b>たとえば</b>、 野菜[やさい]がスーパーの 半分[はんぶん]の 値段[ねだん]で 買[か]える。
+    Example2_Translation: This shop is cheap and convenient. For example, you can buy vegetables for half the supermarket price.
+    Example3: 時間[じかん]があるときは、いろいろなことをします。<b>たとえば</b>、 公園[こうえん]を 散歩[さんぽ]したり、 本[ほん]を 読[よ]んだりします。
+    Example3_Translation: When I have free time, I do various things. For example, I take a walk in the park or read a book.
+    Example4: もし 長[なが]い 休[やす]みがあったら、<b>たとえば</b> 何[なに]をしたい？
+    Example4_Translation: If you had a long vacation, what would you want to do, for example?
+    Example5: 赤[あか]い 果物[くだもの]、<b>たとえば</b>りんごやいちごが 好[す]きです。
+    Example5_Translation: I like red fruit—for example, apples and strawberries.
+    Related_Similar:
+      - grammar: ～など
+        level: N5
+        note: Attaches after listed items to mean "and so on / etc.", often working together with たとえば at the beginning of the example list.
+      - grammar: ～とか～とか
+        level: N4
+        note: Lists representative items conversationally ("things like ~ and ~") and frequently pairs with たとえば when giving concrete examples.
+      - grammar: ～のように・～のような
+        level: N4
+        note: Attaches to a noun to mean "like ~ / such as ~", whereas たとえば is a standalone adverb introducing an example phrase or sentence.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: たとえ～ても
+        level: N3
+        note: Means "even if ~" to introduce a hypothetical concession, whereas たとえば simply means "for example".
+        contrast: たとえば、雨が降ったら家で映画を見ます (For example, if it rains I watch a movie at home) vs. たとえ雨が降っても出かけます (Even if it rains, I will go out)
+    Notes:
+    SyllabusRef: n4/tatoeba
+    Tags: JLPT::N4 JLPT::N4::ch20 needs_review
