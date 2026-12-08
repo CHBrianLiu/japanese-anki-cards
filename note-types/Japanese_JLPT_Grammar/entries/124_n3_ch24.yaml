@@ -1,0 +1,126 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "124_0001"
+    GrammarPoint: ～たものだ
+    Level: N3
+    Meaning: used to; would often
+    Formation: V-た + ものだ
+    Explanation: Recalls an action or experience that occurred repeatedly in the past, often with nostalgia. It is generally used for memories rather than a single isolated event.
+    Example1: 子供[こども]のころ、よく 川[かわ]で<b>遊[あそ]んだものです</b>。
+    Example1_Translation: When I was a child, I used to play by the river.
+    Example2: 学生[がくせい]のころは、 毎朝[まいあさ]この 道[みち]を<b>歩[ある]いたものだ</b>。
+    Example2_Translation: When I was a student, I used to walk along this road every morning.
+    Example3: 昔[むかし]は 祖母[そぼ]がよくお 菓子[かし]を<b>作[つく]ってくれたものです</b>。
+    Example3_Translation: Long ago, my grandmother often used to make sweets for me.
+    Example4: 若[わか]いころは、 夜遅[よるおそ]くまで 友達[ともだち]と<b>話[はな]したものだ</b>。
+    Example4_Translation: When I was young, I used to talk with friends until late at night.
+    Related_Similar:
+      - grammar: ～ていた
+        level: N5
+        note: Can describe a past habit without the nostalgic reflection often conveyed by ～たものだ.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ta-mono-da
+    Tags: JLPT::N3 JLPT::N3::ch24 needs_review
+
+  - GrammarID: "124_0002"
+    GrammarPoint: ～つもりだった・～つもりで
+    Level: N3
+    Meaning: had intended to; thought one had done; as if
+    Formation: V-dict / V-ない / V-た + つもりだった / つもりで; N + の + つもりで
+    Explanation: V-dict or V-ない + つもりだった describes a past intention, often one that was not realized; V-た + つもりだった can mean believing one had done something, often mistakenly. ～つもりで can describe acting with an intention or acting as though a situation were true; context determines which sense is intended.
+    Example1: 昨日[きのう]は 早[はや]く<b>帰[かえ]るつもりだった</b>が、 仕事[しごと]が 終[お]わらなかった。
+    Example1_Translation: I had intended to go home early yesterday, but I didn't finish work.
+    Example2: 今朝[けさ]はバスに<b>乗[の]るつもりでした</b>が、 歩[ある]いて 来[き]ました。
+    Example2_Translation: I had planned to take the bus this morning, but I walked here.
+    Example3: <b>本番[ほんばん]のつもりで</b>、 練習[れんしゅう]してください。
+    Example3_Translation: Please practice as if it were the real thing.
+    Example4: 毎日[まいにち]<b>続[つづ]けるつもりで</b>、 日本語[にほんご]の 日記[にっき]を 始[はじ]めた。
+    Example4_Translation: I started a Japanese diary intending to keep it up every day.
+    Example5: 鍵[かぎ]を<b>閉[し]めたつもりだった</b>が、 開[あ]いていた。
+    Example5_Translation: I thought I had locked the door, but it was unlocked.
+    Related_Similar:
+      - grammar: ～予定だった
+        level: N4
+        note: Describes a scheduled or planned event; ～つもりだった focuses on personal intention.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/tsumori-datta-tsumori-de
+    Tags: JLPT::N3 JLPT::N3::ch24 needs_review
+
+  - GrammarID: "124_0003"
+    GrammarPoint: ～て済む
+    Level: N3
+    Meaning: get by with; be settled by doing
+    Formation: V-て + 済む / V-ないで + 済む / V-dict + だけで済む
+    Explanation: Expresses that a situation can be resolved with a particular action or outcome, often one less troublesome than expected. The negative form ～ないで済む means that an action turns out not to be necessary; ～だけで済む emphasizes that only the stated action is needed.
+    Example1: 間違[まちが]いは<b>謝[あやま]って 済[す]みました</b>。
+    Example1_Translation: The mistake was settled by apologizing.
+    Example2: 友達[ともだち]に 車[くるま]で 送[おく]ってもらい、バスを<b>待[ま]たないで 済[す]んだ</b>。
+    Example2_Translation: A friend gave me a ride, so I didn't have to wait for the bus.
+    Example3: 小[ちい]さな 傷[きず]だったので、 病院[びょういん]に<b>行[い]かないで 済[す]みました</b>。
+    Example3_Translation: It was a small injury, so I didn't have to go to the hospital.
+    Example4: 時計[とけい]は 電池[でんち]を<b>替[か]えるだけで 済[す]んだ</b>。
+    Example4_Translation: The watch only needed a battery change.
+    Related_Similar:
+      - grammar: ～なくてもいい
+        level: N5
+        note: States that an action is unnecessary or permitted to be omitted; ～ないで済む highlights that one can avoid having to do it.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/te-sumu
+    Tags: JLPT::N3 JLPT::N3::ch24 needs_review
+
+  - GrammarID: "124_0004"
+    GrammarPoint: ～っけ
+    Level: N3
+    Meaning: what was it again?; wasn't it?
+    Formation: V / い-adj plain + っけ; N / な-adj (stem) + だ / だった + っけ
+    Explanation: A casual sentence-ending expression used when trying to recall or confirm something previously known. It is common in speech, often with past forms even when the information concerns the present.
+    Example1: 明日[あした]の 会議[かいぎ]は 何時[なんじ]から<b>だったっけ</b>。
+    Example1_Translation: What time was tomorrow's meeting again?
+    Example2: この 店[みせ]は 日曜日[にちようび]も<b>開[あ]いていたっけ</b>。
+    Example2_Translation: Is this shop open on Sundays too? I can't remember.
+    Example3: あの 人[ひと]の 名前[なまえ]は<b>何[なん]だっけ</b>。
+    Example3_Translation: What was that person's name again?
+    Example4: ここから 駅[えき]まで<b>遠[とお]かったっけ</b>。
+    Example4_Translation: Was it far from here to the station again?
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/kke
+    Tags: JLPT::N3 JLPT::N3::ch24 needs_review
+
+  - GrammarID: "124_0005"
+    GrammarPoint: ～たりして
+    Level: N3
+    Meaning: perhaps; what if; maybe even
+    Formation: V-た / い-adj (～かった) / な-adj (～だった) / N + だった + りして
+    Explanation: In casual conversation, ～たりして can suggest a possibility playfully or tentatively, sometimes one the speaker hopes or worries about. It is often used at the end of an utterance and should be distinguished from listing actions with ～たり～たりする.
+    Example1: 明日[あした]の 試験[しけん]、すごく<b>難[むずか]しかったりして</b>。
+    Example1_Translation: What if tomorrow's exam turns out to be really hard?
+    Example2: あの 二人[ふたり]、もう<b>知[し]り 合[あ]っていたりして</b>。
+    Example2_Translation: Maybe those two already know each other.
+    Example3: この 箱[はこ]の 中[なか]に 宝物[たからもの]が<b>入[はい]っていたりして</b>。
+    Example3_Translation: Maybe there's treasure inside this box.
+    Example4: 彼[かれ]も 今日[きょう]のパーティーに<b>来[き]たりして</b>。
+    Example4_Translation: Maybe he'll come to today's party too.
+    Related_Similar:
+      - grammar: ～かもしれない
+        level: N4
+        note: Expresses possibility more neutrally; sentence-final ～たりして is casual and often playful.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～たり～たりする
+        level: N5
+        note: Lists representative actions, rather than suggesting a tentative possibility.
+        contrast: 来たりして (maybe he'll come) vs. 読んだり書いたりする (do things like reading and writing)
+    Notes:
+    SyllabusRef: n3/tari-shite
+    Tags: JLPT::N3 JLPT::N3::ch24 needs_review

@@ -1,0 +1,249 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "107_0001"
+    GrammarPoint: ～によって・～による (cause)
+    Level: N3
+    Meaning: due to ~; because of ~; as a result of ~
+    Formation: N + によって / N + により (formal) / N + による + N
+    Explanation: Expresses the cause or reason behind an event, situation, or outcome, typically in formal, objective, or news-like contexts such as natural disasters, accidents, or social changes. Use ～によって (or the more formal written ～により) before a verb or clause, and ～による directly before a noun. Unlike ～から or ～ので, it attaches only to nouns and is not used for casual personal excuses or requests.
+    Example1: 台風[たいふう]<b>によって</b>、たくさんの 木[き]が 倒[たお]れました。
+    Example1_Translation: Due to the typhoon, many trees fell down.
+    Example2: 事故[じこ]<b>によって</b>、 電車[でんしゃ]が 一時間[いちじかん]ほど 遅[おく]れた。
+    Example2_Translation: Due to an accident, the train was delayed by about an hour.
+    Example3: 大雨[おおあめ]<b>による</b> 被害[ひがい]が 広[ひろ]がっています。
+    Example3_Translation: Damage caused by the heavy rain is spreading.
+    Example4: 最近[さいきん]、ストレス<b>による</b> 病気[びょうき]が 増[ふ]えている。
+    Example4_Translation: Recently, illnesses caused by stress have been increasing.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ため・～ために (cause)
+        level: N4
+        note: Also states a formal cause or reason, but attaches to verbs and adjectives as well as nouns, whereas ～によって attaches only to nouns.
+      - grammar: ～せいで・～おかげで
+        level: N3
+        note: Expresses cause with a subjective judgment of blame (～せいで) or gratitude (～おかげで), whereas ～によって states the cause objectively and neutrally.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～によって・～による (means or agent)
+        level: N3
+        note: Uses the same form to mark a method/means or the creator/agent of a passive action rather than a cause.
+        contrast: 台風によって木が倒れた (trees fell due to the typhoon — cause) vs. 話し合いによって決めた (decided through discussion — means)
+      - grammar: ～によって (depending on)
+        level: N3
+        note: Expresses variation depending on a factor rather than naming the cause of a specific event.
+        contrast: 事故によって遅れた (delayed due to an accident) vs. 国によって文化が違う (culture differs depending on the country)
+      - grammar: ～によると・～によれば
+        level: N3
+        note: Cites the source of reported information ("according to ~") rather than a cause.
+        contrast: 大雨による被害 (damage due to heavy rain) vs. 天気予報によると雨が降るそうだ (according to the weather forecast, it will rain)
+    Notes:
+    SyllabusRef: n3/ni-yotte-ni-yoru-cause
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review
+
+  - GrammarID: "107_0002"
+    GrammarPoint: ～によって・～による (means or agent)
+    Level: N3
+    Meaning: by means of ~; through ~; by ~ (agent or creator)
+    Formation: N + によって / N + により (formal) / N + による + N
+    Explanation: Marks either the means or method used to accomplish something ("through ~", "by means of ~") or the agent/creator of a work, discovery, or official event ("by ~"). In passive sentences describing creations, inventions, or public projects, ～によって is preferred over plain に. Use ～による to modify a following noun directly (for example, 専門家による説明会, "an information session by experts").
+    Example1: 話[はな]し 合[あ]い<b>によって</b>、 問題[もんだい]を 解決[かいけつ]することができました。
+    Example1_Translation: Through discussion, we were able to solve the problem.
+    Example2: 電話[でんわ]<b>による</b> 予約[よやく]は 明日[あした]までです。
+    Example2_Translation: Reservations by phone are open until tomorrow.
+    Example3: この 小説[しょうせつ]は 有名[ゆうめい]な 作家[さっか]<b>によって</b> 書[か]かれた。
+    Example3_Translation: This novel was written by a famous author.
+    Example4: この 橋[はし]は 地域[ちいき]の 人[ひと]たち<b>によって</b> 作[つく]られました。
+    Example4_Translation: This bridge was built by local residents.
+    Example5: 来週[らいしゅう]、 専門家[せんもんか]<b>による</b> 説明会[せつめいかい]がある。
+    Example5_Translation: Next week, there is an information session by experts.
+    Related_Similar:
+      - grammar: ～で (means)
+        level: N5
+        note: Marks everyday tools and methods in casual and neutral speech, whereas ～によって is more formal and often used for abstract processes, methods, or systems.
+      - grammar: ～に (passive agent)
+        level: N4
+        note: Standard agent marker in everyday passive sentences, whereas ～によって is preferred for creators, inventors, and formal achievements.
+      - grammar: ～を通じて・～を通して
+        level: N3
+        note: Expresses achieving something through an intermediary or medium ("through ~"), overlapping with the means sense of ～によって but not used as a passive creator marker.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～によって・～による (cause)
+        level: N3
+        note: Uses the same form to state the cause of an event rather than a method or passive agent.
+        contrast: 話し合いによって決めた (decided through discussion — means) vs. 台風によって木が倒れた (trees fell due to the typhoon — cause)
+      - grammar: ～によって (depending on)
+        level: N3
+        note: Expresses variation depending on a factor rather than a method or creator.
+        contrast: 有名な作家によって書かれた (written by a famous author) vs. 人によって考え方が違う (ways of thinking differ depending on the person)
+    Notes:
+    SyllabusRef: n3/ni-yotte-ni-yoru-means-agent
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review
+
+  - GrammarID: "107_0003"
+    GrammarPoint: ～によっては
+    Level: N3
+    Meaning: depending on ~ (in some cases ~); for some ~
+    Formation: N + によっては
+    Explanation: Highlights that a particular outcome, rule, or situation applies in some cases or for certain people, places, or conditions. While plain ～によって (depending on) states broadly that something varies across cases, ～によっては singles out specific cases where a given result can happen, and often pairs with expressions like ～こともある or ～かもしれない.
+    Example1: 人[ひと]<b>によっては</b>、この 料理[りょうり]は 少[すこ]し 辛[から]いかもしれません。
+    Example1_Translation: Depending on the person, this dish might be a little spicy.
+    Example2: 場合[ばあい]<b>によっては</b>、 会議[かいぎ]を 中止[ちゅうし]することもある。
+    Example2_Translation: Depending on the circumstances, we sometimes cancel the meeting.
+    Example3: 国[くに]<b>によっては</b>、チップを 払[はら]う 習慣[しゅうかん]がありません。
+    Example3_Translation: Depending on the country, there is no custom of paying tips.
+    Example4: 店[みせ]<b>によっては</b>、クレジットカードが 使[つか]えない。
+    Example4_Translation: Depending on the store, you cannot use a credit card.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～によって (depending on)
+        level: N3
+        note: Expresses general variation across cases (typically paired with verbs like 違う or 変わる), whereas ～によっては singles out specific cases where a particular result or exception applies.
+      - grammar: ～次第で
+        level: N2
+        note: Means "depending on ~" with focus on how a deciding factor determines the outcome, whereas ～によっては points out that something holds true for certain cases.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～によって・～による (cause)
+        level: N3
+        note: States the cause of an event rather than singling out variable cases.
+        contrast: 場合によっては中止する (cancel depending on the circumstances) vs. 台風によって中止になった (canceled due to the typhoon)
+      - grammar: ～によって・～による (means or agent)
+        level: N3
+        note: Marks a method or passive agent rather than conditional cases.
+        contrast: 人によっては辛い (spicy for some people) vs. 作家によって書かれた (written by an author)
+    Notes:
+    SyllabusRef: n3/ni-yotte-wa
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review
+
+  - GrammarID: "107_0004"
+    GrammarPoint: ～によると・～によれば
+    Level: N3
+    Meaning: according to ~
+    Formation: N + によると / N + によれば
+    Explanation: Cites the source of hearsay or reported information, such as news, a weather forecast, a survey, or what someone said. The main clause normally ends with a hearsay expression like ～そうだ, ～ということだ, or ～らしい to show that the speaker is relaying information from that source rather than stating it firsthand. ～によれば sounds slightly more formal or written than ～によると.
+    Example1: 天気予報[てんきよほう]<b>によると</b>、 明日[あした]は 雨[あめ]が 降[ふ]るそうです。
+    Example1_Translation: According to the weather forecast, it is going to rain tomorrow.
+    Example2: 友達[ともだち]の 話[はなし]<b>によると</b>、あの 店[みせ]のラーメンはとてもおいしいらしい。
+    Example2_Translation: According to what my friend said, the ramen at that shop is apparently very delicious.
+    Example3: 新聞[しんぶん]の 記事[きじ]<b>によれば</b>、 来年[らいねん]から 電気代[でんきだい]が 上[あ]がるそうです。
+    Example3_Translation: According to a newspaper article, electricity bills will go up starting next year.
+    Example4: 最近[さいきん]の 調査[ちょうさ]<b>によれば</b>、 朝[あさ]ごはんを 食[た]べない 若者[わかもの]が 増[ふ]えているということだ。
+    Example4_Translation: According to a recent survey, the number of young people who skip breakfast is increasing.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～に基づいて・～に基づく
+        level: N3
+        note: Expresses acting or creating something using facts, data, or rules as a foundation ("based on ~"), whereas ～によると・～によれば reports information heard or read from a source ("according to ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～によって・～による (cause)
+        level: N3
+        note: Uses the same base verb よる to state a cause ("due to ~") rather than citing a source of reported information.
+        contrast: 天気予報によると雨が降るそうだ (according to the forecast, it will rain) vs. 大雨による被害 (damage due to heavy rain)
+      - grammar: ～によって・～による (means or agent)
+        level: N3
+        note: Uses よる to mark a method or passive creator rather than a hearsay source.
+        contrast: 新聞によれば値上がりするそうだ (according to the newspaper, prices will rise) vs. 話し合いによって決めた (decided through discussion)
+    Notes:
+    SyllabusRef: n3/ni-yoru-to-ni-yoreba
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review
+
+  - GrammarID: "107_0005"
+    GrammarPoint: ～に基づいて・～に基づく
+    Level: N3
+    Meaning: based on ~; on the basis of ~
+    Formation: N + に基づいて（もとづいて） / N + に基づき (formal) / N + に基づく + N / N + に基づいた + N
+    Explanation: States that a story, plan, judgment, rule, or action uses a particular fact, experience, data set, or principle as its foundation. Use ～に基づいて (or the more formal written ～に基づき) before a verb or clause, and ～に基づく or ～に基づいた directly before a noun. Because it focuses on a concrete basis or standard, it is common in formal writing, journalism, and explanations of policies or creative works.
+    Example1: この 小説[しょうせつ]は 本当[ほんとう]の 出来事[できごと]<b>に 基[もと]づいて</b> 書[か]かれました。
+    Example1_Translation: This novel was written based on a true event.
+    Example2: アンケートの 結果[けっか]<b>に 基[もと]づいて</b>、 新[あたら]しい 計画[けいかく]を 立[た]てた。
+    Example2_Translation: We made a new plan based on the survey results.
+    Example3: これは 実際[じっさい]の 経験[けいけん]<b>に 基[もと]づく</b> 話[はなし]です。
+    Example3_Translation: This is a story based on real experience.
+    Example4: ルール<b>に 基[もと]づく</b> 正[ただ]しい 判断[はんだん]が 必要[ひつよう]だ。
+    Example4_Translation: A proper judgment based on the rules is necessary.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～をもとに（して）
+        level: N2
+        note: Also means "based on ~", often used for creative inspiration or source material for stories and dishes, whereas ～に基づいて sounds more formal and is also common for rules, data, and official decisions.
+      - grammar: ～に沿って
+        level: N2
+        note: Means "along ~" or "in accordance with ~" (following a guideline or plan step by step), whereas ～に基づいて emphasizes using something as the foundation or starting basis.
+      - grammar: ～によると・～によれば
+        level: N3
+        note: Cites a source of reported information ("according to ~") with a hearsay ending, rather than taking facts or rules as the foundation for an action or work.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ni-motozuite-ni-motozuku
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review
+
+  - GrammarID: "107_0006"
+    GrammarPoint: ～を通じて・～を通して
+    Level: N3
+    Meaning: through ~; via ~; throughout ~ (a period of time)
+    Formation: N + を通じて（つうじて） / N + を通して（とおして）
+    Explanation: Has two main uses depending on the preceding noun. With a person, medium, or activity, it means "through ~" or "via ~", showing the channel or experience that brings about a result. With a span of time such as 一年 or 四季, it means "throughout ~", showing that a state continues across the entire period. The two forms overlap heavily, though ～を通じて sounds slightly more formal and written, while ～を通して often suggests more direct, intentional use of a channel.
+    Example1: アルバイト<b>を 通[とお]して</b>、たくさんの 友達[ともだち]ができました。
+    Example1_Translation: Through my part-time job, I made many friends.
+    Example2: インターネット<b>を 通[つう]じて</b>、 世界中[せかいじゅう]のニュースを 知[し]ることができる。
+    Example2_Translation: Through the internet, you can learn news from all over the world.
+    Example3: 知[し]り 合[あ]い<b>を 通[とお]して</b>、その 会社[かいしゃ]の 社長[しゃちょう]に 会[あ]った。
+    Example3_Translation: Through an acquaintance, I met the president of that company.
+    Example4: この 島[しま]は 一年[いちねん]<b>を 通[つう]じて</b>、 暖[あたた]かい 気候[きこう]です。
+    Example4_Translation: This island has a warm climate throughout the year.
+    Example5: この 公園[こうえん]は 四季[しき]<b>を 通[とお]して</b>、いろいろな 花[はな]が 楽[たの]しめます。
+    Example5_Translation: In this park, you can enjoy various flowers throughout the four seasons.
+    Related_Similar:
+      - grammar: ～によって・～による (means or agent)
+        level: N3
+        note: Also expresses means or method ("by means of ~"), whereas ～を通じて・～を通して emphasizes an intermediary, channel, experience, or an entire span of time.
+      - grammar: ～にわたって
+        level: N2
+        note: Emphasizes the large scale or extent over time, space, or numbers ("spanning ~"), whereas ～を通じて・～を通して highlights continuity throughout a whole period.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 通る（とおる）・通う（かよう）
+        level: N4
+        note: Uses the same kanji 通 as everyday verbs meaning "to pass through" or "to commute", rather than the grammatical pattern ～を通して / ～を通じて.
+        contrast: 公園を通る (pass through the park) vs. 一年を通して暖かい (warm throughout the year)
+    Notes:
+    SyllabusRef: n3/o-tsuujite-o-tooshite
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review
+
+  - GrammarID: "107_0007"
+    GrammarPoint: ～を中心に
+    Level: N3
+    Meaning: centered on ~; focusing mainly on ~; led by ~
+    Formation: N + を中心に（ちゅうしんに） / N + を中心にして / N + を中心とした + N / N + を中心とする + N
+    Explanation: Indicates that a place, group, topic, or person serves as the central focus, hub, or leading force of an activity or situation. Use ～を中心に (or ～を中心にして) before a verb or clause, and ～を中心とした (or ～を中心とする) to modify a following noun. It can describe a physical center (such as the area around a station), a main topic, or the primary group involved.
+    Example1: 駅[えき]<b>を 中心[ちゅうしん]に</b>、 新[あたら]しい 店[みせ]がどんどん 増[ふ]えています。
+    Example1_Translation: Centered around the station, new shops are steadily increasing.
+    Example2: この 授業[じゅぎょう]では、 会話[かいわ]<b>を 中心[ちゅうしん]に</b> 勉強[べんきょう]します。
+    Example2_Translation: In this class, we study focusing mainly on conversation.
+    Example3: 田中[たなか]さん<b>を 中心[ちゅうしん]に</b>、イベントの 準備[じゅんび]を 進[すす]めた。
+    Example3_Translation: With Tanaka-san taking the lead, we moved forward with preparations for the event.
+    Example4: 最近[さいきん]、 野菜[やさい]<b>を 中心[ちゅうしん]とした</b> 食事[しょくじ]を 作[つく]るようにしている。
+    Example4_Translation: Recently, I've been making an effort to cook meals centered around vegetables.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～をはじめ
+        level: N3
+        note: Highlights one prominent representative example while implying many others follow ("starting with ~"), whereas ～を中心に treats the noun as the core focus or hub of the whole activity.
+      - grammar: ～をめぐって
+        level: N2
+        note: Means "surrounding ~" in the sense of debate, conflict, or differing opinions about a topic, whereas ～を中心に describes a neutral hub, main focus, or leading role.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/o-chuushin-ni
+    Tags: JLPT::N3 JLPT::N3::ch07 needs_review

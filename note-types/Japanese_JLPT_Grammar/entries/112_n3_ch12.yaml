@@ -1,0 +1,290 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "112_0001"
+    GrammarPoint: ～に違いない
+    Level: N3
+    Meaning: must be ~; there is no doubt that ~; I am certain that ~
+    Formation: "V-plain / い-adj-plain / な-adj (stem) / N + に違（ちが）いない (no だ before に; ～だった / ～ではない also attach)"
+    Explanation: Expresses the speaker's strong conviction or logical certainty ("must be ~", "there is no doubt that ~") based on evidence, reasoning, or personal judgment. It sounds slightly more objective and formal than ～に決（き）まっている, and takes the polite form ～に違（ちが）いありません. Present affirmative な-adjectives and nouns attach directly without だ (e.g., 大変に違いない, 彼の傘に違いない).
+    Example1: 彼[かれ]は 毎日[まいにち]ずっと 練習[れんしゅう]しているから、 試合[しあい]に 勝[か]つ<b>に 違[ちが]いない</b>。
+    Example1_Translation: He has been practicing every single day, so he will no doubt win the match.
+    Example2: 道[みち]がぬれているから、 昨日[きのう]の 夜[よる]に 雨[あめ]が 降[ふ]った<b>に 違[ちが]いありません</b>。
+    Example2_Translation: The road is wet, so it must have rained last night.
+    Example3: この 店[みせ]はいつも 人[ひと]がたくさん 並[なら]んでいるから、 料理[りょうり]がおいしい<b>に 違[ちが]いない</b>。
+    Example3_Translation: Lots of people are always lined up at this restaurant, so the food must be delicious.
+    Example4: ここに「 田中[たなか]」と 書[か]いてあるので、これは 田中[たなか]さんの 傘[かさ]<b>に 違[ちが]いありません</b>。
+    Example4_Translation: Since 'Tanaka' is written here, there is no doubt that this is Tanaka's umbrella.
+    Example5: あんなに 大[おお]きな 仕事[しごと]を 一人[ひとり]でやるのは、とても 大変[たいへん]<b>に 違[ちが]いない</b>。
+    Example5_Translation: Doing such a big job all by oneself must be very tough.
+    Related_Similar:
+      - grammar: ～に決まっている
+        level: N3
+        note: Expresses strong personal conviction ("is bound to ~") with a more subjective and conversational tone, whereas ～に違いない sounds slightly more objective and formal.
+      - grammar: ～はずだ
+        level: N4
+        note: Expresses logical expectation based on known plans, rules, or facts ("should / is supposed to"), rather than strong certainty or deduction.
+    Related_Opposite:
+      - grammar: ～はずがない
+        level: N4
+        note: Expresses strong negative certainty ("cannot possibly be ~; there is no way ~"), opposing the strong affirmative certainty of ～に違いない.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ni-chigainai
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0002"
+    GrammarPoint: ～に決まっている
+    Level: N3
+    Meaning: is bound to ~; is sure to ~; definitely ~; obviously ~
+    Formation: "V-plain / い-adj-plain / な-adj (stem) / N + に決（き）まっている (no だ before に; ～だった / ～ではない also attach)"
+    Explanation: Expresses the speaker's strong, often subjective conviction that something is definitely true or inevitably going to happen ("is bound to ~", "is obviously ~"). Compared to ～に違（ちが）いない, it sounds more conversational and emphatic, and becomes ～に決（き）まっています in polite speech. Present affirmative な-adjectives and nouns attach directly without だ.
+    Example1: そんなに 遅[おそ]くまでゲームをしていたら、 明日[あした]は 眠[ねむ]くなる<b>に 決[き]まっている</b>。
+    Example1_Translation: If you stay up playing games that late, you're bound to be sleepy tomorrow.
+    Example2: まったく 勉強[べんきょう]しなかったから、 試験[しけん]に 合格[ごうかく]できない<b>に 決[き]まっています</b>。
+    Example2_Translation: Since I didn't study at all, I'm obviously not going to pass the exam.
+    Example3: あの 映画[えいが]は 有名[ゆうめい]な 監督[かんとく]が 作[つく]ったから、おもしろい<b>に 決[き]まっている</b>。
+    Example3_Translation: A famous director made that movie, so it's sure to be interesting.
+    Example4: ただで 車[くるま]がもらえるなんて、うそ<b>に 決[き]まっている</b>よ。
+    Example4_Translation: Getting a car for free—that's obviously a lie.
+    Example5: 駅[えき]のすぐそばに 住[す]めば、 通勤[つうきん]が 便利[べんり]<b>に 決[き]まっています</b>。
+    Example5_Translation: If you live right next to the station, commuting is bound to be convenient.
+    Related_Similar:
+      - grammar: ～に違いない
+        level: N3
+        note: Expresses strong certainty ("no doubt that ~") with a slightly more objective and formal tone than the conversational, subjective ～に決まっている.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～に決まる (literal)
+        level: N4
+        note: Literally states that an option, date, or arrangement has been decided on, whereas epistemic ～に決まっている expresses the speaker's strong conviction ("is bound to ~").
+        contrast: 会場は東京に決まっている (the venue has been decided as Tokyo) vs. 彼は勝つに決まっている (he is bound to win)
+      - grammar: ～ことに決まっている
+        level: N3
+        note: Describes an established rule or fixed custom ("it is fixed by rule that ~"), rather than personal conviction about an outcome.
+        contrast: 雨が降るに決まっている (it's bound to rain) vs. 毎週会議を開くことに決まっている (it is fixed by rule that we hold a meeting every week)
+    Notes:
+    SyllabusRef: n3/ni-kimatte-iru
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0003"
+    GrammarPoint: ～そうもない・～そうにない
+    Level: N3
+    Meaning: unlikely to ~; shows no sign of ~; does not look like it will ~
+    Formation: "V-ます-stem + そうもない / そうにない (polite: ～そうもありません / ～そうにありません)"
+    Explanation: Attaches to the ます-stem of a verb to express that something looks very unlikely to happen based on what the speaker observes or judges ("doesn't look like it will ~", "shows no sign of ~"). It serves as the negative counterpart to the imminence/appearance pattern V-ます-stem + そうだ. Both ～そうもない and ～そうにない have essentially the same meaning, though ～そうもない adds slightly stronger emphasis via も.
+    Example1: 空[そら]がまだ 暗[くら]いので、 雨[あめ]はしばらく<b>止[や]みそうもない</b>。
+    Example1_Translation: The sky is still dark, so the rain doesn't look like it will stop anytime soon.
+    Example2: 仕事[しごと]がたくさん 残[のこ]っていて、 今日[きょう]のうちには<b>終[お]わりそうにありません</b>。
+    Example2_Translation: There is a lot of work left, so it doesn't look like it will finish before the end of today.
+    Example3: 道[みち]がとても 混[こ]んでいるから、 約束[やくそく]の 時間[じかん]に<b>間[ま]に 合[あ]いそうにない</b>。
+    Example3_Translation: The road is very congested, so it doesn't look like I'll make it in time for the appointment.
+    Example4: この 古[ふる]いパソコンは 壊[こわ]れてしまって、もう<b>使[つか]えそうもありません</b>。
+    Example4_Translation: This old computer has broken down, and it doesn't look like it can be used anymore.
+    Example5: ずっとバスを 待[ま]っているのに、なかなか<b>来[き]そうにない</b>。
+    Example5_Translation: I've been waiting for the bus for a long time, yet it shows no sign of coming.
+    Related_Similar:
+    Related_Opposite:
+      - grammar: ～そうだ (appearance)
+        level: N4
+        note: Attaches to V-ます-stem to express that something looks like it is about to happen, directly opposite to ～そうもない・～そうにない (unlikely to happen).
+    Related_LookAlike:
+      - grammar: ～そうだ (hearsay)
+        level: N4
+        note: Attaches to the plain form of verbs and adjectives to report secondhand information ("I heard that ~"), rather than attaching to V-ます-stem to judge likelihood.
+        contrast: 雨が降りそうにない (it doesn't look like it will rain) vs. 雨が降らないそうだ (I heard it won't rain)
+      - grammar: ～なさそうだ
+        level: N4
+        note: Negative appearance form used with adjectives and ある ("doesn't look that way / doesn't seem to exist"), whereas verbs use V-ます-stem + そうもない / そうにない.
+        contrast: 雨が止みそうにない (the rain doesn't look like it will stop) vs. あまり高くなさそうだ (it doesn't look very expensive)
+    Notes:
+    SyllabusRef: n3/sou-mo-nai-sou-ni-nai
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0004"
+    GrammarPoint: ～わけだ
+    Level: N3
+    Meaning: that's why ~; no wonder ~; it means that ~; in other words ~
+    Formation: "V-plain / い-adj-plain / な-adj + な / N + な (or である / という) + わけだ"
+    Explanation: Presents a logical conclusion or natural consequence that follows from the context or facts just stated ("so that means ~", "no wonder ~", "that explains why ~"). It is frequently used when realizing why something is the case (often paired with だから or それで) or when summarizing the result of a set of facts. In polite speech it becomes ～わけです.
+    Example1: 彼[かれ]は 日本[にほん]に 十年[じゅうねん]も 住[す]んでいたのか。だから 日本語[にほんご]が 上手[じょうず]<b>なわけだ</b>。
+    Example1_Translation: So he lived in Japan for ten years. No wonder his Japanese is good.
+    Example2: この 電車[でんしゃ]に 乗[の]れば、 乗[の]り 換[か]えなしで 空港[くうこう]まで 行[い]ける<b>わけです</b>ね。
+    Example2_Translation: So if I take this train, that means I can get to the airport without transferring.
+    Example3: 窓[まど]が 開[あ]いていたのか。それで 部屋[へや]が 寒[さむ]い<b>わけだ</b>。
+    Example3_Translation: Oh, the window was open. That's why the room is cold.
+    Example4: 台風[たいふう]で 飛行機[ひこうき]が 飛[と]ばなくなったので、 旅行[りょこう]を 中止[ちゅうし]した<b>わけです</b>。
+    Example4_Translation: Flights were grounded due to the typhoon, so that's why we canceled the trip.
+    Example5: つまり、この 割引[わりびき]を 使[つか]えば、 料金[りょうきん]は 半額[はんがく]<b>というわけです</b>ね。
+    Example5_Translation: So in other words, if I use this discount, the fee is half price.
+    Related_Similar:
+      - grammar: ～はずだ
+        level: N4
+        note: Expresses expectation or assumption ("should be ~") before confirming a fact, whereas ～わけだ explains or summarizes a logical conclusion from already-known facts.
+      - grammar: ～ことになる
+        level: N4
+        note: Can also state an inevitable logical outcome ("it comes down to ~"), while ～わけだ focuses on understanding the reason or drawing a deduction.
+    Related_Opposite:
+      - grammar: ～わけではない
+        level: N3
+        note: Partially negates a conclusion ("it does not necessarily mean that ~"), contrasting with ～わけだ which affirms a logical conclusion.
+    Related_LookAlike:
+      - grammar: ～わけがない
+        level: N3
+        note: Shares わけ but expresses strong negation ("there is no way ~; cannot possibly be ~") rather than a logical conclusion.
+        contrast: 日本に長く住んでいたから日本語が上手なわけだ (no wonder his Japanese is good) vs. 昨日始めたばかりだから上手なわけがない (there is no way he is good already)
+      - grammar: ～わけにはいかない
+        level: N3
+        note: Uses わけ to express social, moral, or psychological inability ("cannot afford to ~; cannot bring oneself to ~"), rather than logical deduction.
+        contrast: 休むわけだ (that's why he is taking the day off) vs. 大事な試験があるから休むわけにはいかない (I have an important exam, so I cannot take the day off)
+    Notes:
+    SyllabusRef: n3/wake-da
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0005"
+    GrammarPoint: ～わけではない・～というわけではない
+    Level: N3
+    Meaning: it does not mean that ~; not necessarily ~; it is not the case that ~
+    Formation: "V-plain / い-adj-plain / な-adj + な / N + な (or である) + わけではない / plain form (N・な-adj usually without だ) + というわけではない (polite: ～わけではありません)"
+    Explanation: Softly negates or qualifies a conclusion that someone might draw ("it does not mean that ~", "not necessarily ~"). It is used for partial negation—acknowledging one fact while clarifying that it does not imply an extreme or universal result. Nouns normally attach via ～というわけではない (or formally N + である + わけではない, and colloquially N + な + わけではない). Adding という sounds slightly softer and lets nouns and な-adjectives attach directly (usually without だ); in casual speech では often contracts to じゃ (～わけじゃない).
+    Example1: 日本語[にほんご]が 話[はな]せるからといって、 全部[ぜんぶ]の 漢字[かんじ]が 読[よ]める<b>わけではない</b>。
+    Example1_Translation: Just because you can speak Japanese does not mean you can read all the kanji.
+    Example2: 高[たか]い 店[みせ]だからといって、いつもおいしい<b>わけではありません</b>。
+    Example2_Translation: Just because a restaurant is expensive does not necessarily mean it is always delicious.
+    Example3: 運動[うんどう]が 嫌[きら]い<b>なわけではない</b>が、 最近[さいきん]は 忙[いそが]しくて 時間[じかん]がない。
+    Example3_Translation: It's not that I dislike exercise, but I've been busy lately and don't have time.
+    Example4: いつも 残業[ざんぎょう]がある<b>というわけではない</b>。 忙[いそが]しい 時期[じき]だけだ。
+    Example4_Translation: It doesn't mean there is always overtime. It's only during busy seasons.
+    Example5: 彼[かれ]の 意見[いけん]に 反対[はんたい]<b>というわけではありません</b>が、もう 少[すこ]し 考[かんが]えたいです。
+    Example5_Translation: It's not that I'm opposed to his opinion, but I'd like to think about it a little more.
+    Related_Similar:
+      - grammar: ～とは限らない
+        level: N3
+        note: Expresses that something is "not necessarily / not always true" in general statements, whereas ～わけではない more broadly clarifies or partially negates a specific inference.
+    Related_Opposite:
+      - grammar: ～わけだ
+        level: N3
+        note: Affirms a logical conclusion or explanation ("that means ~; no wonder ~"), whereas ～わけではない negates or qualifies that conclusion.
+    Related_LookAlike:
+      - grammar: ～わけがない
+        level: N3
+        note: Expresses complete impossibility ("there is no way ~; cannot possibly be ~"), far stronger than the partial or soft negation of ～わけではない.
+        contrast: 高いわけではない (it is not necessarily expensive) vs. そんなに安いわけがない (there is no way it is that cheap)
+      - grammar: ～わけにはいかない
+        level: N3
+        note: Expresses inability due to social, moral, or psychological reasons ("cannot afford to ~"), rather than negating a conclusion.
+        contrast: 行かないわけではない (it is not that I will not go) vs. 仕事があるから行くわけにはいかない (I have work, so I cannot go)
+    Notes:
+    SyllabusRef: n3/wake-dewa-nai-to-iu-wake-dewa-nai
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0006"
+    GrammarPoint: ～わけがない
+    Level: N3
+    Meaning: there is no way ~; cannot possibly be ~; it is impossible that ~
+    Formation: "V-plain / い-adj-plain / な-adj + な / N + の (or な・である) + わけがない (polite: ～わけがありません)"
+    Explanation: Expresses the speaker's strong conviction that something is completely impossible or unthinkable based on common sense or known facts ("there is no way ~", "cannot possibly be ~"). Unlike ～わけではない, which softens or partially negates a claim, ～わけがない completely rejects the possibility. In polite speech it becomes ～わけがありません, and in casual speech が is sometimes dropped (～わけない).
+    Example1: あんなに 真面目[まじめ]な 彼[かれ]が、うそをつく<b>わけがない</b>。
+    Example1_Translation: There is no way someone as serious as him would tell a lie.
+    Example2: 先週[せんしゅう]始[はじ]めたばかりなのに、こんなに 難[むずか]しい 曲[きょく]が 弾[ひ]ける<b>わけがありません</b>。
+    Example2_Translation: I only just started last week, so there is no way I can play such a difficult piece.
+    Example3: 駅[えき]のすぐ 前[まえ]にあるマンションの 家賃[やちん]が、 安[やす]い<b>わけがない</b>。
+    Example3_Translation: There is no way the rent for an apartment right in front of the station is cheap.
+    Example4: 毎日[まいにち]の 仕事[しごと]がこんなに 忙[いそが]しいのに、 彼[かれ]が 暇[ひま]<b>なわけがありません</b>。
+    Example4_Translation: With his daily work being this busy, there is no way he has free time.
+    Example5: あんなに 大[おお]きなニュースを、 彼[かれ]が 知[し]らない<b>わけがない</b>。
+    Example5_Translation: There is no way he doesn't know about such big news.
+    Related_Similar:
+      - grammar: ～はずがない
+        level: N4
+        note: Also means "cannot possibly be ~; there is no way ~". ～はずがない relies more on objective expectations or known facts, while ～わけがない sounds slightly stronger and more emphatic.
+    Related_Opposite:
+      - grammar: ～に違いない
+        level: N3
+        note: Expresses strong affirmative certainty ("must be ~; there is no doubt that ~"), opposing ～わけがない.
+    Related_LookAlike:
+      - grammar: ～わけではない
+        level: N3
+        note: Softly or partially negates an assumption ("it does not necessarily mean that ~"), rather than totally denying possibility.
+        contrast: 全部わかるわけではない (it is not that I understand everything) vs. 全部わかるわけがない (there is no way I could understand everything)
+      - grammar: ～わけだ
+        level: N3
+        note: Affirms a logical conclusion ("that's why ~; no wonder ~"), rather than rejecting something as impossible.
+        contrast: 高いわけだ (no wonder it is expensive) vs. 高いわけがない (there is no way it is expensive)
+    Notes:
+    SyllabusRef: n3/wake-ga-nai
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0007"
+    GrammarPoint: ～わけにはいかない
+    Level: N3
+    Meaning: cannot ~ (due to social, moral, or psychological reasons); cannot afford to ~
+    Formation: "V-dict + わけにはいかない (polite: ～わけにはいきません)"
+    Explanation: Expresses that the speaker cannot do something—even if it is physically possible—because of social obligation, common sense, morals, circumstances, or personal feelings ("cannot bring oneself to ~", "cannot afford to ~"). Unlike できない, which expresses lack of ability or permission, ～わけにはいかない emphasizes external pressure or inner conscience. In polite speech it becomes ～わけにはいきません, and in casual speech は is sometimes dropped (～わけにいかない).
+    Example1: 今日[きょう]は 大事[だいじ]な 会議[かいぎ]があるので、 会社[かいしゃ]を 休[やす]む<b>わけにはいきません</b>。
+    Example1_Translation: There is an important meeting today, so I can't afford to take the day off from work.
+    Example2: 友達[ともだち]の 秘密[ひみつ]だから、だれにも 話[はな]す<b>わけにはいかない</b>。
+    Example2_Translation: It's my friend's secret, so I can't bring myself to tell anyone.
+    Example3: ここまで 頑張[がんば]ってきたのだから、 今[いま]さらあきらめる<b>わけにはいかない</b>。
+    Example3_Translation: I've worked so hard to get this far, so I can't afford to give up now.
+    Example4: 来月[らいげつ]は 引[ひ]っ 越[こ]しがあるので、あまりお 金[かね]を 使[つか]う<b>わけにはいきません</b>。
+    Example4_Translation: I'm moving next month, so I can't afford to spend too much money.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てはいけない
+        level: N5
+        note: States a direct prohibition or rule ("must not ~"), whereas ～わけにはいかない explains that circumstances, obligation, or conscience prevent the speaker from doing something.
+    Related_Opposite:
+      - grammar: ～ないわけにはいかない
+        level: N3
+        note: Double negative meaning "cannot not do ~; have no choice but to ~", expressing compulsion to act rather than compulsion not to act.
+    Related_LookAlike:
+      - grammar: ～わけではない
+        level: N3
+        note: Softly negates an inference ("it does not mean that ~"), rather than expressing inability due to obligation or circumstances.
+        contrast: 休むわけではない (it is not that I am taking the day off) vs. 休むわけにはいかない (I cannot afford to take the day off)
+      - grammar: ～わけがない
+        level: N3
+        note: Expresses logical impossibility ("there is no way ~"), rather than social or moral restraint.
+        contrast: 彼が休むわけがない (there is no way he would take the day off) vs. 私は休むわけにはいかない (I cannot take the day off)
+    Notes:
+    SyllabusRef: n3/wake-ni-wa-ikanai
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review
+
+  - GrammarID: "112_0008"
+    GrammarPoint: ～ないわけにはいかない
+    Level: N3
+    Meaning: have no choice but to ~; cannot help but ~; must ~ (out of obligation or circumstance)
+    Formation: "V-ない (plain negative) + わけにはいかない (polite: ～ないわけにはいきません)"
+    Explanation: A double-negative construction built from V-ない + わけにはいかない ("cannot afford not to ~"), meaning that the speaker feels compelled to do something due to social obligation, duty, promise, or circumstances ("have no choice but to ~", "must ~"). Unlike ～なければならない, which states a general requirement, ～ないわけにはいかない often carries the nuance of feeling pressured or unable to refuse even if one might prefer not to. In polite speech it becomes ～ないわけにはいきません.
+    Example1: 部長[ぶちょう]に 誘[さそ]われたので、パーティーに<b>行[い]かないわけにはいきません</b>。
+    Example1_Translation: Since the manager invited me, I have no choice but to go to the party.
+    Example2: 自分[じぶん]のミスなので、 相手[あいて]に<b>謝[あやま]らないわけにはいかない</b>。
+    Example2_Translation: Since it was my own mistake, I have no choice but to apologize to the other person.
+    Example3: せっかく 母[はは]が 作[つく]ってくれたのだから、 嫌[きら]いな 野菜[やさい]でも<b>食[た]べないわけにはいかない</b>。
+    Example3_Translation: My mother went to the trouble of making it for me, so even though I dislike the vegetables, I have no choice but to eat them.
+    Example4: 大切[たいせつ]な 友達[ともだち]の 結婚式[けっこんしき]なので、 忙[いそが]しくても<b>出席[しゅっせき]しないわけにはいきません</b>。
+    Example4_Translation: It's a close friend's wedding, so even though I'm busy, I have no choice but to attend.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～なければならない
+        level: N5
+        note: Expresses general obligation or necessity ("must ~"), whereas ～ないわけにはいかない emphasizes social pressure, conscience, or being unable to refuse.
+      - grammar: ～ざるを得ない
+        level: N2
+        note: Formal written equivalent meaning "cannot help but ~; have no choice but to ~" when forced by unavoidable circumstances.
+    Related_Opposite:
+      - grammar: ～わけにはいかない
+        level: N3
+        note: Expresses being unable to do something due to social or moral restraint ("cannot ~"), opposing the double-negative compulsion to act in ～ないわけにはいかない.
+    Related_LookAlike:
+      - grammar: ～ないわけではない
+        level: N3
+        note: Double negative of ～わけではない meaning "it is not that I don't ~" (partial affirmation), rather than feeling forced to act.
+        contrast: 行かないわけにはいかない (I have no choice but to go) vs. 行かないわけではない (it is not that I will not go)
+    Notes:
+    SyllabusRef: n3/nai-wake-ni-wa-ikanai
+    Tags: JLPT::N3 JLPT::N3::ch12 needs_review

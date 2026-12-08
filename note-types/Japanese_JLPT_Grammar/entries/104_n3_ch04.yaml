@@ -1,0 +1,323 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "104_0001"
+    GrammarPoint: ～ほど (degree)
+    Level: N3
+    Meaning: to the extent that ~; so ~ that ~; about / approximately ~
+    Formation: "V-plain + ほど / い-adj + ほど / な-adj + な + ほど / N + ほど"
+    Explanation: Expresses the degree or extent of a state or action by giving a vivid example, consequence, or benchmark ("so ~ that ~", "to the point of ~"). When attached to a quantity or time expression (N + ほど), it indicates an approximate amount ("about ~") in a slightly more formal tone than くらい・ぐらい. Compared to ～くらい・～ぐらい, ～ほど tends to emphasize a high or remarkable degree and sounds slightly more formal or written.
+    Example1: 昨日[きのう]は 歩[ある]けない<b>ほど</b> 疲[つか]れました。
+    Example1_Translation: Yesterday I was so tired that I couldn't walk.
+    Example2: おなかが 痛[いた]くなる<b>ほど</b> 笑[わら]った。
+    Example2_Translation: I laughed so hard that my stomach started to hurt.
+    Example3: 駅[えき]から 会社[かいしゃ]まで 電車[でんしゃ]で 一時間[いちじかん]<b>ほど</b>かかります。
+    Example3_Translation: It takes about an hour by train from the station to the office.
+    Example4: 夜[よる]の 公園[こうえん]は 怖[こわ]い<b>ほど</b> 静[しず]かだった。
+    Example4_Translation: The park at night was frighteningly quiet.
+    Example5: しばらく 休[やす]んだら、 不思議[ふしぎ]<b>なほど</b> 体[からだ]が 軽[かる]くなった。
+    Example5_Translation: After resting for a while, my body felt strangely light.
+    Related_Similar:
+      - grammar: ～くらい・～ぐらい (degree)
+        level: N3
+        note: Also expresses degree or approximate amount, though ～くらい・～ぐらい is more conversational and can indicate a minimal threshold, whereas ～ほど emphasizes a notable extent and sounds slightly more formal.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ほど～ない
+        level: N4
+        note: Pairs with a negative predicate to compare two things ("not as ~ as ~"), rather than expressing the extent of a single state or an approximate quantity.
+        contrast: 歩けないほど疲れた (so tired I couldn't walk) vs. 昨日ほど疲れていない (not as tired as yesterday)
+      - grammar: ～ば～ほど
+        level: N3
+        note: Pairs a conditional clause with ほど to express a proportional relationship ("the more ~, the more ~"), rather than a single fixed degree.
+        contrast: 驚くほど速い (astonishingly fast) vs. 練習すればするほど速くなる (the more you practice, the faster you get)
+    Notes:
+    SyllabusRef: n3/hodo-degree
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0002"
+    GrammarPoint: ～くらい・～ぐらい (degree)
+    Level: N3
+    Meaning: to the extent that ~; so ~ that ~; at least ~ (minimal degree)
+    Formation: "V-plain + くらい・ぐらい / い-adj + くらい・ぐらい / な-adj + な + くらい・ぐらい / N + くらい・ぐらい"
+    Explanation: Indicates the degree or extent of a state or action by citing a vivid comparison or result ("so ~ that ~"), or marks a small, minimal, or easily doable threshold ("at least ~", "something as simple as ~"). In everyday speech, くらい and ぐらい are largely interchangeable, with ぐらい sounding slightly softer and more colloquial. Unlike ～ほど, ～くらい・～ぐらい can carry a modest or slightly dismissive nuance when attached to a noun or simple action.
+    Example1: 今日[きょう]は 昼[ひる]ごはんを 食[た]べる 時間[じかん]もない<b>くらい</b> 忙[いそが]しかったです。
+    Example1_Translation: Today I was so busy that I didn't even have time to eat lunch.
+    Example2: 耳[みみ]が 痛[いた]い<b>ぐらい</b> 音[おと]が 大[おお]きかった。
+    Example2_Translation: The sound was so loud that my ears hurt.
+    Example3: 遅[おく]れるときは、メール<b>くらい</b> 送[おく]ってください。
+    Example3_Translation: When you're going to be late, please at least send an email.
+    Example4: 自分[じぶん]の 名前[なまえ]<b>ぐらい</b> 漢字[かんじ]で 書[か]けるよ。
+    Example4_Translation: I can at least write my own name in kanji.
+    Example5: 彼[かれ]は 失礼[しつれい]<b>なくらい</b>はっきり 意見[いけん]を 言[い]います。
+    Example5_Translation: He states his opinions so bluntly that it's almost rude.
+    Related_Similar:
+      - grammar: ～ほど (degree)
+        level: N3
+        note: Also expresses degree or extent ("so ~ that ~"), but ～ほど sounds slightly more formal and emphasizes a high degree, whereas ～くらい・～ぐらい is more conversational and can mark a minimal threshold ("at least ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～くらい・～ぐらい (approximation)
+        level: N5
+        note: Attaches to numbers and quantities to mean "about / approximately" rather than expressing an extreme or minimal degree.
+        contrast: 三十分ぐらい待つ (wait for about 30 minutes) vs. 泣きたいぐらい悲しい (so sad I want to cry)
+      - grammar: ～くらい～はない・～ほど～はない
+        level: N3
+        note: Combines くらい with a negative existential predicate to express a superlative ("nothing/no one is as ~ as ~"), rather than describing an extent or minimal action.
+        contrast: メールくらい送って (at least send an email) vs. 彼くらい優しい人はいない (there is no one as kind as him)
+    Notes:
+    SyllabusRef: n3/kurai-gurai-degree
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0003"
+    GrammarPoint: ～ば～ほど
+    Level: N3
+    Meaning: the more ~, the more ~
+    Formation: "V-ば + V-dict + ほど / い-adj (～い → ～ければ) + い-adj + ほど / な-adj + なら + な-adj + な + ほど"
+    Explanation: Expresses a proportional relationship in which an increase in the first action or quality leads to a corresponding increase in the result ("the more A, the more B"). The same verb or adjective is typically repeated in its conditional form (～ば / ～ければ / ～なら) followed by its plain form before ほど (for example, 聞けば聞くほど, 近ければ近いほど, 簡単なら簡単なほど). For する verbs, the noun portion is normally omitted the second time (練習すればするほど).
+    Example1: この 曲[きょく]は<b>聞[き]けば 聞[き]くほど</b> 好[す]きになります。
+    Example1_Translation: The more I listen to this song, the more I like it.
+    Example2: 日本語[にほんご]は<b>練習[れんしゅう]すればするほど</b> 上手[じょうず]になる。
+    Example2_Translation: The more you practice Japanese, the better you get.
+    Example3: 駅[えき]から<b>近[ちか]ければ 近[ちか]いほど</b>、 家賃[やちん]が 高[たか]くなります。
+    Example3_Translation: The closer it is to the station, the higher the rent gets.
+    Example4: ルールは<b>簡単[かんたん]なら 簡単[かんたん]なほど</b> 覚[おぼ]えやすい。
+    Example4_Translation: The simpler the rules are, the easier they are to remember.
+    Example5: この 問題[もんだい]は<b>考[かんが]えれば 考[かんが]えるほど</b>わからなくなります。
+    Example5_Translation: The more I think about this problem, the less I understand it.
+    Related_Similar:
+      - grammar: ～にしたがって・～につれて (change)
+        level: N3
+        note: Expresses a gradual, one-directional change that accompanies another change ("as ~, ~"), whereas ～ば～ほど states a general proportional relationship ("the more ~, the more ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ほど (degree)
+        level: N3
+        note: Uses ほど on its own to express a fixed extent ("so ~ that ~") or approximate quantity rather than a proportional relationship paired with a conditional clause.
+        contrast: 驚くほど大きい (astonishingly big) vs. 大きければ大きいほどいい (the bigger, the better)
+    Notes:
+    SyllabusRef: n3/ba-hodo
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0004"
+    GrammarPoint: ～くらい～はない・～ほど～はない
+    Level: N3
+    Meaning: there is nothing/no one as ~ as ~; ~ is the most ~ of all
+    Formation: "N + くらい・ほど + modifier + N + はない・はいない"
+    Explanation: Forms a strong superlative statement by asserting that nothing or no one else matches the level of the topic ("there is nothing as ~ as N", meaning "N is the most ~"). Both ～ほど～はない and ～くらい～はない express this meaning; ～ほど～はない is more standard and slightly more formal, while ～くらい～はない feels more conversational and subjective. Use はいない (or はいません) instead of はない when referring to people or living things.
+    Example1: 彼[かれ]<b>ほど</b> 親切[しんせつ]な 人[ひと]<b>はいません</b>。
+    Example1_Translation: There is no one as kind as him.
+    Example2: 健康[けんこう]<b>くらい</b> 大切[たいせつ]なもの<b>はない</b>。
+    Example2_Translation: There is nothing as important as health.
+    Example3: 母[はは]のカレー<b>ほど</b>おいしいもの<b>はありません</b>。
+    Example3_Translation: There is nothing as delicious as my mother's curry.
+    Example4: 田中[たなか]さん<b>くらい</b> 歌[うた]が 上手[じょうず]な 人[ひと]<b>はいない</b>。
+    Example4_Translation: There is no one as good at singing as Tanaka-san.
+    Example5: 今年[ことし]の 夏[なつ]<b>ほど</b> 暑[あつ]い 夏[なつ]<b>はありませんでした</b>。
+    Example5_Translation: There has never been a summer as hot as this summer.
+    Related_Similar:
+      - grammar: ～ほど～ない
+        level: N4
+        note: Compares two specific things ("B is not as ~ as A"), whereas ～くらい～はない・～ほど～はない negates the existence of any equal ("nothing/no one is as ~ as A") to express a superlative.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ほど (degree)
+        level: N3
+        note: Uses ほど without the negative existential predicate はない to indicate an extreme extent or an approximate quantity.
+        contrast: 泣くほど悲しい (so sad I could cry) vs. これほど悲しいことはない (nothing is as sad as this)
+      - grammar: ～くらい・～ぐらい (degree)
+        level: N3
+        note: Uses くらい・ぐらい on its own to express extent or a minimal threshold rather than a superlative comparison.
+        contrast: 挨拶くらいして (at least say hello) vs. 彼くらい優しい人はいない (there is no one as kind as him)
+    Notes:
+    SyllabusRef: n3/kurai-hodo-wa-nai
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0005"
+    GrammarPoint: ～に比べて
+    Level: N3
+    Meaning: compared to ~; in comparison with ~
+    Formation: "N + に比べて（にくらべて） / N + に比べると（にくらべると）"
+    Explanation: Compares a topic against a stated standard or reference point (N) to highlight a difference in degree, quality, or situation ("compared to N, ..."). Formed from the verb 比べる（くらべる, to compare）, it also appears as ～に比べると with virtually the same meaning, and as ～に比べ in more formal written contexts. Unlike ～より, which simply marks the standard of comparison ("than ~"), ～に比べて explicitly frames the sentence as a deliberate comparison between two things or time periods.
+    Example1: 去年[きょねん]<b>に 比[くら]べて</b>、 今年[ことし]の 冬[ふゆ]は 暖[あたた]かいです。
+    Example1_Translation: Compared to last year, this winter is warm.
+    Example2: 東京[とうきょう]<b>に 比[くら]べて</b>、 私[わたし]の 町[まち]は 物価[ぶっか]が 安[やす]い。
+    Example2_Translation: Compared to Tokyo, the cost of living in my town is cheap.
+    Example3: このパソコンは 以前[いぜん]のもの<b>に 比[くら]べて</b>ずっと 軽[かる]くなりました。
+    Example3_Translation: Compared to the previous one, this computer has become much lighter.
+    Example4: 英語[えいご]<b>に 比[くら]べると</b>、 日本語[にほんご]は 漢字[かんじ]を 覚[おぼ]えるのが 大変[たいへん]です。
+    Example4_Translation: Compared to English, Japanese is hard when it comes to memorizing kanji.
+    Example5: 兄[あに]<b>に 比[くら]べて</b>、 弟[おとうと]のほうが 静[しず]かだ。
+    Example5_Translation: Compared to my older brother, my younger brother is quieter.
+    Related_Similar:
+      - grammar: ～より
+        level: N5
+        note: The basic comparison particle ("than ~") used directly before adjectives and verbs, whereas ～に比べて introduces an explicit comparison clause ("compared to ~").
+      - grammar: ～に対して (contrast)
+        level: N3
+        note: Contrasts two opposing situations or tendencies ("in contrast to ~ / whereas ~"), while ～に比べて compares two items along a shared scale or quality.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ni-kurabete
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0006"
+    GrammarPoint: ～にしては
+    Level: N3
+    Meaning: for ~; considering that ~ (contrary to what one would expect)
+    Formation: "N + にしては / V-plain + にしては"
+    Explanation: Expresses surprise or mild disappointment that a result does not match the general standard or expectation associated with a stated fact, category, or condition ("for a ~", "considering that ~"). The preceding noun or clause states an objective fact (such as someone's age, status, or experience), and the following clause describes an unexpected outcome. Unlike ～わりに, which often compares two variable degrees, ～にしては attaches naturally to concrete identities, time periods, and established facts.
+    Example1: 彼[かれ]は 小学生[しょうがくせい]<b>にしては</b>、とても 丁寧[ていねい]な 言葉[ことば]を 使[つか]います。
+    Example1_Translation: For an elementary school student, he uses very polite language.
+    Example2: 八月[はちがつ]<b>にしては</b>、 今日[きょう]は 涼[すず]しいね。
+    Example2_Translation: For August, it's cool today, isn't it?
+    Example3: 一時間[いちじかん]しか 勉強[べんきょう]しなかった<b>にしては</b>、テストの 点[てん]がよかったです。
+    Example3_Translation: Considering I only studied for one hour, my test score was good.
+    Example4: ずっと 練習[れんしゅう]している<b>にしては</b>、あまり 上手[じょうず]にならない。
+    Example4_Translation: Considering how long I've been practicing, I'm not getting very good.
+    Example5: 駅[えき]の 近[ちか]くの 部屋[へや]<b>にしては</b>、 家賃[やちん]が 安[やす]いです。
+    Example5_Translation: For a room near the station, the rent is cheap.
+    Related_Similar:
+      - grammar: ～わりに
+        level: N3
+        note: Also expresses an outcome that goes against expectations ("for ~ / considering ~"), but ～わりに readily attaches to adjectives and emphasizes a mismatch in proportion or degree, whereas ～にしては attaches to nouns and verbs to contrast against a fixed standard or category.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～にとって
+        level: N3
+        note: Marks the person or group from whose standpoint an evaluation is made ("for ~ / to ~"), rather than contrasting a result with expectations.
+        contrast: 子供にしては背が高い (tall for a child) vs. 子供にとって大事な本 (an important book for children)
+    Notes:
+    SyllabusRef: n3/ni-shite-wa
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0007"
+    GrammarPoint: ～わりに
+    Level: N3
+    Meaning: considering ~; for ~; relatively ~ (given the circumstances)
+    Formation: "V-plain + わりに（は） / い-adj + わりに（は） / な-adj + な + わりに（は） / N + の + わりに（は）"
+    Explanation: Expresses that a degree, quality, or result is surprising or disproportionate compared to what one would normally expect from the preceding condition ("considering ~", "for ~"). Derived from 割合（わりあい, ratio/proportion）, it often appears as ～わりには to add mild emphasis. Unlike ～にしては, ～わりに attaches smoothly to い-adjectives, な-adjectives (+ な), and nouns (+ の), and is especially common when evaluating relative value or effort versus result.
+    Example1: この 店[みせ]は 安[やす]い<b>わりに</b>、 料理[りょうり]がとてもおいしいです。
+    Example1_Translation: Considering how cheap this restaurant is, the food is very delicious.
+    Example2: 値段[ねだん]<b>のわりに</b>、あまり 丈夫[じょうぶ]じゃない。
+    Example2_Translation: For the price, it isn't very sturdy.
+    Example3: たくさん 食[た]べる<b>わりには</b>、あまり 太[ふと]りませんね。
+    Example3_Translation: Considering how much you eat, you don't gain much weight.
+    Example4: この 本[ほん]は 有名[ゆうめい]<b>なわりに</b>、 内容[ないよう]があまりおもしろくなかった。
+    Example4_Translation: Considering how famous this book is, the content wasn't very interesting.
+    Example5: 年齢[ねんれい]<b>のわりには</b>、とても 若[わか]く 見[み]えますね。
+    Example5_Translation: For your age, you look very young.
+    Related_Similar:
+      - grammar: ～にしては
+        level: N3
+        note: Also expresses an unexpected result relative to a standard ("for ~"), but ～にしては does not attach directly to adjectives and contrasts against an objective category or fact, whereas ～わりに works with adjectives and highlights a relative proportion.
+      - grammar: ～のに
+        level: N4
+        note: Expresses general contrast or disappointment ("even though ~ / despite ~") without specifically comparing against an expected ratio or standard.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/wari-ni
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0008"
+    GrammarPoint: あまりに(も)
+    Level: N3
+    Meaning: too ~; excessively ~; so ~ that ~
+    Formation: "あまりに（も） + い-adj / な-adj / V / Adv"
+    Explanation: An adverbial intensifier meaning "excessively", "far too", or "so ~ that ~", emphasizing that a quality or state goes far beyond normal limits. Adding も (あまりにも) strengthens the speaker's surprise, emotion, or negative evaluation. It frequently pairs with a reason or consequence clause (such as ～て, ～ので, or ～ほど) to show what happened because of the extreme degree; before a noun, the related form あまりの + N is used instead.
+    Example1: その 映画[えいが]は<b>あまりに</b> 悲[かな]しくて、 涙[なみだ]が 止[と]まりませんでした。
+    Example1_Translation: That movie was so unbearably sad that my tears wouldn't stop.
+    Example2: 問題[もんだい]が<b>あまりにも</b> 難[むずか]しかったので、 途中[とちゅう]であきらめた。
+    Example2_Translation: The problem was way too difficult, so I gave up halfway through.
+    Example3: 彼[かれ]の 態度[たいど]は<b>あまりに</b> 失礼[しつれい]だと 思[おも]います。
+    Example3_Translation: I think his attitude is far too rude.
+    Example4: 景色[けしき]が<b>あまりにも</b>きれいだったので、 写真[しゃしん]を 何枚[なんまい]も 撮[と]った。
+    Example4_Translation: The scenery was so unbelievably beautiful that I took many photos.
+    Example5: 最初[さいしょ]は<b>あまりにも</b> 緊張[きんちょう]して、うまく 話[はな]せませんでした。
+    Example5_Translation: At first I was way too nervous and couldn't speak well.
+    Related_Similar:
+      - grammar: ～すぎる
+        level: N4
+        note: Attaches directly to verb stems and adjective stems to express excess ("too ~"), whereas あまりに(も) is an adverb placed before the predicate and can even combine with ～すぎる for extra emphasis.
+      - grammar: ～あまり
+        level: N2
+        note: Attaches after a noun (+ の) or verb to explain an extreme feeling that causes an unintentional result ("out of too much ~"), rather than acting as a standalone adverb before an adjective or verb.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: あまり～ない
+        level: N4
+        note: Pairs あまり with a negative predicate to mean "not very ~", which is the opposite in degree from the affirmative intensifier あまりに(も).
+        contrast: あまり高くない (not very expensive) vs. あまりにも高い (way too expensive)
+    Notes:
+    SyllabusRef: n3/amari-ni-mo
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0009"
+    GrammarPoint: どんなに～ても・いくら～ても
+    Level: N3
+    Meaning: no matter how (much) ~; however much ~
+    Formation: "どんなに / いくら + V-ても / い-adj (～い → ～くても) / な-adj + でも / N + でも"
+    Explanation: Emphasizes that the outcome in the main clause remains unchanged no matter how extreme the degree, effort, or quantity in the first clause is ("no matter how ~", "no matter how much ~"). Both patterns pair an interrogative adverb with the concessive ～ても (or ～でも), and both are widely interchangeable. In general, どんなに leans toward degree or intensity (especially with adjectives and feelings), while いくら often emphasizes amount, frequency, or repeated effort (especially with verbs).
+    Example1: <b>いくら</b> 部屋[へや]を<b>探[さが]しても</b>、 財布[さいふ]が 見[み]つかりませんでした。
+    Example1_Translation: No matter how much I searched the room, I couldn't find my wallet.
+    Example2: <b>どんなに</b> 仕事[しごと]が<b>忙[いそが]しくても</b>、 朝[あさ]ごはんは 必[かなら]ず 食[た]べる。
+    Example2_Translation: No matter how busy work is, I always eat breakfast.
+    Example3: <b>どんなに</b> 道[みち]が<b>複雑[ふくざつ]でも</b>、 地図[ちず]があれば 大丈夫[だいじょうぶ]です。
+    Example3_Translation: No matter how complicated the streets are, as long as we have a map, we'll be fine.
+    Example4: <b>いくら</b> 説明[せつめい]を<b>聞[き]いても</b>、よくわかりません。
+    Example4_Translation: No matter how much I listen to the explanation, I don't really understand.
+    Example5: <b>どんなに</b> 時間[じかん]が<b>かかっても</b>、 最後[さいご]まで 頑張[がんば]るつもりだ。
+    Example5_Translation: No matter how much time it takes, I intend to keep trying until the end.
+    Related_Similar:
+      - grammar: ～ても
+        level: N4
+        note: Expresses basic concession ("even if ~ / even though ~") without the emphatic "no matter how (much)" nuance added by どんなに or いくら.
+      - grammar: たとえ～ても・たとえ～でも
+        level: N3
+        note: Emphasizes a hypothetical or extreme scenario ("even if ~ were the case"), whereas どんなに～ても・いくら～ても emphasizes unlimited degree, amount, or effort.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: いくら (how much)
+        level: N5
+        note: Used as a question word asking about price or cost ("how much is ~?"), rather than pairing with ～ても to mean "no matter how much".
+        contrast: これはいくらですか (How much is this?) vs. いくら高くても買う (No matter how expensive it is, I'll buy it)
+    Notes:
+    SyllabusRef: n3/donna-ni-ikura-temo
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review
+
+  - GrammarID: "104_0010"
+    GrammarPoint: ～に限る
+    Level: N3
+    Meaning: ~ is the best; nothing beats ~ (speaker's strong recommendation)
+    Formation: "N + に限る（にかぎる） / V-dict + に限る / V-ない + に限る"
+    Explanation: Expresses the speaker's strong personal opinion or recommendation that a particular choice or action is clearly the best one in a given situation ("~ is the best", "nothing beats ~"). Derived from the verb 限る（かぎる, to limit）, it literally suggests that the ideal choice is "limited to ~". Because it conveys a subjective preference or piece of practical advice, it is commonly used in everyday conversation when commenting on food, seasons, health, or habits.
+    Example1: 暑[あつ]い 夏[なつ]は、 冷[つめ]たいビール<b>に 限[かぎ]ります</b>。
+    Example1_Translation: In the hot summer, nothing beats a cold beer.
+    Example2: 風邪[かぜ]をひいたときは、 暖[あたた]かくして 早[はや]く 寝[ね]る<b>に 限[かぎ]る</b>。
+    Example2_Translation: When you catch a cold, the best thing to do is keep warm and go to bed early.
+    Example3: 危[あぶ]ない 場所[ばしょ]には、 近[ちか]づかない<b>に 限[かぎ]ります</b>。
+    Example3_Translation: When it comes to dangerous places, it's best not to go near them.
+    Example4: 疲[つか]れたときは、 甘[あま]いもの<b>に 限[かぎ]る</b>よ。
+    Example4_Translation: When you're tired, nothing beats something sweet.
+    Example5: わからないことがあったら、すぐ 先生[せんせい]に 聞[き]く<b>に 限[かぎ]ります</b>。
+    Example5_Translation: If there's something you don't understand, the best thing is to ask the teacher right away.
+    Related_Similar:
+      - grammar: ～ほうがいい
+        level: N5
+        note: Gives practical advice or compares two options ("it's better to ~"), whereas ～に限る expresses a much stronger personal conviction that something is indisputably the best choice ("nothing beats ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～とは限らない
+        level: N3
+        note: Uses the negative form of 限る to say something is "not necessarily" true, rather than recommending the best option.
+        contrast: 寒い日は鍋に限る (nothing beats hot pot on a cold day) vs. 高いものがいいとは限らない (expensive things are not necessarily good)
+      - grammar: ～に限って
+        level: N2
+        note: Means "only ~ / of all times ~" to highlight an unfortunate coincidence or strict exception, rather than stating what is best.
+        contrast: 休みの日は寝るに限る (sleeping is the best on a day off) vs. 急いでいる日に限って電車が遅れる (of all days, the train is late on a day I'm in a hurry)
+    Notes:
+    SyllabusRef: n3/ni-kagiru
+    Tags: JLPT::N3 JLPT::N3::ch04 needs_review

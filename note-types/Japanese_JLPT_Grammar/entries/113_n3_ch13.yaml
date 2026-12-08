@@ -1,0 +1,309 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "113_0001"
+    GrammarPoint: ～とは限らない
+    Level: N3
+    Meaning: not necessarily ~; it is not always the case that ~
+    Formation: Plain form (V / い-adj / な-adj (だ) / N (だ)) + とは限（かぎ）らない
+    Explanation: Expresses partial negation, showing that something may hold true in some cases but is not always or necessarily true. It is often paired with adverbs like 必ずしも（かならずしも） ("not necessarily") or words like いつも or みんな to push back against an overgeneralization. For nouns and な-adjectives, だ before とは限らない is optional; the polite form is ～とは限りません.
+    Example1: 高[たか]い 店[みせ]の 料理[りょうり]が 必[かなら]ずしもおいしい<b>とは 限[かぎ]りません</b>。
+    Example1_Translation: Food at an expensive restaurant is not necessarily delicious.
+    Example2: たくさん 勉強[べんきょう]すれば 試験[しけん]に 合格[ごうかく]できる<b>とは 限[かぎ]らない</b>。
+    Example2_Translation: Studying a lot does not necessarily mean you will pass the exam.
+    Example3: この 道[みち]は 夜[よる]は 安全[あんぜん]だ<b>とは 限[かぎ]らない</b>から、 気[き]をつけてね。
+    Example3_Translation: This road isn't necessarily safe at night, so be careful.
+    Example4: 明日[あした]も 今日[きょう]と 同[おな]じ 天気[てんき]<b>とは 限[かぎ]りません</b>。
+    Example4_Translation: Tomorrow's weather won't necessarily be the same as today's.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～わけではない
+        level: N3
+        note: Also expresses partial negation ("it doesn't mean that ~"), typically clarifying a misunderstanding or denying an expected conclusion rather than pointing out exceptions to a general rule.
+      - grammar: ～とはいえない
+        level: N3
+        note: Means "it cannot be said that ~", expressing the speaker's cautious evaluation rather than stating that something is not always true.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～に限らず
+        level: N2
+        note: Means "not limited to ~ (but also others)", broadening the scope of a noun rather than partially negating a statement.
+        contrast: 高いとは限らない (not necessarily expensive) vs. 若者に限らず (not limited to young people)
+      - grammar: ～に限って
+        level: N2
+        note: Highlights an unlucky coincidence ("of all days/times") or expresses strong trust in someone, using に限って instead of とは限らない.
+        contrast: 雨とは限らない (not necessarily rain) vs. 傘を持たない日に限って雨が降る (it rains of all days on the day I don't bring an umbrella)
+    Notes:
+    SyllabusRef: n3/to-wa-kagiranai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0002"
+    GrammarPoint: ～からといって
+    Level: N3
+    Meaning: just because ~ (does not mean ...); even though ~
+    Formation: Plain form (V / い-adj / な-adj + だ / N + だ) + からといって + negative / partial-negation clause
+    Explanation: Acknowledges a reason or fact in the first clause and rejects the hasty conclusion someone might draw from it ("just because A, it does not follow that B"). Because it pushes back against an assumption, the following clause almost always ends with a negative expression, a partial negation (such as ～わけではない or ～とは限らない), or a prohibition (such as ～てはいけない). In casual speech, it often contracts to ～からって.
+    Example1: 安[やす]い<b>からといって</b>、 悪[わる]いものとは 限[かぎ]りません。
+    Example1_Translation: Just because something is cheap doesn't necessarily mean it is low quality.
+    Example2: 日本[にほん]に 住[す]んでいる<b>からといって</b>、 日本語[にほんご]がすぐ 上手[じょうず]になるわけではない。
+    Example2_Translation: Just because you live in Japan doesn't mean your Japanese will get good right away.
+    Example3: 体[からだ]が 丈夫[じょうぶ]<b>だからといって</b>、 無理[むり]をしてはいけません。
+    Example3_Translation: Just because you are physically strong doesn't mean you should overdo it.
+    Example4: 大人[おとな]<b>だからといって</b>、 何[なん]でも 知[し]っているわけではない。
+    Example4_Translation: Just because someone is an adult doesn't mean they know everything.
+    Example5: テストで 失敗[しっぱい]した<b>からといって</b>、あきらめないでください。
+    Example5_Translation: Just because you failed a test, please don't give up.
+    Related_Similar:
+      - grammar: ～ても
+        level: N4
+        note: Expresses general concession ("even if / even though ~"), whereas ～からといって specifically challenges an assumption drawn from a reason and normally pairs with a negative or partial-negation ending.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～といって
+        level: N4
+        note: Quotes what someone said ("saying ~") without the causal から that frames a rejected assumption.
+        contrast: 寒いからといって休めない (just because it's cold doesn't mean I can take the day off) vs. 寒いと言ってコートを着た (said it was cold and put on a coat)
+      - grammar: ～といっても
+        level: N3
+        note: Clarifies that a statement is true only to a modest degree ("although I say ~, actually ..."), rather than rejecting an assumption drawn from a reason.
+        contrast: 高いからといっておいしいとは限らない (just because it's expensive doesn't mean it's delicious) vs. 高いといっても三千円ぐらいだ (even though I say it's expensive, it's only about 3,000 yen)
+      - grammar: ～からには
+        level: N2
+        note: Expresses strong resolve or duty based on a reason ("now that ~, I must/will ~"), leading to an affirmative commitment rather than rejecting a conclusion.
+        contrast: 約束したからといって全部はできない (just because I promised doesn't mean I can do everything) vs. 約束したからには必ず守る (now that I promised, I will definitely keep it)
+    Notes:
+    SyllabusRef: n3/kara-to-itte
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0003"
+    GrammarPoint: ～ないことはない
+    Level: N3
+    Meaning: it's not that ~ not; it's possible to ~ (though reluctantly or with conditions)
+    Formation: V-ない / い-adj (～くない) / な-adj + ではない (じゃない) / N + ではない (じゃない) + ことはない
+    Explanation: Uses a double negative to make a weak, hesitant, or conditional affirmative statement—saying something is not impossible or not completely untrue, without enthusiastically endorsing it. It is frequently followed by が or けど to add a reservation or condition. Polite speech uses ～ないことはありません, and replacing は with も (～ないこともない) makes the tone slightly softer and more tentative.
+    Example1: 辛[から]い 料理[りょうり]も、<b>食[た]べられないことはない</b>ですが、あまり 好[す]きではありません。
+    Example1_Translation: It's not that I can't eat spicy food, though I don't really like it.
+    Example2: 駅[えき]まで 歩[ある]いて<b>行[い]けないことはありません</b>が、 少[すこ]し 遠[とお]いです。
+    Example2_Translation: It's not that you can't walk to the station, though it's a little far.
+    Example3: この 映画[えいが]は<b>面白[おもしろ]くないことはない</b>けど、 少[すこ]し 長[なが]すぎる。
+    Example3_Translation: It's not that this movie isn't interesting, though it's a bit too long.
+    Example4: このアパートは<b>便利[べんり]ではないことはない</b>が、 家賃[やちん]が 少[すこ]し 高[たか]い。
+    Example4_Translation: It's not that this apartment isn't convenient, though the rent is a little high.
+    Example5: 時間[じかん]があれば、<b>手伝[てつだ]わないことはありません</b>よ。
+    Example5_Translation: If I have time, it's not that I won't help.
+    Related_Similar:
+      - grammar: ～ないこともない
+        level: N3
+        note: Replaces は with も to give an even softer, more tentative double-negative nuance ("it's not completely out of the question that ~").
+      - grammar: ～なくはない
+        level: N2
+        note: A shorter, more conversational double-negative pattern carrying the same reluctant or partial-affirmative nuance.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ことはない
+        level: N3
+        note: Attaches to the dictionary form (V-る + ことはない) to mean "there is no need to ~", rather than attaching to a negative form as a double negative.
+        contrast: 行かないことはない (it's not that I won't go) vs. 行くことはない (there is no need to go)
+      - grammar: ～ことがある
+        level: N4
+        note: Attaches to V-る or V-ない to express occasional occurrence ("sometimes ~"), whereas ～ないことはない expresses hesitant possibility or partial affirmation.
+        contrast: 食べないことはない (it's not that I don't eat it) vs. 食べないことがある (there are times when I don't eat)
+    Notes:
+    SyllabusRef: n3/nai-koto-wa-nai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0004"
+    GrammarPoint: ～ことは～が
+    Level: N3
+    Meaning: it is true that ~, but ...; I do ~, but ...
+    Formation: V (plain) + ことは + same V + が / い-adj + ことは + same い-adj + が / な-adj + なことは + same な-adj + だ + が (or けど)
+    Explanation: Repeats the same verb or adjective before and after ことは to concede that a statement is technically true, while immediately adding a limitation, reservation, or contrasting point with が (or けど in casual speech). In the past tense, both instances of the predicate typically take the past form (for example, 行ったことは行ったが); in polite speech, politeness is marked on the second predicate (for example, 広いことは広いですが).
+    Example1: 新聞[しんぶん]は<b>読[よ]むことは 読[よ]みますが</b>、ネットのニュースのほうが 多[おお]いです。
+    Example1_Translation: I do read newspapers, but I read online news more often.
+    Example2: 京都[きょうと]に<b>行[い]ったことは 行[い]ったけど</b>、 仕事[しごと]だったから 観光[かんこう]できなかった。
+    Example2_Translation: I did go to Kyoto, though it was for work so I couldn't go sightseeing.
+    Example3: この 部屋[へや]は<b>広[ひろ]いことは 広[ひろ]いですが</b>、 駅[えき]から 遠[とお]いです。
+    Example3_Translation: This room is spacious, it's true, but it's far from the station.
+    Example4: この 町[まち]は<b>静[しず]かなことは 静[しず]かだが</b>、 店[みせ]が 少[すく]なくて 不便[ふべん]だ。
+    Example4_Translation: This town is quiet, I'll admit, but there are few shops so it's inconvenient.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～には～が
+        level: N1
+        note: Repeats the verb in the pattern V-るにはV-るが (or V-たにはV-たが) with a very similar concessive meaning ("I do ~, but ..."), sounding slightly more emphatic or formal.
+      - grammar: ～ないことはない
+        level: N3
+        note: Also concedes a point before adding a reservation with が or けど, but does so indirectly through a double negative rather than repeating the predicate.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ことがある
+        level: N4
+        note: Uses こと to express past experience (V-たことがある) or occasional frequency (V-る/V-ないことがある), without repeating the predicate as a concession.
+        contrast: 行ったことは行ったが (I did go, but...) vs. 行ったことがある (I have been there before)
+    Notes:
+    SyllabusRef: n3/koto-wa-ga
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0005"
+    GrammarPoint: 必ずしも～ない
+    Level: N3
+    Meaning: not necessarily ~; not always ~
+    Formation: 必ずしも（かならずしも） + ... + ～とは限（かぎ）らない / ～わけではない / ～ない
+    Explanation: A negative-polarity adverb that always pairs with a negative or partial-negation ending—most commonly ～とは限らない or ～わけではない, and also direct negative predicates (～ない / ～ではない). It softens a generalization by indicating that something does not hold true in every case. Unlike 必ず（かならず）, which works in affirmative sentences, 必ずしも is used only with negative endings.
+    Example1: 二人[ふたり]の 意見[いけん]は<b>必[かなら]ずしも</b> 同[おな]じ<b>ではありません</b>。
+    Example1_Translation: The two people's opinions are not necessarily the same.
+    Example2: 新[あたら]しい 機械[きかい]が<b>必[かなら]ずしも</b> 使[つか]いやすい<b>とは 限[かぎ]りません</b>。
+    Example2_Translation: A new machine is not necessarily easy to use.
+    Example3: たくさん 練習[れんしゅう]したからといって、<b>必[かなら]ずしも</b> 試合[しあい]に 勝[か]てる<b>わけではない</b>。
+    Example3_Translation: Just because you practiced a lot doesn't necessarily mean you can win the match.
+    Example4: 彼[かれ]の 説明[せつめい]は<b>必[かなら]ずしも</b> 十分[じゅうぶん]<b>ではなかった</b>。
+    Example4_Translation: His explanation was not necessarily sufficient.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～とは限らない
+        level: N3
+        note: Frequently co-occurs with 必ずしも as its closing predicate to express partial negation ("not necessarily").
+      - grammar: ～わけではない
+        level: N3
+        note: Commonly pairs with 必ずしも at the end of the clause to reject an expected conclusion ("does not necessarily mean that ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 必ず（かならず）
+        level: N4
+        note: Means "definitely / without fail" and is used in affirmative sentences, whereas 必ずしも combines only with negative endings for partial negation.
+        contrast: 必ず来る (will definitely come) vs. 必ずしも来るとは限らない (will not necessarily come)
+    Notes:
+    SyllabusRef: n3/kanarazushimo-nai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0006"
+    GrammarPoint: 決して～ない・全く～ない
+    Level: N3
+    Meaning: never ~; by no means ~; not at all ~
+    Formation: 決（けっ）して / 全（まった）く + negative predicate (V-ない / い-adj-くない / な-adj・N ではない)
+    Explanation: Both adverbs strongly emphasize a negative predicate, but with different nuances. 決（けっ）して～ない expresses firm resolve, strong denial, or an absolute rule ("never / under no circumstances"), often reflecting the speaker's will or judgment. 全（まった）く～ない objectively stresses a total absence of degree ("not at all") with states, knowledge, or experiences. Both take a negative ending in this pattern, though 全く can also mean "completely" in affirmative statements.
+    Example1: 今日[きょう]のことは<b>決[けっ]して</b> 忘[わす]れ<b>ません</b>。
+    Example1_Translation: I will never forget what happened today.
+    Example2: どんなに 難[むずか]しくても、<b>決[けっ]して</b>あきらめ<b>ない</b>。
+    Example2_Translation: No matter how difficult it is, I will never give up.
+    Example3: その 話[はなし]については、<b>全[まった]く</b> 知[し]り<b>ませんでした</b>。
+    Example3_Translation: I didn't know anything at all about that story.
+    Example4: 昨日[きのう]の 夜[よる]は 暑[あつ]すぎて、<b>全[まった]く</b> 眠[ねむ]れ<b>なかった</b>。
+    Example4_Translation: Last night was so hot that I couldn't sleep at all.
+    Example5: この 料理[りょうり]は<b>全[まった]く</b> 辛[から]く<b>ありません</b>。
+    Example5_Translation: This dish isn't spicy at all.
+    Related_Similar:
+      - grammar: 全然～ない
+        level: N4
+        note: Also means "not at all" with a negative predicate, but is more casual and conversational than 全く～ない.
+      - grammar: 少（すこ）しも～ない
+        level: N4
+        note: Emphasizes total absence ("not even a little bit"), close in meaning to 全く～ない.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 全（まった）く (affirmative)
+        level: N3
+        note: Without a negative ending, 全く means "completely / truly" (as in 全く同じ, "completely the same") or expresses exasperation.
+        contrast: 全く分からない (don't understand at all) vs. 全く同じだ (completely the same)
+    Notes:
+    SyllabusRef: n3/kesshite-nai-mattaku-nai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0007"
+    GrammarPoint: めったに～ない
+    Level: N3
+    Meaning: rarely ~; seldom ~; hardly ever ~
+    Formation: めったに + V-ない (including ない / ありません, ～ことはない)
+    Explanation: A negative-polarity adverb indicating that an event or action happens only on very rare occasions ("rarely / seldom / hardly ever"). It must always pair with a negative predicate such as ～ない or ～ません and cannot be used with an affirmative ending. Because it describes low frequency of occurrence rather than deliberate choice, it is not normally used for intentions or requests.
+    Example1: この 地域[ちいき]では、 冬[ふゆ]でも 雪[ゆき]が<b>めったに</b> 降[ふ]り<b>ません</b>。
+    Example1_Translation: In this region, it rarely snows even in winter.
+    Example2: 仕事[しごと]が 忙[いそが]しくて、 平日[へいじつ]は<b>めったに</b>テレビを 見[み]<b>ない</b>。
+    Example2_Translation: Work is so busy that I rarely watch TV on weekdays.
+    Example3: こんな 機会[きかい]は<b>めったに</b>あり<b>ません</b>から、ぜひ 参加[さんか]してください。
+    Example3_Translation: An opportunity like this rarely comes along, so please do participate.
+    Example4: 父[ちち]は 優[やさ]しくて、<b>めったに</b> 怒[おこ]ら<b>ない</b>。
+    Example4_Translation: My father is gentle and rarely gets angry.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: あまり～ない
+        level: N4
+        note: Means "not very / not often", indicating moderate infrequency or low degree, whereas めったに～ない indicates much rarer occurrence ("hardly ever").
+      - grammar: ほとんど～ない
+        level: N4
+        note: Means "almost not / hardly any", used for both quantity and frequency, whereas めったに～ない focuses specifically on rare frequency.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/mettani-nai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0008"
+    GrammarPoint: 別に～ない
+    Level: N3
+    Meaning: not particularly ~; not especially ~; nothing in particular
+    Formation: 別（べつ）に + negative predicate (V-ない / い-adj-くない / な-adj・N ではない)
+    Explanation: A negative-polarity adverb that softens a negative statement to mean "not particularly" or "not especially", showing that the speaker has no strong feeling, special reason, or objection. It is very common in conversation, where the negative predicate is sometimes omitted in short replies like 「別に。」 ("Not really / Nothing special."), though that shortened form can sound blunt depending on tone.
+    Example1: 今週末[こんしゅうまつ]は、<b>別[べつ]に</b> 予定[よてい]はあり<b>ません</b>。
+    Example1_Translation: I don't have any particular plans this weekend.
+    Example2: 今日[きょう]は<b>別[べつ]に</b> 忙[いそが]しく<b>ない</b>から、いつでも 会[あ]えるよ。
+    Example2_Translation: I'm not particularly busy today, so we can meet anytime.
+    Example3: 少[すこ]し 遅[おく]れても、<b>別[べつ]に</b> 気[き]にし<b>ません</b>。
+    Example3_Translation: I don't particularly mind even if you're a little late.
+    Example4: 彼[かれ]のことは<b>別[べつ]に</b> 嫌[きら]い<b>じゃない</b>けど、あまり 話[はな]さない。
+    Example4_Translation: I don't particularly dislike him, I just don't talk to him much.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: 特（とく）に～ない
+        level: N4
+        note: Also means "not especially / not in particular", sounding slightly more neutral and polite than 別に～ない, which can feel more casual.
+      - grammar: あまり～ない
+        level: N4
+        note: Means "not very / not much" (low degree), whereas 別に～ない means "not particularly" (no special concern, reason, or preference).
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 別（べつ）に (separately)
+        level: N4
+        note: With an affirmative verb, 別に means "separately / apart" rather than "not particularly".
+        contrast: 別に食べたくない (I don't particularly want to eat) vs. 別に食べる (eat separately)
+    Notes:
+    SyllabusRef: n3/betsu-ni-nai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review
+
+  - GrammarID: "113_0009"
+    GrammarPoint: とても～ない
+    Level: N3
+    Meaning: cannot possibly ~; not by any means ~; simply unable to ~
+    Formation: とても + potential negative predicate (V-られない / できない / わからない, etc.)
+    Explanation: When paired with a negative potential expression (such as ～られない, できない, or ～そうにない), とても loses its N5 meaning of "very" and instead emphasizes complete impossibility ("cannot possibly / there is no way ~"). It conveys the speaker's judgment that something is far beyond what is feasible, even if one tries, and normally combines with verbs of ability or possibility rather than ordinary volitional negation.
+    Example1: こんなに 量[りょう]が 多[おお]いので、 一人[ひとり]では<b>とても</b> 食[た]べられ<b>ません</b>。
+    Example1_Translation: There is so much food that I can't possibly finish it by myself.
+    Example2: 漢字[かんじ]が 難[むずか]しすぎて、 辞書[じしょ]なしでは<b>とても</b> 読[よ]め<b>ない</b>。
+    Example2_Translation: The kanji are too difficult, so I can't possibly read it without a dictionary.
+    Example3: 道[みち]が 混[こ]んでいるから、 約束[やくそく]の 時間[じかん]には<b>とても</b> 間[ま]に 合[あ]わ<b>ない</b>。
+    Example3_Translation: The roads are congested, so there's no way I can make it in time for our appointment.
+    Example4: こんな 高[たか]い 車[くるま]は、 私[わたし]の 給料[きゅうりょう]では<b>とても</b> 買[か]え<b>ません</b>。
+    Example4_Translation: On my salary, I couldn't possibly afford such an expensive car.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: どうしても～ない
+        level: N4
+        note: Means "no matter how hard one tries, cannot ~", emphasizing repeated unsuccessful effort, whereas とても～ない judges something to be completely impossible from the outset.
+      - grammar: とても～そうにない
+        level: N3
+        note: Combines とても with ～そうにない to stress that something looks completely impossible to accomplish.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: とても (very)
+        level: N5
+        note: Modifies affirmative adjectives or adverbs to mean "very / extremely", rather than pairing with a negative potential verb to mean "cannot possibly".
+        contrast: とても食べられない (cannot possibly eat it) vs. とてもおいしい (very delicious)
+    Notes:
+    SyllabusRef: n3/totemo-nai
+    Tags: JLPT::N3 JLPT::N3::ch13 needs_review

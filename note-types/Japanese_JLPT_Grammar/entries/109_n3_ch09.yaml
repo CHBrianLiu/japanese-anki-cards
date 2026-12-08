@@ -1,0 +1,295 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "109_0001"
+    GrammarPoint: ～ことから
+    Level: N3
+    Meaning: from the fact that ~; because ~ (basis for a conclusion, name, or consequence)
+    Formation: V-plain / い-adj / な-adj + な / N + である + ことから
+    Explanation: States an observed fact, feature, or origin that serves as the basis for a name, judgment, or natural consequence. It is common in explanatory or slightly formal contexts to explain how something got its name, how a situation began, or why a conclusion can be drawn. Unlike ordinary から, it is not used for subjective personal excuses, requests, or commands.
+    Example1: この 花[はな]は 夜[よる]に 咲[さ]く<b>ことから</b>、「 月[つき]の 花[はな]」と 呼[よ]ばれています。
+    Example1_Translation: From the fact that it blooms at night, this flower is called the "moon flower."
+    Example2: この 町[まち]は 緑[みどり]が 多[おお]い<b>ことから</b>、 住[す]みやすい 場所[ばしょ]として 人気[にんき]がある。
+    Example2_Translation: Because of the fact that this town has a lot of greenery, it is popular as a comfortable place to live.
+    Example3: この 公園[こうえん]はとても 静[しず]か<b>なことから</b>、 読書[どくしょ]をする 人[ひと]がよく 集[あつ]まります。
+    Example3_Translation: From the fact that this park is very quiet, people who read often gather here.
+    Example4: 二人[ふたり]は 同[おな]じ 町[まち]の 出身[しゅっしん]<b>であることから</b>、すぐに 友達[ともだち]になった。
+    Example4_Translation: From the fact that the two of them were from the same town, they quickly became friends.
+    Example5: 窓[まど]が 開[あ]いていた<b>ことから</b>、 誰[だれ]かが 部屋[へや]に 入[はい]ったとわかります。
+    Example5_Translation: From the fact that the window was open, we can tell that someone entered the room.
+    Related_Similar:
+      - grammar: ～ので
+        level: N5
+        note: Gives an objective cause or reason in everyday speech and writing, whereas ～ことから specifically frames a fact as the basis for a judgment, naming, or consequence.
+      - grammar: ～ため（に）
+        level: N4
+        note: Expresses a formal cause or reason, whereas ～ことから highlights the starting point or evidence leading to a conclusion or outcome.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のことだから
+        level: N3
+        note: Means "knowing someone/something like ~" to make an expectation based on character, rather than drawing a conclusion or origin from an observed fact.
+        contrast: 静かなことから人気がある (It is popular because of the fact that it is quiet) vs. 真面目な彼のことだから、きっと間に合う (Knowing how serious he is, he will surely make it on time)
+    Notes:
+    SyllabusRef: n3/koto-kara
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0002"
+    GrammarPoint: ～おかげで
+    Level: N3
+    Meaning: thanks to ~; because of ~ (positive outcome)
+    Formation: "V-plain / い-adj / な-adj + な / N + の + おかげで (sentence-final: ～おかげだ)"
+    Explanation: States the cause or reason behind a favorable, fortunate, or appreciated result, conveying gratitude or relief. It connects to nouns with の and to な-adjectives with な, and can appear at the end of a sentence as ～おかげだ / ～おかげです. It is normally reserved for positive outcomes and is only used with bad results when being deliberately sarcastic.
+    Example1: 先生[せんせい]<b>のおかげで</b>、 日本語[にほんご]が 上手[じょうず]になりました。
+    Example1_Translation: Thanks to my teacher, my Japanese has improved.
+    Example2: 毎日[まいにち]、 練習[れんしゅう]を 続[つづ]けた<b>おかげで</b>、 試験[しけん]に 合格[ごうかく]できました。
+    Example2_Translation: Thanks to continuing to practice every day, I was able to pass the exam.
+    Example3: 家賃[やちん]が 安[やす]い<b>おかげで</b>、 毎月[まいつき]、 少[すこ]しずつ 貯金[ちょきん]ができる。
+    Example3_Translation: Thanks to the rent being cheap, I can save a little money every month.
+    Example4: 体[からだ]が 丈夫[じょうぶ]<b>なおかげで</b>、これまで 一度[いちど]も 会社[かいしゃ]を 休[やす]んだことがない。
+    Example4_Translation: Thanks to having a strong body, I have never missed work even once so far.
+    Example5: 仕事[しごと]が 予定[よてい]どおりに 終[お]わったのは、みんなが 手伝[てつだ]ってくれた<b>おかげです</b>。
+    Example5_Translation: The reason the work finished on schedule is thanks to everyone helping me.
+    Related_Similar:
+      - grammar: ～ため（に）
+        level: N4
+        note: Expresses a neutral cause or reason for either good or bad outcomes, whereas ～おかげで specifically expresses gratitude for a positive result.
+    Related_Opposite:
+      - grammar: ～せいで
+        level: N3
+        note: Attributes a negative or undesirable outcome to a cause ("because of ~ / it's ~'s fault"), directly contrasting with the positive nuance of ～おかげで.
+    Related_LookAlike:
+      - grammar: おかげさまで
+        level: N4
+        note: A standalone polite expression meaning "thanks to you / thankfully" that does not attach to a modifying clause or noun, unlike ～おかげで.
+        contrast: おかげさまで元気です (Thankfully, I am well) vs. 薬のおかげで元気になった (Thanks to the medicine, I got well)
+    Notes:
+    SyllabusRef: n3/okage-de
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0003"
+    GrammarPoint: ～せいで
+    Level: N3
+    Meaning: because of ~; due to ~ (negative outcome, blaming the cause)
+    Formation: "V-plain / い-adj / な-adj + な / N + の + せいで (sentence-final: ～せいだ; uncertain cause: ～せいか、～)"
+    Explanation: States the cause of a bad, unfortunate, or undesirable result, often with a nuance of blame, regret, or complaint. It connects to nouns with の and to な-adjectives with な. At the end of a sentence it takes the form ～せいだ / ～せいです ("it is because of ~"), while clause-medial ～せいか expresses an uncertain guess about the cause of something unpleasant or unusual ("maybe because of ~").
+    Example1: 台風[たいふう]<b>のせいで</b>、 飛行機[ひこうき]が 遅[おく]れてしまいました。
+    Example1_Translation: Because of the typhoon, the airplane ended up being delayed.
+    Example2: 昨日[きのう]の 夜[よる]、 遅[おそ]くまでゲームをしていた<b>せいで</b>、 今日[きょう]は 頭[あたま]が 痛[いた]い。
+    Example2_Translation: All because I played video games until late last night, I have a headache today.
+    Example3: 最近[さいきん]は 忙[いそが]しい<b>せいで</b>、 運動[うんどう]する 時間[じかん]がありません。
+    Example3_Translation: It's because of being busy lately that I don't have time to exercise.
+    Example4: 駅[えき]の 中[なか]が 複雑[ふくざつ]<b>なせいで</b>、 出口[でぐち]がなかなか 見[み]つからなかった。
+    Example4_Translation: All because the inside of the station is complicated, I couldn't easily find the exit.
+    Example5: 試合[しあい]に 負[ま]けたのは、 練習[れんしゅう]が 足[た]りなかった<b>せいだ</b>。
+    Example5_Translation: Losing the match was all due to not practicing enough.
+    Related_Similar:
+      - grammar: ～ため（に）
+        level: N4
+        note: Gives an objective cause or reason without emotional coloring, whereas ～せいで emphasizes blame, regret, or an unwelcome outcome.
+    Related_Opposite:
+      - grammar: ～おかげで
+        level: N3
+        note: Credits a cause for a positive or appreciated outcome ("thanks to ~"), whereas ～せいで blames a cause for a negative result.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/sei-de
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0004"
+    GrammarPoint: ～からこそ
+    Level: N3
+    Meaning: precisely because ~; it is because ~ that ...
+    Formation: V-plain / い-adj / な-adj + だ / N + だ + からこそ
+    Explanation: Combines the reason particle から with the emphatic particle こそ to stress that the stated reason—above all others—is exactly why something holds true ("precisely because ~"). It often expresses strong conviction, encouragement, or a meaningful contrast (such as valuing something precisely because it is hard). Unlike ～ので or ～おかげで, both nouns and な-adjectives take だ before からこそ.
+    Example1: たくさん 失敗[しっぱい]した<b>からこそ</b>、 今[いま]の 成功[せいこう]があります。
+    Example1_Translation: Precisely because I failed many times, I have my current success.
+    Example2: 難[むずか]しい<b>からこそ</b>、 挑戦[ちょうせん]する 価値[かち]がある。
+    Example2_Translation: Precisely because it is difficult, it is worth taking on the challenge.
+    Example3: 健康[けんこう]が 大切[たいせつ]<b>だからこそ</b>、 毎日[まいにち]の 食事[しょくじ]に 気[き]をつけています。
+    Example3_Translation: Precisely because health is important, I pay attention to my daily meals.
+    Example4: 親友[しんゆう]<b>だからこそ</b>、 本当[ほんとう]のことをはっきり 言[い]える。
+    Example4_Translation: Precisely because we are close friends, we can tell each other the truth plainly.
+    Example5: 一人[ひとり]ではできない<b>からこそ</b>、みんなで 協力[きょうりょく]する 必要[ひつよう]があります。
+    Example5_Translation: Precisely because we cannot do it alone, we need to cooperate together.
+    Related_Similar:
+      - grammar: ～から
+        level: N5
+        note: Gives a general reason or cause, whereas ～からこそ adds こそ to strongly emphasize that this exact reason is the decisive one.
+      - grammar: ～ばこそ
+        level: N1
+        note: A formal, literary equivalent meaning "precisely because ~" that attaches to the conditional ば-form instead of から.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～こそ
+        level: N3
+        note: Attaches directly to a noun or particle to emphasize that specific element ("it is ~ indeed"), whereas ～からこそ specifically emphasizes a reason clause.
+        contrast: 今年こそ合格したい (This year of all years, I want to pass) vs. 努力したからこそ合格できた (Precisely because I worked hard, I was able to pass)
+    Notes:
+    SyllabusRef: n3/kara-koso
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0005"
+    GrammarPoint: ～ばかりに
+    Level: N3
+    Meaning: simply because ~; just because ~ (leading to an unfortunate result)
+    Formation: V-plain / い-adj / な-adj + な / な-adj + である / N + である + ばかりに
+    Explanation: Expresses that one single, often minor or regrettable factor alone led to a surprisingly bad or painful outcome ("simply because ~ / solely because ~"). It conveys strong regret, frustration, or self-blame, and the resulting clause is almost always unfortunate. Unlike ～せいで, it emphasizes that if not for that one cause, the bad outcome would not have happened.
+    Example1: うそをついた<b>ばかりに</b>、 友達[ともだち]の 信頼[しんらい]を 失[うしな]ってしまいました。
+    Example1_Translation: Simply because I told a lie, I ended up losing my friend's trust.
+    Example2: 鍵[かぎ]をかけなかった<b>ばかりに</b>、 自転車[じてんしゃ]を 盗[ぬす]まれてしまった。
+    Example2_Translation: Simply because I didn't lock it, my bicycle got stolen.
+    Example3: 気[き]が 弱[よわ]い<b>ばかりに</b>、 頼[たの]まれたことを 断[ことわ]れなかった。
+    Example3_Translation: Simply because I am timid, I couldn't turn down what was asked of me.
+    Example4: 不注意[ふちゅうい]<b>なばかりに</b>、 大事[だいじ]な 書類[しょるい]をなくしてしまいました。
+    Example4_Translation: Simply because I was careless, I ended up losing an important document.
+    Example5: まだ 学生[がくせい]<b>であるばかりに</b>、その 仕事[しごと]に 申[もう]し 込[こ]めませんでした。
+    Example5_Translation: Simply because I am still a student, I could not apply for that job.
+    Related_Similar:
+      - grammar: ～せいで
+        level: N3
+        note: Blames a cause for a negative result in general, whereas ～ばかりに specifically emphasizes regret that one single factor alone led to the unfortunate outcome.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ばかりだ
+        level: N3
+        note: Expresses that a situation only continues moving in one direction ("just keeps ~ing"), rather than stating a single regrettable cause.
+        contrast: 値段が高くなるばかりだ (Prices only keep going up) vs. 値段が高いばかりに買えなかった (Simply because the price was high, I couldn't buy it)
+      - grammar: ～たばかり
+        level: N4
+        note: Indicates that an action was just completed ("just did ~"), whereas ～たばかりに expresses a regrettable reason ("simply because ~ happened").
+        contrast: 今着いたばかりだ (I just arrived now) vs. 遅れて着いたばかりに電車に乗れなかった (Simply because I arrived late, I couldn't catch the train)
+    Notes:
+    SyllabusRef: n3/bakari-ni
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0006"
+    GrammarPoint: ～ものだから・～ものですから
+    Level: N3
+    Meaning: because ~; the thing is that ~ (giving an excuse or personal explanation)
+    Formation: "V-plain / い-adj / な-adj + な / N + な + ものだから・ものですから (casual: ～もんだから)"
+    Explanation: Explains the reason for a past, unintended, or unavoidable situation, often with an apologetic or excuse-making nuance ("the thing is, ~, so..."). Because it presents a personal explanation for how something turned out, it is not normally followed by commands, requests, or strong volitional statements. Both な-adjectives and nouns connect with な before ものだから / ものですから. Use ～ものですから in polite speech and ～もんだから in casual conversation.
+    Example1: 道[みち]がとても 混[こ]んでいた<b>ものですから</b>、 遅[おく]れてしまいました。
+    Example1_Translation: The thing is, the roads were very crowded, so I ended up being late.
+    Example2: この 小説[しょうせつ]がとても 面白[おもしろ]かった<b>ものだから</b>、つい 遅[おそ]くまで 読[よ]んでしまった。
+    Example2_Translation: The thing is, this novel was so interesting that I unintentionally ended up reading until late.
+    Example3: 最近[さいきん]、 仕事[しごと]が 大変[たいへん]<b>なものだから</b>、なかなか 連絡[れんらく]できなかった。
+    Example3_Translation: The thing is, work has been tough lately, so I haven't been able to get in touch.
+    Example4: まだ 学生[がくせい]<b>なものですから</b>、あまり 高[たか]い 店[みせ]には 行[い]けません。
+    Example4_Translation: The thing is, I'm still a student, so I can't go to very expensive restaurants.
+    Example5: 急[いそ]いでいた<b>もんだから</b>、 傘[かさ]を 家[いえ]に 忘[わす]れてしまった。
+    Example5_Translation: The thing is, I was in a hurry, so I ended up leaving my umbrella at home.
+    Related_Similar:
+      - grammar: ～ので
+        level: N5
+        note: Gives a neutral, objective reason across registers, whereas ～ものだから・～ものですから carries a personal, apologetic, or excuse-making tone.
+      - grammar: ～から
+        level: N5
+        note: States a direct reason and can be followed by requests or commands, whereas ～ものだから・～ものですから explains an unavoidable or unintended result and avoids commands.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ものだ
+        level: N3
+        note: Appears at the end of a sentence to state a general truth, social expectation, or nostalgic reflection, rather than introducing an excuse or reason.
+        contrast: 子供はよく遊ぶものだ (Children naturally play a lot) vs. 子供が遊んでいたものだから、部屋が散らかった (Because the kids were playing, the room got messy)
+    Notes:
+    SyllabusRef: n3/mono-dakara-mono-desu-kara
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0007"
+    GrammarPoint: なぜなら～から
+    Level: N3
+    Meaning: the reason is that ~; that is because ~
+    Formation: "Sentence 1。なぜなら + V-plain / い-adj / な-adj + だ / N + だ + からだ・からです (formal: なぜならば～からだ)"
+    Explanation: Introduces a structured explanation for a statement that has just been made ("that is because ~ / the reason is that ~"). The conjunction なぜなら (or the more formal なぜならば) begins the second sentence and pairs with ～からだ / ～からです at the end of the reason clause. It is common in essays, presentations, and formal answers where the speaker states a claim first and follows it with the supporting reason.
+    Example1: 私[わたし]は 毎日[まいにち]、 運動[うんどう]をしています。<b>なぜなら</b>、 健康[けんこう]を 保[たも]ちたい<b>からです</b>。
+    Example1_Translation: I exercise every day. That is because I want to maintain my health.
+    Example2: この 店[みせ]にはよく 来[く]る。<b>なぜなら</b>、 料理[りょうり]がおいしくて 安[やす]い<b>からだ</b>。
+    Example2_Translation: I often come to this restaurant. The reason is that the food is delicious and cheap.
+    Example3: 旅行[りょこう]は 電車[でんしゃ]で 行[い]くつもりです。<b>なぜなら</b>、 車[くるま]より 便利[べんり]<b>だからです</b>。
+    Example3_Translation: I plan to go on the trip by train. That is because it is more convenient than a car.
+    Example4: 今日[きょう]は 公園[こうえん]に 人[ひと]が 多[おお]い。<b>なぜなら</b>、 桜[さくら]の 季節[きせつ]<b>だからだ</b>。
+    Example4_Translation: There are many people in the park today. The reason is that it is cherry blossom season.
+    Example5: この 計画[けいかく]には 反対[はんたい]です。<b>なぜならば</b>、 時間[じかん]も 予算[よさん]も 足[た]りない<b>からです</b>。
+    Example5_Translation: I am opposed to this plan. That is because we lack both time and budget.
+    Related_Similar:
+      - grammar: というのは～からだ
+        level: N3
+        note: Also introduces an explanation following a statement ("the reason is that ~") and is widely used in both speech and essays.
+      - grammar: ～から
+        level: N5
+        note: Connects a reason and result within one sentence, whereas なぜなら～から states the conclusion first and presents the reason in a separate sentence.
+    Related_Opposite:
+      - grammar: そのため(に)
+        level: N3
+        note: Moves from cause to result ("for that reason / therefore"), working in the reverse order of なぜなら～から, which states the result first and the reason second.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/nazenara-kara
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0008"
+    GrammarPoint: そのため(に)
+    Level: N3
+    Meaning: for that reason; therefore; for that purpose
+    Formation: Sentence 1。そのため(に)、Sentence 2
+    Explanation: A formal sentence-initial conjunction indicating that the second sentence is the direct consequence of the first ("for that reason / therefore"). It is more objective and formal than だから and appears frequently in news reports, announcements, and essays. For the cause-and-effect sense, に is optional (そのため is slightly more concise and written than そのために); however, に is required when referring back to a stated goal with the purpose sense ("for that purpose").
+    Example1: 昨夜[さくや]から 大雨[おおあめ]が 降[ふ]っています。<b>そのため</b>、 電車[でんしゃ]が 遅[おく]れています。
+    Example1_Translation: Heavy rain has been falling since last night. For that reason, the trains are delayed.
+    Example2: この 町[まち]は 工場[こうじょう]が 増[ふ]えた。<b>そのために</b>、 人口[じんこう]も 増[ふ]えている。
+    Example2_Translation: Factories increased in this town. Because of that, the population is also growing.
+    Example3: 材料[ざいりょう]の 値段[ねだん]が 上[あ]がりました。<b>そのため</b>、 来月[らいげつ]から 商品[しょうひん]を 値上[ねあ]げします。
+    Example3_Translation: The price of materials went up. Therefore, we will raise the prices of our products starting next month.
+    Example4: 来年[らいねん]、 留学[りゅうがく]したいと 思[おも]っている。<b>そのために</b>、 今[いま]からアルバイトでお 金[かね]をためている。
+    Example4_Translation: I want to study abroad next year. For that purpose, I'm saving up money from a part-time job starting now.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: だから
+        level: N5
+        note: A casual everyday conjunction meaning "so / therefore," whereas そのため(に) is more formal and objective and fits news, reports, and business contexts.
+      - grammar: したがって
+        level: N2
+        note: A very formal written conjunction meaning "consequently / accordingly," used mainly in academic, legal, or official writing.
+    Related_Opposite:
+      - grammar: なぜなら～から
+        level: N3
+        note: States the result first and then explains the reason ("that is because ~"), reversing the cause-to-effect order of そのため(に).
+    Related_LookAlike:
+      - grammar: ～ため（に）
+        level: N4
+        note: Attaches directly to a noun or clause within a single sentence to show cause or purpose, whereas そのため(に) starts a new sentence referring back to the previous one.
+        contrast: 雨のために中止になった (It was canceled due to rain) vs. 雨が降った。そのため、中止になった (It rained. For that reason, it was canceled)
+    Notes:
+    SyllabusRef: n3/sono-tame-ni
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review
+
+  - GrammarID: "109_0009"
+    GrammarPoint: ～結果・その結果
+    Level: N3
+    Meaning: as a result of ~; as a result, ...
+    Formation: V-た / N + の + 結果（けっか） / Sentence 1。その結果、Sentence 2
+    Explanation: Reports the outcome that emerged after an action, effort, discussion, or investigation ("as a result of ~"). Within a single sentence, it attaches to the past plain form of a verb (V-た + 結果) or to a noun with の (N + の結果). Across two sentences, その結果 begins the second sentence to present the outcome objectively. Because it reports a realized result, it is not used with commands, requests, or unrealized volitional/desire expressions (such as ～たい or ～よう).
+    Example1: みんなで 話[はな]し 合[あ]った<b>結果[けっか]</b>、 旅行[りょこう]は 秋[あき]に 行[い]くことになりました。
+    Example1_Translation: As a result of discussing it together, it was decided that we will go on the trip in autumn.
+    Example2: 調査[ちょうさ]<b>の 結果[けっか]</b>、この 水[みず]は 安全[あんぜん]だとわかった。
+    Example2_Translation: As a result of the investigation, it became clear that this water is safe.
+    Example3: 毎日[まいにち]、 単語[たんご]を 覚[おぼ]えるようにしました。<b>その 結果[けっか]</b>、テストの 点数[てんすう]が 上[あ]がりました。
+    Example3_Translation: I made an effort to memorize vocabulary every day. As a result, my test score went up.
+    Example4: 無理[むり]をして 働[はたら]き 続[つづ]けた。<b>その 結果[けっか]</b>、 体[からだ]を 壊[こわ]してしまった。
+    Example4_Translation: I pushed myself too hard and kept working. As a result, I ended up ruining my health.
+    Example5: いろいろ 考[かんが]えた<b>結果[けっか]</b>、 転職[てんしょく]することに 決[き]めました。
+    Example5_Translation: As a result of thinking about it a lot, I decided to change jobs.
+    Related_Similar:
+      - grammar: そのため(に)
+        level: N3
+        note: Links a cause to its logical consequence ("therefore"), whereas ～結果・その結果 emphasizes the final outcome that came after a process, effort, or investigation.
+      - grammar: ～あげく（に）
+        level: N2
+        note: Means "in the end after ~" and almost always introduces a negative or disappointing outcome, whereas ～結果・その結果 is neutral and fits both positive and negative outcomes.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/kekka-sono-kekka
+    Tags: JLPT::N3 JLPT::N3::ch09 needs_review

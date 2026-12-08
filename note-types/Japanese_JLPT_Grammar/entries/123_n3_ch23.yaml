@@ -1,0 +1,215 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "123_0001"
+    GrammarPoint: ～がち
+    Level: N3
+    Meaning: tend to; prone to
+    Formation: V-ます-stem / N + がち
+    Explanation: Describes a tendency for something to happen frequently, usually something undesirable. It can modify a noun with な or form a predicate with だ or です.
+    Example1: 冬[ふゆ]は 家[いえ]に<b>こもりがち</b>です。
+    Example1_Translation: In winter I tend to stay indoors.
+    Example2: 忙[いそが]しいと、 朝[あさ]ごはんを<b>食[た]べ 忘[わす]れがち</b>だ。
+    Example2_Translation: When I'm busy, I tend to forget to eat breakfast.
+    Example3: 雨[あめ]の 日[ひ]は 気持[きも]ちが<b>暗[くら]くなりがち</b>です。
+    Example3_Translation: On rainy days I tend to feel gloomy.
+    Example4: 彼[かれ]は<b>病気[びょうき]がち</b>で、 学校[がっこう]をよく 休[やす]んだ。
+    Example4_Translation: He was prone to illness and often missed school.
+    Related_Similar:
+      - grammar: ～気味
+        level: N3
+        note: Describes a slight sign or tendency in a current state; ～がち emphasizes a recurring tendency.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/gachi
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0002"
+    GrammarPoint: ～気味
+    Level: N3
+    Meaning: slightly; showing signs of
+    Formation: V-ます-stem / N + 気味（ぎみ）
+    Explanation: Indicates a slight tendency or sign of a state, often an undesirable one. It commonly describes the speaker's current condition or an observable situation rather than a repeated habit.
+    Example1: 昨日[きのう]から 少[すこ]し<b>風邪気味[かぜぎみ]</b>です。
+    Example1_Translation: I've felt a little under the weather since yesterday.
+    Example2: 今週[こんしゅう]は 仕事[しごと]が 多[おお]くて、<b>疲[つか]れ 気味[ぎみ]</b>だ。
+    Example2_Translation: I've had a lot of work this week and feel a little tired.
+    Example3: バスが<b>遅[おく]れ 気味[ぎみ]</b>なので、 早[はや]めに 出[で]ましょう。
+    Example3_Translation: The buses have been running a little late, so let's leave early.
+    Example4: このごろ 妹[いもうと]は 少[すこ]し<b>寝不足気味[ねぶそくぎみ]</b>です。
+    Example4_Translation: Lately my younger sister seems a little short of sleep.
+    Related_Similar:
+      - grammar: ～がち
+        level: N3
+        note: Emphasizes a recurring tendency, whereas ～気味 describes a slight indication of a state.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/gimi
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0003"
+    GrammarPoint: ～っぽい
+    Level: N3
+    Meaning: -ish; seems like; tends to
+    Formation: N / い-adj stem / selected V-ます-stem + っぽい
+    Explanation: A casual suffix describing resemblance, a noticeable quality, or a tendency, depending on what it attaches to. It conjugates as an い-adjective and may sound critical when applied to a person.
+    Example1: このかばんは 少[すこ]し<b>子供[こども]っぽい</b>と 思[おも]う。
+    Example1_Translation: I think this bag looks a little childish.
+    Example2: この 服[ふく]は 白[しろ]というより<b>黄色[きいろ]っぽい</b>です。
+    Example2_Translation: This garment is yellowish rather than white.
+    Example3: 最近[さいきん]は<b>忘[わす]れっぽくて</b>、よく 鍵[かぎ]をなくす。
+    Example3_Translation: Lately I've been forgetful and often lose my keys.
+    Example4: このスープは 水[みず]が 多[おお]くて<b>水[みず]っぽい</b>ですね。
+    Example4_Translation: This soup has too much water and tastes watery.
+    Related_Similar:
+      - grammar: ～がち
+        level: N3
+        note: Both can express a tendency with certain verbs, but ～っぽい also describes resemblance or a quality.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ppoi
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0004"
+    GrammarPoint: ～だらけ
+    Level: N3
+    Meaning: covered in; full of
+    Formation: N + だらけ
+    Explanation: Describes something covered in or full of an undesirable substance or feature, such as mud or mistakes. It commonly modifies a noun with の or appears as a predicate.
+    Example1: 雨[あめ]の 中[なか]で 遊[あそ]んで、 靴[くつ]が<b>泥[どろ]だらけ</b>になった。
+    Example1_Translation: After playing in the rain, my shoes were covered in mud.
+    Example2: この 作文[さくぶん]は<b>間違[まちが]いだらけ</b>です。
+    Example2_Translation: This composition is full of mistakes.
+    Example3: 久[ひさ]しぶりに 出[だ]した 本[ほん]は<b>ほこりだらけ</b>だった。
+    Example3_Translation: The book I took out for the first time in ages was covered in dust.
+    Example4: 子供[こども]は<b>砂[すな]だらけ</b>の 手[て]を 洗[あら]いました。
+    Example4_Translation: The child washed their hands, which were covered in sand.
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/darake
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0005"
+    GrammarPoint: ～がたい
+    Level: N3
+    Meaning: difficult to; hard to
+    Formation: V-ます-stem + がたい
+    Explanation: Expresses that an action is difficult to carry out or accept, often for psychological or judgment-related reasons. It is formal and attaches to a limited set of verbs, such as 信じる and 忘れる.
+    Example1: 彼[かれ]の 話[はなし]は 本当[ほんとう]とは<b>信[しん]じがたい</b>。
+    Example1_Translation: It's hard to believe that his story is true.
+    Example2: この 旅行[りょこう]は 私[わたし]にとって<b>忘[わす]れがたい</b> 経験[けいけん]です。
+    Example2_Translation: This trip is an unforgettable experience for me.
+    Example3: その 提案[ていあん]は 理由[りゆう]が 不明[ふめい]で<b>受[う]け 入[い]れがたい</b>。
+    Example3_Translation: The proposal is hard to accept because the reasons for it are unclear.
+    Example4: 彼[かれ]の 気持[きも]ちは 私[わたし]には<b>理解[りかい]しがたい</b>です。
+    Example4_Translation: His feelings are difficult for me to understand.
+    Related_Similar:
+      - grammar: ～にくい
+        level: N4
+        note: Broadly describes difficulty doing something; ～がたい is more formal and often concerns acceptance or judgment.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/gatai
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0006"
+    GrammarPoint: ～ふりをする
+    Level: N3
+    Meaning: pretend to; act as if
+    Formation: V / い-adj plain + ふりをする; な-adj + な / N + の + ふりをする
+    Explanation: Describes presenting an appearance different from reality, deliberately acting as if something were true. Tense before ふり reflects the action or state being pretended, while する carries the main sentence's tense.
+    Example1: 弟[おとうと]は 母[はは]の 声[こえ]が<b>聞[き]こえないふりをした</b>。
+    Example1_Translation: My younger brother pretended not to hear our mother's voice.
+    Example2: 子供[こども]はもう<b>寝[ね]たふりをしています</b>。
+    Example2_Translation: The child is pretending to have gone to sleep already.
+    Example3: 子供[こども]は<b>眠[ねむ]いふりをした</b>。
+    Example3_Translation: The child pretended to be sleepy.
+    Example4: 彼女[かのじょ]は 心配[しんぱい]だったが、<b>平気[へいき]なふりをした</b>。
+    Example4_Translation: She was worried, but pretended to be fine.
+    Example5: 彼[かれ]は<b>病気[びょうき]のふりをした</b>。
+    Example5_Translation: He pretended to be ill.
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/furi-o-suru
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0007"
+    GrammarPoint: ～てばかりいる
+    Level: N3
+    Meaning: do nothing but; keep doing
+    Formation: V-て + ばかりいる
+    Explanation: Describes repeatedly or continually doing one action to the exclusion of others, often with criticism or frustration. It can refer to a person's habitual behavior or a prolonged situation.
+    Example1: 弟[おとうと]は 休[やす]みの 日[ひ]、ゲームを<b>してばかりいる</b>。
+    Example1_Translation: On days off, my younger brother does nothing but play games.
+    Example2: 最近[さいきん]は 仕事[しごと]で<b>座[すわ]ってばかりいます</b>。
+    Example2_Translation: Lately I do nothing but sit at work.
+    Example3: 文句[もんく]を<b>言[い]ってばかりいない</b>で、 手伝[てつだ]ってください。
+    Example3_Translation: Please stop just complaining and help out.
+    Example4: 子供[こども]のころは 外[そと]で<b>遊[あそ]んでばかりいた</b>。
+    Example4_Translation: As a child, I was always playing outside.
+    Related_Similar:
+      - grammar: ～っぱなし
+        level: N3
+        note: Can describe an uninterrupted action or a state left unchanged; ～てばかりいる emphasizes an activity dominating one's time.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/te-bakari-iru
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0008"
+    GrammarPoint: ～ばかりだ (continuing change)
+    Level: N3
+    Meaning: continue changing in one direction
+    Formation: V-dict + ばかりだ
+    Explanation: With a verb of change, describes a situation continuing in one direction, often an undesirable one. Unlike ～てばかりいる, it focuses on the course of change rather than repeated activity.
+    Example1: この 町[まち]の 人口[じんこう]は<b>減[へ]るばかりだ</b>。
+    Example1_Translation: The population of this town just keeps decreasing.
+    Example2: 最近[さいきん]、 食[た]べ 物[もの]の 値段[ねだん]は<b>上[あ]がるばかりです</b>。
+    Example2_Translation: Recently, food prices have just kept rising.
+    Example3: 雨[あめ]は<b>強[つよ]くなるばかりだ</b>。
+    Example3_Translation: The rain just keeps getting heavier.
+    Example4: 話[はな]し 合[あ]いがなく、 二人[ふたり]の 間[あいだ]の 問題[もんだい]は<b>増[ふ]えるばかりです</b>。
+    Example4_Translation: With no discussion, the problems between them just keep increasing.
+    Related_Similar:
+      - grammar: ～一方だ
+        level: N3
+        note: Also describes a continuing change in one direction, often in more formal contexts.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/bakari-da
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review
+
+  - GrammarID: "123_0009"
+    GrammarPoint: ～一方だ
+    Level: N3
+    Meaning: continue to change in one direction
+    Formation: V-dict + 一方だ
+    Explanation: Describes a continuing trend in one direction, often a worsening or otherwise unwelcome change. It is common in written or formal descriptions and attaches to verbs of change.
+    Example1: この 村[むら]では 若[わか]い 人[ひと]が<b>減[へ]る 一方[いっぽう]だ</b>。
+    Example1_Translation: The number of young people in this village continues to decline.
+    Example2: この 店[みせ]の 客[きゃく]は<b>増[ふ]える 一方[いっぽう]です</b>。
+    Example2_Translation: The number of customers at this shop continues to grow.
+    Example3: 川[かわ]の 水[みず]は 雨[あめ]で<b>増[ふ]える 一方[いっぽう]だ</b>。
+    Example3_Translation: The river water continues to rise because of the rain.
+    Example4: 新[あたら]しい 道[みち]ができてから、 車[くるま]の 数[かず]は<b>増[ふ]える 一方[いっぽう]です</b>。
+    Example4_Translation: Since the new road was built, the number of cars has continued to increase.
+    Related_Similar:
+      - grammar: ～ばかりだ
+        level: N3
+        note: Also describes continued change in one direction, often with concern about the trend.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ippou-da
+    Tags: JLPT::N3 JLPT::N3::ch23 needs_review

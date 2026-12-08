@@ -1,0 +1,184 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "111_0001"
+    GrammarPoint: ～ては・～では (condition)
+    Level: N3
+    Meaning: if ~ (then an undesirable result follows); under such a condition ~
+    Formation: "V-て + は / V-なくて + は / い-adj (～い → ～くて) + は / な-adj (stem) + では / N + では"
+    Explanation: Expresses a condition under which a negative, problematic, or undesirable consequence inevitably follows ("if ~, then [bad outcome]"). The main clause typically states an unwanted result, difficulty, inability, or negative evaluation rather than a neutral wish or positive command. Verbs with voiced て-forms take では (such as 遊んでは or 飲んでは), and nouns and な-adjectives also take では. In casual speech, ～ては and ～では often contract to ～ちゃ and ～じゃ.
+    Example1: 毎日[まいにち]こんなに 遅[おそ]くまで<b>働[はたら]いては</b>、 体[からだ]を 壊[こわ]してしまいますよ。
+    Example1_Translation: If you work this late every day, you will ruin your health.
+    Example2: 試験[しけん]の 前[まえ]に 毎日[まいにち]<b>遊[あそ]んでは</b>、 合格[ごうかく]できないよ。
+    Example2_Translation: If you play around every day before the exam, you won't be able to pass.
+    Example3: 部屋[へや]がこんなに<b>暗[くら]くては</b>、 本[ほん]が 読[よ]めません。
+    Example3_Translation: If the room is this dark, I cannot read a book.
+    Example4: この 値段[ねだん]<b>では</b>、だれも 買[か]わないと 思[おも]う。
+    Example4_Translation: If it's this price, I don't think anyone will buy it.
+    Example5: こんなに<b>不便[ふべん]では</b>、 毎日[まいにち] 通[かよ]うのが 大変[たいへん]です。
+    Example5_Translation: If it is this inconvenient, commuting every day is hard.
+    Related_Similar:
+      - grammar: ～たら
+        level: N4
+        note: Expresses a general conditional ("if/when ~") that works with positive, neutral, or negative outcomes, whereas ～ては・～では focuses specifically on an undesirable consequence.
+      - grammar: ～と
+        level: N4
+        note: Describes an automatic or natural result, whereas ～ては・～では highlights the speaker's negative judgment about what would happen under that condition.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てはいけない
+        level: N5
+        note: Explicitly states a rule or prohibition ("must not ~"), whereas conditional ～ては・～では presents a condition followed by a specific negative consequence.
+        contrast: ここで写真を撮ってはいけない (You must not take photos here) vs. こんなに暗くては写真が撮れない (If it is this dark, you cannot take photos)
+      - grammar: ～ては～
+        level: N2
+        note: Repeats an action or alternates between two actions ("do A and then B repeatedly"), rather than stating a condition that leads to a negative outcome.
+        contrast: 食べては寝る (eat and sleep repeatedly) vs. こんなに食べては太ってしまう (if you eat this much, you will gain weight)
+    Notes:
+    SyllabusRef: n3/tewa-dewa-condition
+    Tags: JLPT::N3 JLPT::N3::ch11 needs_review
+
+  - GrammarID: "111_0002"
+    GrammarPoint: ～くらいなら・～ぐらいなら
+    Level: N3
+    Meaning: rather than ~; if it means having to ~, I would sooner ...
+    Formation: V-dict + くらいなら / ぐらいなら
+    Explanation: Expresses that the first option is so undesirable or unpleasant that the speaker would rather choose an extreme or otherwise unappealing alternative instead ("rather than do A, I'd rather do B"). The second clause frequently uses expressions of preference or lesser evil such as ～ほうがいい, ～ほうがましだ, or ～たい. くらいなら and ぐらいなら carry the same meaning, with ぐらいなら sounding slightly softer and more conversational.
+    Example1: 一時間[いちじかん]も 並[なら]んで 待[ま]つ<b>くらいなら</b>、ほかの 店[みせ]に 行[い]ったほうがいいです。
+    Example1_Translation: Rather than standing in line and waiting for an hour, it is better to go to another shop.
+    Example2: あんなに 高[たか]い 傘[かさ]を 買[か]う<b>ぐらいなら</b>、 雨[あめ]に 濡[ぬ]れて 帰[かえ]るよ。
+    Example2_Translation: Rather than buying such an expensive umbrella, I'll just go home in the rain and get wet.
+    Example3: 一日中[いちにちじゅう] 家[いえ]で 寝[ね]ている<b>くらいなら</b>、 公園[こうえん]を 散歩[さんぽ]したいです。
+    Example3_Translation: Rather than sleeping at home all day, I want to take a walk in the park.
+    Example4: 彼[かれ]に 助[たす]けてもらう<b>ぐらいなら</b>、 自分[じぶん]で 全部[ぜんぶ]やる。
+    Example4_Translation: Rather than having him help me, I would do everything myself.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～より～ほうがいい
+        level: N5
+        note: Compares two options neutrally ("B is better than A"), whereas ～くらいなら・～ぐらいなら strongly rejects option A as unacceptable or unpleasant.
+      - grammar: ～ほうがましだ
+        level: N1
+        note: Expresses that an option is the lesser of two evils and frequently pairs with ～くらいなら・～ぐらいなら in the second clause.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～くらい・～ぐらい
+        level: N5
+        note: Indicates an approximate amount, duration, or degree ("about ~", "to the extent of ~") without expressing a "rather than" rejection.
+        contrast: 一時間ぐらい待つ (wait for about an hour) vs. 一時間も待つくらいなら帰る (rather than wait a whole hour, I'll go home)
+      - grammar: ～なら
+        level: N4
+        note: Sets up a neutral topic-based condition ("if it's ~ / if you're going to ~") without the strong rejection of option A expressed by ～くらいなら.
+        contrast: 散歩するなら公園がいい (if you're going for a walk, the park is good) vs. 家で寝ているくらいなら散歩したい (rather than sleeping at home, I'd rather take a walk)
+    Notes:
+    SyllabusRef: n3/kurai-nara-gurai-nara
+    Tags: JLPT::N3 JLPT::N3::ch11 needs_review
+
+  - GrammarID: "111_0003"
+    GrammarPoint: ～ば～のに
+    Level: N3
+    Meaning: if only ~ (then ...); I wish ~ (counterfactual regret)
+    Formation: "V-ば / V-なければ / い-adj (～い → ～ければ) / な-adj (stem) + なら / N + なら ... のに"
+    Explanation: Expresses counterfactual regret, disappointment, or a wish that a situation were different from reality ("if only A had happened / were true, B would follow, but it did not"). The first clause sets up the unrealized condition with ～ば (or ～なら for nouns and な-adjectives), and the second clause ends with のに to convey regret or mild frustration. It commonly appears with よかったのに ("I wish I had ~") as well as counterfactual results.
+    Example1: もっと 早[はや]く 家[いえ]を<b>出[で]れば</b>、 電車[でんしゃ]に 間[ま]に 合[あ]った<b>のに</b>。
+    Example1_Translation: If only I had left the house earlier, I would have made the train.
+    Example2: せっかく 京都[きょうと]に 行[い]ったんだから、もっと 写真[しゃしん]を<b>撮[と]れば</b>よかった<b>のに</b>。
+    Example2_Translation: Since you went all the way to Kyoto, you should have taken more photos.
+    Example3: 雨[あめ]が<b>降[ふ]らなければ</b>、 今日[きょう]は 公園[こうえん]でピクニックができた<b>のに</b>、 残念[ざんねん]ですね。
+    Example3_Translation: If it had not rained, we could have had a picnic in the park today — what a shame.
+    Example4: もう 少[すこ]し 駅[えき]から<b>近[ちか]ければ</b>、このアパートに 住[す]みたい<b>のに</b>。
+    Example4_Translation: If only it were a little closer to the station, I would want to live in this apartment.
+    Example5: 明日[あした]が 休[やす]み<b>なら</b>、みんなで 海[うみ]へ 行[い]ける<b>のに</b>、 仕事[しごと]があって 行[い]けません。
+    Example5_Translation: If tomorrow were a day off, we could all go to the beach, but I have work so I cannot go.
+    Related_Similar:
+      - grammar: ～たら～のに
+        level: N3
+        note: Expresses the same counterfactual regret ("if only ~"), with ～たら often preferred in casual conversation and for specific one-time past events.
+      - grammar: ～ばよかった
+        level: N4
+        note: Expresses regret over a past action or inaction ("I should have ~"), and frequently combines with のに as ～ばよかったのに to heighten the sense of regret.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のに
+        level: N4
+        note: Connects two factual clauses to express an unexpected contrast ("even though A, B"), whereas ～ば～のに describes an unrealized counterfactual wish ("if only A, B").
+        contrast: 早く出たのに遅れた (Even though I left early, I was late) vs. 早く出れば間に合ったのに (If only I had left early, I would have made it)
+      - grammar: ～ば
+        level: N4
+        note: Forms a general hypothetical conditional ("if A, then B") without the counterfactual regret or disappointment added by のに.
+        contrast: 駅に近ければ便利です (If it is close to the station, it is convenient) vs. 駅に近ければ住みたいのに (If only it were close to the station, I would want to live there)
+    Notes:
+    SyllabusRef: n3/ba-noni
+    Tags: JLPT::N3 JLPT::N3::ch11 needs_review
+
+  - GrammarID: "111_0004"
+    GrammarPoint: ～てもしょうがない・～てもしかたがない
+    Level: N3
+    Meaning: there is no point in ~; it is useless to ~; even if ~, it will not help
+    Formation: "V-て / い-adj (～い → ～くて) + もしょうがない・もしかたがない / な-adj (stem) / N + でもしょうがない・でもしかたがない"
+    Explanation: Expresses that doing an action or being in a state is futile because it will not change the outcome ("there is no use ~", "it won't help even if ~"). Speakers often use it to convey resignation or to encourage themselves or others to stop worrying and move forward. ～てもしょうがない is more colloquial and conversational, whereas ～てもしかたがない (also written ～ても仕方（しかた）がない) sounds slightly more neutral or formal. Voiced て-forms take でも (such as 急いでも or 悩んでも).
+    Example1: 終[お]わったことをいつまでも<b>後悔[こうかい]してもしょうがない</b>よ。
+    Example1_Translation: There is no point regretting what is already over.
+    Example2: 今[いま]から<b>急[いそ]いでもしかたがありません</b>。 次[つぎ]の 電車[でんしゃ]を 待[ま]ちましょう。
+    Example2_Translation: There is no use hurrying now. Let's wait for the next train.
+    Example3: どれだけ<b>待[ま]ってもしかたがない</b>から、 先[さき]に 帰[かえ]ろう。
+    Example3_Translation: There is no point waiting no matter how long, so let's head home first.
+    Example4: だれにも 相談[そうだん]しないで、 一人[ひとり]で<b>悩[なや]んでもしょうがありません</b>よ。
+    Example4_Translation: There is no point worrying alone without consulting anyone.
+    Example5: 使[つか]いにくいなら、いくら<b>安[やす]くてもしかたがない</b>です。
+    Example5_Translation: If it is hard to use, it does not help no matter how cheap it is.
+    Related_Similar:
+      - grammar: ～てもむだだ
+        level: N3
+        note: Explicitly states that an action is a waste (無駄), whereas ～てもしょうがない・～てもしかたがない emphasizes resignation or helplessness that nothing will change.
+      - grammar: ～たところで
+        level: N2
+        note: Means "even if you do ~, no good result will follow", and is more formal and written than ～てもしょうがない・～てもしかたがない.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てしょうがない・～てしかたがない
+        level: N3
+        note: Omits も and expresses an uncontrollable, intense feeling or physical sensation ("unbearably ~"), rather than the futility of an action.
+        contrast: 泣いてもしょうがない (There is no point crying) vs. 悲しくてしょうがない (I am unbearably sad)
+      - grammar: ～てもいい
+        level: N5
+        note: Uses ～ても to grant permission ("it is okay even if ~"), whereas ～てもしょうがない states that doing the action is pointless.
+        contrast: 待ってもいい (It is fine to wait) vs. 待ってもしょうがない (There is no point waiting)
+    Notes:
+    SyllabusRef: n3/temo-shouganai-temo-shikatanai
+    Tags: JLPT::N3 JLPT::N3::ch11 needs_review
+
+  - GrammarID: "111_0005"
+    GrammarPoint: ～てしょうがない・～てしかたがない
+    Level: N3
+    Meaning: unbearably ~; so ~ that one cannot help it; extremely ~
+    Formation: "い-adj (～い → ～くて) + しょうがない・しかたがない / な-adj (stem) + で + しょうがない・しかたがない / V-て + しょうがない・しかたがない"
+    Explanation: Expresses that a feeling, desire, or physical sensation is so intense that the speaker cannot control or endure it ("unbearably ~", "cannot help feeling ~"). It attaches only to adjectives and non-volitional verbs describing emotions, desires (～たい), or bodily sensations (such as 眠い, 心配だ, 気になる), and normally expresses the speaker's own internal state rather than a third person's. ～てしょうがない is more conversational, while ～てしかたがない (also written ～て仕方（しかた）がない) sounds slightly more formal.
+    Example1: 昨日[きのう]の 夜[よる]はよく 寝[ね]られなかったので、 今日[きょう]は<b>眠[ねむ]くてしょうがない</b>。
+    Example1_Translation: I could not sleep well last night, so I am unbearably sleepy today.
+    Example2: 一人[ひとり]で 住[す]んでいる 祖母[そぼ]のことが<b>心配[しんぱい]でしかたがありません</b>。
+    Example2_Translation: I am unbearably worried about my grandmother, who lives alone.
+    Example3: 日本[にほん]に 来[き]てからもう 半年[はんとし]たったので、 家族[かぞく]に<b>会[あ]いたくてしょうがない</b>です。
+    Example3_Translation: It has already been half a year since I came to Japan, so I desperately want to see my family.
+    Example4: 試験[しけん]の 結果[けっか]が<b>気[き]になってしかたがない</b>。
+    Example4_Translation: I cannot stop wondering about the exam results.
+    Example5: 夏[なつ]は 部屋[へや]が<b>暑[あつ]くてしかたがありません</b>。
+    Example5_Translation: In the summer, my room is unbearably hot.
+    Related_Similar:
+      - grammar: ～てたまらない
+        level: N2
+        note: Also expresses an unbearable feeling or sensation, with ～てたまらない carrying an even stronger nuance of being unable to endure or hold back the feeling.
+      - grammar: ～てならない
+        level: N2
+        note: Expresses a strong spontaneous feeling that wells up naturally ("cannot help feeling ~"), and is more formal and written than ～てしょうがない・～てしかたがない.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てもしょうがない・～てもしかたがない
+        level: N3
+        note: Includes も to express that an action is useless or pointless ("there is no use doing ~"), rather than expressing an intense uncontrollable feeling.
+        contrast: 悩んでもしょうがない (There is no point worrying) vs. 心配でしょうがない (I am unbearably worried)
+    Notes:
+    SyllabusRef: n3/te-shouganai-te-shikatanai
+    Tags: JLPT::N3 JLPT::N3::ch11 needs_review

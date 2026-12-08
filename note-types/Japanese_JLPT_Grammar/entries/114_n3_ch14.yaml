@@ -1,0 +1,140 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "114_0001"
+    GrammarPoint: ～ような気がする
+    Level: N3
+    Meaning: to feel as though ~; to have a feeling or hunch that ~
+    Formation: V-plain / い-adj / な-adj + な / N + の + ような気がする
+    Explanation: Expresses a vague intuition, hunch, or subjective impression that something is true or might happen, without definite proof. Literally meaning "to have a feeling like ~", it softens assertions and is commonly used for uncertain memories, sensory impressions, or instincts. It frequently appears in the past tense (～ような気がした) or polite form (～ような気がします).
+    Example1: どこかでこの 人[ひと]に 会[あ]った<b>ような 気[き]がします</b>。
+    Example1_Translation: I have a feeling that I have met this person somewhere before.
+    Example2: 今日[きょう]は 昨日[きのう]より 少[すこ]し 涼[すず]しい<b>ような 気[き]がする</b>。
+    Example2_Translation: I feel like today is a little cooler than yesterday.
+    Example3: このまま 練習[れんしゅう]を 続[つづ]ければ、きっとうまくいく<b>ような 気[き]がします</b>。
+    Example3_Translation: I have a feeling that if I keep practicing like this, things will surely go well.
+    Example4: さっきだれかが 私[わたし]の 名前[なまえ]を 呼[よ]んだ<b>ような 気[き]がした</b>。
+    Example4_Translation: A moment ago, I had a feeling that someone called my name.
+    Example5: 試験[しけん]に 合格[ごうかく]したのに、まだ 夢[ゆめ]<b>のような 気[き]がします</b>。
+    Example5_Translation: Even though I passed the exam, I still feel as though it's a dream.
+    Related_Similar:
+      - grammar: ～気がする
+        level: N3
+        note: Expresses a hunch or feeling directly without ような; ～ような気がする sounds slightly more tentative and indirect.
+      - grammar: ～ようだ
+        level: N4
+        note: Expresses an inference or resemblance based on sensory evidence, whereas ～ような気がする highlights a purely personal hunch or vague intuition.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～気になる
+        level: N3
+        note: Means "to come to feel like doing ~" or (with が) "to be worried/curious about ~", rather than having a vague hunch that something is the case.
+        contrast: 雨が降るような気がする (have a feeling it will rain) vs. テストの結果が気になる (be worried/curious about the test results)
+    Notes:
+    SyllabusRef: n3/you-na-ki-ga-suru
+    Tags: JLPT::N3 JLPT::N3::ch14 needs_review
+
+  - GrammarID: "114_0002"
+    GrammarPoint: ～かのようだ・まるで～ようだ
+    Level: N3
+    Meaning: as if ~; just like ~ (figurative or counterfactual resemblance)
+    Formation: "V-plain / い-adj / な-adj (stem or + である) / N (+ である) + かのようだ (・かのような + N / ・かのように + V); まるで + V-plain / い-adj / な-adj + な / N + の + ようだ (・ような + N / ・ように + V)"
+    Explanation: Makes vivid comparisons saying something looks, sounds, or behaves "as if" it were something else, while knowing it is not actually true. まるで～ようだ is common in everyday speech and pairs the adverb まるで ("just like") with ～ようだ (～ような before nouns, ～ように before verbs). ～かのようだ (～かのような, ～かのように) sounds slightly more formal or literary and emphasizes a striking counterfactual impression; まるで can also combine with ～かのようだ for extra emphasis.
+    Example1: 今日[きょう]はとても 暖[あたた]かくて、<b>まるで</b> 春[はる]<b>のようです</b>。
+    Example1_Translation: Today is so warm that it feels just like spring.
+    Example2: 彼女[かのじょ]は<b>まるで</b>プロ<b>のように</b>ピアノを 弾[ひ]く。
+    Example2_Translation: She plays the piano just like a professional.
+    Example3: あの 犬[いぬ]は、 人間[にんげん]の 言葉[ことば]がわかる<b>かのようです</b>。
+    Example3_Translation: It is as if that dog understands human language.
+    Example4: 彼[かれ]は 何[なに]もなかった<b>かのように</b>、いつもどおり 笑[わら]っていた。
+    Example4_Translation: He was smiling as usual, as if nothing had happened.
+    Example5: 雪[ゆき]が 降[ふ]って、<b>まるで</b> 絵本[えほん]の 世界[せかい]に 入[はい]った<b>かのような</b> 景色[けしき]だった。
+    Example5_Translation: It snowed, and the scenery looked just as if we had stepped into the world of a picture book.
+    Related_Similar:
+      - grammar: ～みたいだ
+        level: N4
+        note: Casual equivalent of ～ようだ that also pairs with まるで (e.g., まるで夢みたいだ) for figurative comparisons in everyday conversation.
+      - grammar: ～ようだ
+        level: N4
+        note: The base pattern for resemblance or inference; adding まるで or using かのようだ explicitly marks a counterfactual simile ("as if").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ような気がする
+        level: N3
+        note: Expresses a vague personal hunch or impression rather than a vivid counterfactual comparison.
+        contrast: まるで夢のようだ (it is just like a dream) vs. 夢のような気がする (I have a feeling it's a dream)
+    Notes:
+    SyllabusRef: n3/ka-no-you-da-marude-you-da
+    Tags: JLPT::N3 JLPT::N3::ch14 needs_review
+
+  - GrammarID: "114_0003"
+    GrammarPoint: ～ことに
+    Level: N3
+    Meaning: to one's (surprise, joy, regret, etc.); what is (surprising, fortunate, etc.) is that ~
+    Formation: "V-た (emotion verb; also 驚く) / い-adj / な-adj + な + ことに"
+    Explanation: Placed at the start of a clause after an evaluative or emotional adjective or emotion verb (usually past-tense such as 驚いた or 困った, though 驚く also commonly appears in non-past 驚くことに; adjectives include うれしい, 残念な, 不思議な) to state the speaker's reaction to the fact that follows ("to my surprise, ...", "unfortunately, ..."). It functions as an introductory adverbial phrase framing the main clause and is common in both spoken and written Japanese.
+    Example1: 驚[おどろ]いた<b>ことに</b>、 彼[かれ]は 半年[はんとし]で 日本語[にほんご]が 話[はな]せるようになった。
+    Example1_Translation: To my surprise, he became able to speak Japanese in half a year.
+    Example2: 残念[ざんねん]<b>なことに</b>、 明日[あした]の 試合[しあい]は 雨[あめ]で 中止[ちゅうし]になりました。
+    Example2_Translation: Unfortunately, tomorrow's match was canceled because of the rain.
+    Example3: うれしい<b>ことに</b>、 欲[ほ]しかった 本[ほん]が 図書館[としょかん]に 置[お]いてありました。
+    Example3_Translation: Happily, the book I had been wanting was available at the library.
+    Example4: 困[こま]った<b>ことに</b>、 大切[たいせつ]な 会議[かいぎ]の 前[まえ]にパソコンが 動[うご]かなくなった。
+    Example4_Translation: To my dismay, my computer stopped working right before an important meeting.
+    Example5: 不思議[ふしぎ]<b>なことに</b>、 何度[なんど] 探[さが]しても 見[み]つからなかった 鍵[かぎ]が 机[つくえ]の 上[うえ]にあった。
+    Example5_Translation: Strangely, the key that I couldn't find no matter how many times I looked was right on top of the desk.
+    Related_Similar:
+      - grammar: ～ことには
+        level: N2
+        note: A more emphatic or formal variant of ～ことに (e.g., 驚いたことには), highlighting the speaker's emotional reaction with topic particle は.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ことにする
+        level: N4
+        note: Expresses a personal decision to perform an action (V-dict / V-ない + ことにする), rather than framing a clause with an emotional reaction.
+        contrast: 残念なことに、旅行が中止になった (unfortunately, the trip was canceled) vs. 旅行に行くことにした (decided to go on the trip)
+      - grammar: ～ことになる
+        level: N4
+        note: Expresses that something has been decided by external rules or circumstances (V-dict / V-ない + ことになる), not an introductory emotional comment.
+        contrast: うれしいことに、休みが長くなった (happily, the vacation got longer) vs. 来月から東京で働くことになった (it was decided that I will work in Tokyo from next month)
+    Notes:
+    SyllabusRef: n3/koto-ni
+    Tags: JLPT::N3 JLPT::N3::ch14 needs_review
+
+  - GrammarID: "114_0004"
+    GrammarPoint: ～ことか
+    Level: N3
+    Meaning: how ~!; what a ~! (strong exclamation of emotion, degree, or quantity)
+    Formation: Question word (どんなに / どれほど / 何度 etc.) + V-plain / い-adj / な-adj + な + ことか
+    Explanation: Expresses strong emotion, surprise, gratitude, or amazement at the extent or frequency of something, almost always paired with an interrogative word such as どんなに ("how"), どれほど ("to what extent"), いくつ ("how many"), or 何度 ("how many times"). Although it ends with か, it is a rhetorical exclamation rather than a real question, and tends to sound emphatic or slightly literary.
+    Example1: 合格[ごうかく]の 知[し]らせを 聞[き]いたとき、どんなにうれしかった<b>ことか</b>。
+    Example1_Translation: How happy I was when I heard the news that I had passed!
+    Example2: あの 言葉[ことば]に、これまでどれほど 助[たす]けられた<b>ことか</b>。
+    Example2_Translation: How much those words have helped me up until now!
+    Example3: 家族[かぞく]が 毎日[まいにち] 元気[げんき]でいてくれるのは、どんなに 幸[しあわ]せ<b>なことか</b>。
+    Example3_Translation: How fortunate it is that my family stays healthy every day!
+    Example4: この 仕事[しごと]が 終[お]わるまで、 何度[なんど]あきらめようと 思[おも]った<b>ことか</b>。
+    Example4_Translation: How many times I thought about giving up before this job was finished!
+    Example5: あなたのことを 両親[りょうしん]がどれほど 心配[しんぱい]している<b>ことか</b>。
+    Example5_Translation: How worried your parents are about you!
+    Related_Similar:
+      - grammar: ～ことだろう
+        level: N2
+        note: Also pairs with question words like どんなに or どれほど to express strong emotion, adding a softer, reflective or empathetic nuance ("how ~ it must be").
+      - grammar: ～ものだ
+        level: N3
+        note: Can also express deep emotion or exclamation (e.g., 時間がたつのは早いものだ), though it does not pair with question words like どんなに or どれほど.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ことだ
+        level: N3
+        note: Gives advice or states what is important ("you should ~"), rather than exclaiming about degree with a question word.
+        contrast: どんなにうれしいことか (how happy I am!) vs. 毎日練習することだ (the thing to do is practice every day)
+      - grammar: ～ことに
+        level: N3
+        note: Introduces a clause with the speaker's emotional evaluation ("to my surprise, ...") rather than ending a sentence in exclamation.
+        contrast: 驚いたことに、彼は合格した (to my surprise, he passed) vs. どれほど驚いたことか (how surprised I was!)
+    Notes:
+    SyllabusRef: n3/koto-ka
+    Tags: JLPT::N3 JLPT::N3::ch14 needs_review

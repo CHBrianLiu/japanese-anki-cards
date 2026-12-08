@@ -1,0 +1,168 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "118_0001"
+    GrammarPoint: ～は別として
+    Level: N3
+    Meaning: aside from ~; setting ~ aside; leaving ~ out of consideration
+    Formation: N + は別（べつ）として / Plain clause + か（どうか）は別（べつ）として
+    Explanation: Sets aside one factor, condition, or question as a separate matter in order to focus on or evaluate another point in the main clause. It commonly attaches to a noun (such as price, design, or result) or to an embedded question ending in か / かどうか ("whether ~"). The main clause then states a judgment, fact, or intention that holds regardless of the set-aside factor.
+    Example1: 値段[ねだん]<b>は 別[べつ]として</b>、このレストランの 料理[りょうり]はとてもおいしいです。
+    Example1_Translation: Aside from the price, the food at this restaurant is very delicious.
+    Example2: 結果[けっか]<b>は 別[べつ]として</b>、 最後[さいご]まであきらめなかったことが 大切[たいせつ]だ。
+    Example2_Translation: Setting the result aside, what matters is that you didn't give up until the end.
+    Example3: 合格[ごうかく]できるかどうか<b>は 別[べつ]として</b>、 試験[しけん]を 受[う]けてみるつもりです。
+    Example3_Translation: Setting aside whether I can pass or not, I intend to try taking the exam.
+    Example4: デザイン<b>は 別[べつ]として</b>、このコートは 軽[かる]くて 暖[あたた]かい。
+    Example4_Translation: Aside from the design, this coat is light and warm.
+    Example5: 本当[ほんとう]に 役[やく]に 立[た]つか<b>は 別[べつ]として</b>、 新[あたら]しい 言葉[ことば]を 覚[おぼ]えるのは 楽[たの]しいです。
+    Example5_Translation: Setting aside whether it will really be useful, memorizing new words is fun.
+    Related_Similar:
+      - grammar: ～はともかく
+        level: N2
+        note: Also sets one point aside to focus on another, often implying that the set-aside point is secondary or less urgent.
+      - grammar: ～はさておき
+        level: N1
+        note: A more formal or literary expression for leaving one topic aside for the moment before turning to the main subject.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～として
+        level: N3
+        note: Marks a role, capacity, or standpoint ("as ~") rather than setting a factor aside with 別（べつ）.
+        contrast: 値段は別として便利だ (setting price aside, it is convenient) vs. 仕事として教える (teach as a job)
+    Notes:
+    SyllabusRef: n3/wa-betsu-to-shite
+    Tags: JLPT::N3 JLPT::N3::ch18 needs_review
+
+  - GrammarID: "118_0002"
+    GrammarPoint: ところが
+    Level: N3
+    Meaning: however; even so; contrary to expectation
+    Formation: Sentence 1。ところが、Sentence 2
+    Explanation: A sentence-initial conjunction that introduces a surprising or unexpected outcome contradicting what was anticipated from the first sentence. It is typically used when recounting past events or newly discovered facts where reality turned out differently from expectation. Unlike しかし or でも, ところが specifically highlights an unexpected twist and is not normally used for requests, commands, or simple contrasts of general traits.
+    Example1: 今日[きょう]は 晴[は]れると 思[おも]っていました。<b>ところが</b>、 午後[ごご]から 急[きゅう]に 雨[あめ]が 降[ふ]り 出[だ]しました。
+    Example1_Translation: I thought it would be sunny today. However, it suddenly started raining in the afternoon.
+    Example2: 簡単[かんたん]な 仕事[しごと]だと 聞[き]いていた。<b>ところが</b>、 実際[じっさい]にやってみるととても 大変[たいへん]だった。
+    Example2_Translation: I had heard it was an easy job. However, when I actually tried doing it, it was very tough.
+    Example3: 駅[えき]まで 急[いそ]いで 走[はし]りました。<b>ところが</b>、 電車[でんしゃ]はもう 出発[しゅっぱつ]した 後[あと]でした。
+    Example3_Translation: I ran to the station in a hurry. However, the train had already departed.
+    Example4: 彼[かれ]は 日本語[にほんご]が 全然[ぜんぜん] 話[はな]せないと 思[おも]っていた。<b>ところが</b>、 会[あ]ってみるととても 上手[じょうず]だった。
+    Example4_Translation: I thought he couldn't speak Japanese at all. However, when I met him, he was very good at it.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: しかし・でも
+        level: N5
+        note: General contrastive conjunctions ("but / however") that cover any contrast or opinion, whereas ところが specifically emphasizes an unexpected result.
+      - grammar: それなのに
+        level: N3
+        note: Expresses a surprising or frustrating contradiction ("and yet / despite that"), often carrying a stronger emotional nuance of disappointment or complaint.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ところで
+        level: N3
+        note: Shifts the conversation to a new topic ("by the way") rather than introducing an unexpected contradiction.
+        contrast: 晴れると思った。ところが、雨が降った (I thought it would be sunny; however, it rained) vs. ところで、明日は暇？ (By the way, are you free tomorrow?)
+      - grammar: ～ところだ
+        level: N3
+        note: Attaches to a verb to indicate the timing of an action (about to / in the middle of / just finished), rather than functioning as a contrastive conjunction.
+        contrast: 今出かけるところだ (I am just about to leave) vs. 急いで出かけた。ところが、遅刻した (I left in a hurry; however, I was late)
+    Notes:
+    SyllabusRef: n3/tokoroga
+    Tags: JLPT::N3 JLPT::N3::ch18 needs_review
+
+  - GrammarID: "118_0003"
+    GrammarPoint: ところで
+    Level: N3
+    Meaning: by the way; changing the subject
+    Formation: Sentence 1。ところで、Sentence 2
+    Explanation: A sentence-initial conjunction used to shift the conversation or message to a new, unrelated (or only loosely connected) topic. It appears frequently in everyday speech as well as letters and emails when the speaker wants to bring up a separate question, reminder, or subject. It signals a clean topic change rather than a logical continuation of the preceding statement.
+    Example1: 今日[きょう]の 会議[かいぎ]は 早[はや]く 終[お]わりましたね。<b>ところで</b>、 来週[らいしゅう]の 出張[しゅっちょう]の 準備[じゅんび]はできましたか。
+    Example1_Translation: Today's meeting finished early, didn't it. By the way, are you ready for next week's business trip?
+    Example2: このケーキ、 本当[ほんとう]においしいね。<b>ところで</b>、 今度[こんど]の 日曜日[にちようび]は 暇[ひま]？
+    Example2_Translation: This cake is really delicious, isn't it. By the way, are you free this coming Sunday?
+    Example3: 昨日[きのう]は 楽[たの]しい 時間[じかん]をありがとうございました。<b>ところで</b>、 忘[わす]れ 物[もの]をしませんでしたか。
+    Example3_Translation: Thank you for the wonderful time yesterday. By the way, didn't you leave something behind?
+    Example4: やっと 試験[しけん]が 終[お]わったよ。<b>ところで</b>、 夏休[なつやす]みはどこかへ 行[い]くの？
+    Example4_Translation: The exams are finally over. By the way, are you going anywhere for summer vacation?
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: さて
+        level: N3
+        note: Marks a transition to the next stage or main agenda ("well now / now then"), whereas ところで pivots away to a separate subject.
+      - grammar: それはそうと
+        level: N2
+        note: Also shifts the topic in conversation ("be that as it may / anyway"), often moving on briskly after acknowledging the previous topic.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ところが
+        level: N3
+        note: Introduces an unexpected outcome that contradicts what came before ("however"), rather than changing the subject.
+        contrast: ところで、最近どう？ (By the way, how have you been lately?) vs. 電話した。ところが、誰も出なかった (I called; however, nobody answered)
+      - grammar: ～たところで
+        level: N2
+        note: Attaches to the past tense of a verb to mean "even if ~ (it will be pointless)", unlike the standalone conjunction ところで.
+        contrast: 今さら謝ったところで遅い (Even if you apologize now, it's too late) vs. ところで、明日の予定は？ (By the way, what are your plans for tomorrow?)
+    Notes:
+    SyllabusRef: n3/tokorode
+    Tags: JLPT::N3 JLPT::N3::ch18 needs_review
+
+  - GrammarID: "118_0004"
+    GrammarPoint: つまり・すなわち
+    Level: N3
+    Meaning: in other words; that is to say; in short; namely
+    Formation: Sentence 1。つまり／すなわち、Sentence 2 / A、つまり／すなわち B
+    Explanation: Both conjunctions restate, clarify, or summarize what was just said in simpler or more concrete terms ("in other words / that is to say"). つまり is widely used in both conversation and writing to sum up a point or state the practical conclusion of a previous statement. すなわち is more formal and literary—common in essays, definitions, and formal explanations—and strictly equates two expressions ("namely / i.e.").
+    Example1: 彼[かれ]は 私[わたし]の 母[はは]の 弟[おとうと]です。<b>つまり</b>、 私[わたし]のおじです。
+    Example1_Translation: He is my mother's younger brother. In other words, he is my uncle.
+    Example2: 申[もう]し 込[こ]みの 締[し]め 切[き]りは 昨日[きのう]だった。<b>つまり</b>、もう 参加[さんか]できないということだ。
+    Example2_Translation: The application deadline was yesterday. In short, it means we can't participate anymore.
+    Example3: この 店[みせ]は 毎日[まいにち]、<b>つまり</b> 月曜日[げつようび]から 日曜日[にちようび]まで 開[あ]いています。
+    Example3_Translation: This shop is open every day—in other words, from Monday to Sunday.
+    Example4: 日本[にほん]の 首都[しゅと]、<b>すなわち</b> 東京[とうきょう]には、 世界中[せかいじゅう]から 多[おお]くの 人[ひと]が 集[あつ]まります。
+    Example4_Translation: Many people gather from all over the world in Japan's capital, namely Tokyo.
+    Example5: 参加[さんか]には 規則[きそく]を 守[まも]る 必要[ひつよう]がある。<b>すなわち</b>、 守[まも]らない 人[ひと]は 参加[さんか]できない。
+    Example5_Translation: Participants must follow the rules. In other words, people who don't follow them cannot participate.
+    Related_Similar:
+      - grammar: 言い換えると
+        level: N3
+        note: Literally "to put it another way"; explicitly introduces a paraphrase, similar to つまり but slightly more deliberate.
+      - grammar: 要するに
+        level: N2
+        note: Means "in short / the point is", specifically distilling a longer explanation into its core takeaway rather than equating two terms like すなわち.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/tsumari-sunawachi
+    Tags: JLPT::N3 JLPT::N3::ch18 needs_review
+
+  - GrammarID: "118_0005"
+    GrammarPoint: むしろ
+    Level: N3
+    Meaning: rather; if anything; instead
+    Formation: むしろ + Clause / A より（も）むしろ B / A というより（むしろ）B / A ではなく、むしろ B
+    Explanation: An adverb meaning "rather" or "if anything", used to indicate that one option, preference, or description is better or more accurate than another. It frequently follows a contrasted or negated alternative (A よりむしろ B, A というよりむしろ B, or A ではなく、むしろ B) to refine or flip an evaluation. It conveys that the second statement fits better than might first be assumed.
+    Example1: バスで 行[い]くより、<b>むしろ</b> 歩[ある]いて 行[い]った 方[ほう]が 早[はや]いです。
+    Example1_Translation: Rather than going by bus, it's actually faster to walk.
+    Example2: その 映画[えいが]は 怖[こわ]いというより、<b>むしろ</b> 面白[おもしろ]かった。
+    Example2_Translation: Rather than scary, that movie was actually funny.
+    Example3: 雨[あめ]の 日[ひ]は 嫌[いや]だと 思[おも]う 人[ひと]も 多[おお]いですが、 私[わたし]は<b>むしろ</b> 好[す]きです。
+    Example3_Translation: Many people dislike rainy days, but I actually rather like them.
+    Example4: 失敗[しっぱい]は 悪[わる]いことではなく、<b>むしろ</b>いい 経験[けいけん]になったと 思[おも]う。
+    Example4_Translation: I think the failure wasn't a bad thing, but rather became a good experience.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: かえって
+        level: N3
+        note: Means "on the contrary / all the more", emphasizing an ironic result opposite to what was intended, whereas むしろ expresses a preference or more accurate characterization.
+      - grammar: どちらかというと
+        level: N3
+        note: Means "if anything / leaning toward ~", softening a subjective comparison, whereas むしろ asserts more directly that one option or description fits better.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/mushiro
+    Tags: JLPT::N3 JLPT::N3::ch18 needs_review

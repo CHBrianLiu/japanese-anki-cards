@@ -1,0 +1,247 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "102_0001"
+    GrammarPoint: ～最中に
+    Level: N3
+    Meaning: right in the middle of ~ (when something unexpected happens)
+    Formation: V-ている + 最中（さいちゅう）に / N + の + 最中（さいちゅう）に
+    Explanation: Expresses that another event—typically an unexpected interruption, problem, or sudden occurrence—happens right at the peak or middle of an ongoing action or event. Attaches to verbs in the ている form or to action/event nouns (such as 会議, 食事, 試合, 試験) with の. Unlike ～間に or ～うちに, the second clause usually describes something outside the speaker's deliberate plan rather than a calm intentional action.
+    Example1: 大切[たいせつ]な 会議[かいぎ]<b>の 最中[さいちゅう]に</b>、 携帯[けいたい]が 鳴[な]ってしまった。
+    Example1_Translation: Right in the middle of an important meeting, my cell phone went off.
+    Example2: 電話[でんわ]で 話[はな]している<b>最中[さいちゅう]に</b>、 急[きゅう]に 声[こえ]が 聞[き]こえなくなりました。
+    Example2_Translation: Right in the middle of talking on the phone, I suddenly couldn't hear their voice anymore.
+    Example3: サッカーの 試合[しあい]<b>の 最中[さいちゅう]に</b>、 強[つよ]い 雨[あめ]が 降[ふ]り 出[だ]した。
+    Example3_Translation: Right in the middle of the soccer match, heavy rain started falling.
+    Example4: シャワーを 浴[あ]びている<b>最中[さいちゅう]に</b>、 荷物[にもつ]が 届[とど]きました。
+    Example4_Translation: While I was right in the middle of taking a shower, a package arrived.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～途中で・～途中に
+        level: N3
+        note: Describes something happening partway along a route or before an action finishes (using V-dict), whereas ～最中に emphasizes being right at the peak of an ongoing activity when an interruption occurs.
+      - grammar: ～間に
+        level: N4
+        note: Neutral way to say something happened during a time span; ～最中に is stronger and typically pairs with an unexpected interruption.
+      - grammar: ～うちに
+        level: N3
+        note: Focuses on doing something before a current state changes or while a favorable condition lasts, rather than an unexpected event interrupting an ongoing activity.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/saichuu-ni
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0002"
+    GrammarPoint: ～ところに・～ところへ・～ところを
+    Level: N3
+    Meaning: just when ~; right as ~ (catching someone in the act or coinciding with a moment)
+    Formation: V-dict / V-ている / V-た + ところに・ところへ・ところを
+    Explanation: "Uses ところ to treat a point in an action—about to start (V-dict), in progress (V-ている), or just finished (V-た)—as the exact timing or scene when another event occurs. Choose the particle according to the following verb: ところに and ところへ pair with verbs of arrival or occurrence (such as 来る or 電話がかかる), whereas ところを pairs with verbs that perceive or act on someone at that moment (such as 見る, 見つかる, 助ける, 止める) and often carries a nuance of being caught in the act or helped right then."
+    Example1: ちょうど 家[いえ]を 出[で]る<b>ところに</b>、 友達[ともだち]から 電話[でんわ]がかかってきました。
+    Example1_Translation: Just as I was about to leave the house, a phone call came in from my friend.
+    Example2: みんなで 夕食[ゆうしょく]を 食[た]べている<b>ところへ</b>、 兄[あに]が 帰[かえ]ってきた。
+    Example2_Translation: Right when everyone was eating dinner, my older brother came home.
+    Example3: 席[せき]に 座[すわ]った<b>ところに</b>、ちょうど 先生[せんせい]が 教室[きょうしつ]に 入[はい]ってきた。
+    Example3_Translation: Right after I sat down in my seat, the teacher happened to walk into the classroom.
+    Example4: 道[みち]に 迷[まよ]っている<b>ところを</b>、 親切[しんせつ]な 人[ひと]に 助[たす]けてもらいました。
+    Example4_Translation: Right when I was lost on the road, a kind person helped me.
+    Example5: ケーキを 隠[かく]れて 食[た]べている<b>ところを</b>、 妹[いもうと]に 見[み]つかってしまった。
+    Example5_Translation: My younger sister caught me in the act of secretly eating cake.
+    Related_Similar:
+      - grammar: ～最中に
+        level: N3
+        note: Focuses specifically on an unexpected interruption at the peak of an ongoing activity, whereas ～ところに・～ところへ・～ところを can mark before (V-dict), during (V-ている), or just after (V-た) an action.
+      - grammar: ～ところだ
+        level: N4
+        note: Sentence-ending predicate stating that an action is about to start, in progress, or just finished, rather than linking it as the timing or scene for a second clause.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ところだった
+        level: N3
+        note: Expresses a close call ("almost did ~") rather than the timing when another event occurred.
+        contrast: 席に座ったところに先生が来た (right after I sat down, the teacher came) vs. もう少しで遅刻するところだった (I was about to be late / almost late)
+    Notes:
+    SyllabusRef: n3/tokoro-ni-e-o
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0003"
+    GrammarPoint: ～途中で・～途中に
+    Level: N3
+    Meaning: on the way to ~; partway through ~; in the middle of ~
+    Formation: V-dict + 途中（とちゅう）で・途中に / N + の + 途中（とちゅう）で・途中に
+    Explanation: Indicates a point along the way to a destination or partway through an action or event before it reaches completion. Uses the dictionary form of a verb (V-dict) rather than V-ている, or attaches to a noun with の. 途中で is the most common form and works both for actions done along the way (such as stopping by a shop) and for breaking off an activity partway; 途中に is used especially when an occurrence happens at a point along the way (such as weather changing or falling ill).
+    Example1: 会社[かいしゃ]へ 行[い]く<b>途中[とちゅう]で</b>、コンビニに 寄[よ]ってコーヒーを 買[か]いました。
+    Example1_Translation: On my way to work, I stopped by a convenience store and bought coffee.
+    Example2: あまりおもしろくなかったので、 映画[えいが]<b>の 途中[とちゅう]で</b> 帰[かえ]ってしまった。
+    Example2_Translation: It wasn't very interesting, so I went home partway through the movie.
+    Example3: 山[やま]に 登[のぼ]る<b>途中[とちゅう]に</b>、 天気[てんき]が 悪[わる]くなりました。
+    Example3_Translation: On the way up the mountain, the weather turned bad.
+    Example4: 旅行[りょこう]<b>の 途中[とちゅう]に</b>、 風邪[かぜ]をひいてしまった。
+    Example4_Translation: I caught a cold partway through my trip.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～最中に
+        level: N3
+        note: Emphasizes an unexpected interruption at the peak of an ongoing activity (V-ている), whereas ～途中で・～途中に uses V-dict and focuses on a point along a route or before completion.
+      - grammar: ～うちに
+        level: N3
+        note: Expresses doing something while a state lasts or a gradual change occurring during an action, rather than an event partway along a route or incomplete activity.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/tochuu-de-ni
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0004"
+    GrammarPoint: ～たとたん(に)
+    Level: N3
+    Meaning: the moment ~; just as ~; no sooner had ~ than ~
+    Formation: V-た + とたん(に)
+    Explanation: Expresses that immediately after the first action or change finishes, a second event occurs in an instant. The second clause almost always describes an unexpected, involuntary, or uncontrolled change or outcome, so it is not used with the speaker's deliberate intentions, requests, commands, or invitations. The particle に is optional, with とたんに being slightly more emphatic.
+    Example1: 窓[まど]を<b>開[あ]けたとたんに</b>、 冷[つめ]たい 風[かぜ]が 入[はい]ってきた。
+    Example1_Translation: The moment I opened the window, a cold wind blew in.
+    Example2: その 薬[くすり]を<b>飲[の]んだとたん</b>、 急[きゅう]に 眠[ねむ]くなりました。
+    Example2_Translation: The instant I took that medicine, I suddenly became sleepy.
+    Example3: 家[いえ]に<b>着[つ]いたとたんに</b>、 大雨[おおあめ]が 降[ふ]り 出[だ]した。
+    Example3_Translation: The moment I arrived home, heavy rain started pouring down.
+    Example4: 試合[しあい]が<b>終[お]わったとたん</b>、 涙[なみだ]が 出[で]てきました。
+    Example4_Translation: The instant the match ended, tears began to flow.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～たばかり
+        level: N4
+        note: Emphasizes that only a short time has passed since an action (from the speaker's perspective), rather than a sudden event happening at the exact instant of completion.
+      - grammar: ～かと思うと・～かと思ったら
+        level: N2
+        note: Also expresses one event following another almost immediately with surprise at a rapid shift, typically describing third-person or external observations.
+      - grammar: ～次第
+        level: N3
+        note: Means "as soon as ~" for planned, volitional future actions, whereas ～たとたん(に) describes an unexpected or non-volitional result that already occurred.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ta-totan-ni
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0005"
+    GrammarPoint: ～と同時に
+    Level: N3
+    Meaning: at the same time as ~; as soon as ~; along with ~
+    Formation: V-dict / い-adj / N (event) + と同時（どうじ）に / な-adj + である / N + である + と同時（どうじ）に
+    Explanation: "Has two core uses: (1) with a verb or event noun, expressing that two events happen at the exact same moment or immediately together; (2) with nouns, verbs, or adjectives, expressing that two roles, states, or qualities exist side by side (\"both ~ and at the same time ~\"). Slightly more formal than ～ながら and not limited to a single subject performing two actions."
+    Example1: チャイムが 鳴[な]る<b>と 同時[どうじ]に</b>、 生徒[せいと]たちは 教室[きょうしつ]を 出[で]た。
+    Example1_Translation: At the same time as the bell rang, the students left the classroom.
+    Example2: 大学[だいがく]の 卒業[そつぎょう]<b>と 同時[どうじ]に</b>、 東京[とうきょう]で 働[はたら]き 始[はじ]めました。
+    Example2_Translation: At the same time I graduated from university, I started working in Tokyo.
+    Example3: 外国[がいこく]で 暮[く]らすのは 楽[たの]しい<b>と 同時[どうじ]に</b>、 不安[ふあん]なこともある。
+    Example3_Translation: Living in a foreign country is fun, and at the same time there are things to be anxious about.
+    Example4: 田中[たなか]さんは 医者[いしゃ]<b>であると 同時[どうじ]に</b>、 小説家[しょうせつか]でもあります。
+    Example4_Translation: Tanaka-san is a doctor and, at the same time, a novelist as well.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～たとたん(に)
+        level: N3
+        note: Emphasizes an unexpected, sudden event happening right after a single action finishes, whereas ～と同時に can express planned simultaneous actions or two coexisting states or roles.
+      - grammar: ～ながら
+        level: N4
+        note: Describes the same subject performing two actions at once (V-ます-stem + ながら), whereas ～と同時に allows different subjects and can also link two coexisting states or qualities.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/to-douji-ni
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0006"
+    GrammarPoint: ～て初めて
+    Level: N3
+    Meaning: only after ~ (did I finally realize/experience ~); not until ~
+    Formation: V-て + 初（はじ）めて
+    Explanation: Expresses that a realization, feeling, or new experience happened for the first time only after doing or going through the first action, implying it was not known or felt beforehand. The second clause often uses verbs of awareness or understanding (such as わかる, 気づく, 知る, 感じる) and commonly appears in the past tense.
+    Example1: 病気[びょうき]に<b>なって 初[はじ]めて</b>、 健康[けんこう]の 大切[たいせつ]さがわかりました。
+    Example1_Translation: Only after getting sick did I understand the importance of health.
+    Example2: 日本[にほん]に<b>来[き]て 初[はじ]めて</b>、 本物[ほんもの]の 雪[ゆき]を 見[み]ました。
+    Example2_Translation: It was only after coming to Japan that I saw real snow for the first time.
+    Example3: 一人[ひとり]で<b>暮[く]らして 初[はじ]めて</b>、 毎日[まいにち]の 家事[かじ]の 大変[たいへん]さに 気[き]づいた。
+    Example3_Translation: Only after living alone did I realize how hard daily housework is.
+    Example4: その 手紙[てがみ]を<b>読[よ]んで 初[はじ]めて</b>、 本当[ほんとう]の 理由[りゆう]を 知[し]った。
+    Example4_Translation: Only after reading that letter did I learn the true reason.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てから
+        level: N5
+        note: Simply states chronological sequence ("after doing A, do B"), whereas ～て初めて emphasizes that B was realized or experienced for the very first time only after A happened.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 初めて（はじめて）
+        level: N5
+        note: Used on its own as an adverb meaning "for the first time" without a preceding V-て condition.
+        contrast: 初めて日本に来た (came to Japan for the first time) vs. 日本に来て初めて雪を見た (saw snow for the first time only after coming to Japan)
+    Notes:
+    SyllabusRef: n3/te-hajimete
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0007"
+    GrammarPoint: ～ぶりに
+    Level: N3
+    Meaning: for the first time in ~ (a period of time)
+    Formation: Time-duration + ぶりに / 久し（ひさし）ぶりに
+    Explanation: Attaches to an expression of elapsed time (such as 三年, 一週間, 半年, or 久し) to mean doing or experiencing something again for the first time after that gap. It cannot be used for something happening for the very first time ever—there must have been a previous time. Before a noun, it takes the form ～ぶりの (for example, 三年ぶりの帰国).
+    Example1: 三年[さんねん]<b>ぶりに</b> 高校[こうこう]の 友達[ともだち]に 会[あ]いました。
+    Example1_Translation: I met my high school friend for the first time in three years.
+    Example2: 一週間[いっしゅうかん]<b>ぶりに</b> 雨[あめ]がやんで、 青空[あおぞら]が 見[み]えた。
+    Example2_Translation: The rain stopped for the first time in a week, and blue sky appeared.
+    Example3: 半年[はんとし]<b>ぶりに</b> 実家[じっか]へ 帰[かえ]って、 家族[かぞく]とゆっくり 話[はな]しました。
+    Example3_Translation: I went back to my parents' home for the first time in half a year and had a relaxed talk with my family.
+    Example4: <b>久[ひさ]しぶりに</b> 自転車[じてんしゃ]に 乗[の]ったら、とても 気持[きも]ちがよかった。
+    Example4_Translation: When I rode a bicycle for the first time in a long time, it felt really great.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～て初めて
+        level: N3
+        note: Expresses doing or realizing something for the very first time after a condition, whereas ～ぶりに requires that the action happened before and is happening again after a time gap.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ふりをする
+        level: N3
+        note: Means "to pretend to ~" (using unvoiced ふり), unrelated to the time-interval suffix ～ぶりに.
+        contrast: 三年ぶりに会う (meet for the first time in three years) vs. 寝ているふりをする (pretend to be sleeping)
+    Notes:
+    SyllabusRef: n3/buri-ni
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review
+
+  - GrammarID: "102_0008"
+    GrammarPoint: ～際(に)
+    Level: N3
+    Meaning: on the occasion of ~; when ~ (formal)
+    Formation: V-dict / V-た + 際（さい）(に) / N + の + 際（さい）(に)
+    Explanation: A formal equivalent of ～とき(に) used in announcements, business communication, written instructions, and polite speech to mean "when ~" or "on the occasion of ~". Attaches to V-dict (for an action about to happen or in general), V-た (for a past occasion or completed event when something occurred), or N + の (especially with event or する-verb nouns such as 申し込み, 参加, 帰国). Because of its formal tone, it is rarely used for casual everyday situations. The particle に can be omitted in formal or written style, though 際に is more common.
+    Example1: 電車[でんしゃ]を 降[お]りる<b>際[さい]に</b>、 忘[わす]れ 物[もの]にご 注意[ちゅうい]ください。
+    Example1_Translation: When disembarking from the train, please be careful not to leave any belongings behind. (formal)
+    Example2: 申[もう]し 込[こ]み<b>の 際[さい]に</b>、こちらの 用紙[ようし]に 住所[じゅうしょ]をご 記入[きにゅう]ください。
+    Example2_Translation: On the occasion of applying, please enter your address on this form. (formal)
+    Example3: 大阪[おおさか]へ 出張[しゅっちょう]した<b>際[さい]に</b>、 大学[だいがく]の 先輩[せんぱい]にお 会[あ]いしました。
+    Example3_Translation: On the occasion of my business trip to Osaka, I met an upperclassman from university. (formal)
+    Example4: 図書館[としょかん]を 利用[りよう]する<b>際[さい]</b>、 会員[かいいん]カードを 受付[うけつけ]で 見[み]せる 必要[ひつよう]がある。
+    Example4_Translation: When using the library, it is required to present a membership card at the reception desk. (formal)
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～とき(に)
+        level: N5
+        note: Standard everyday way to say "when ~"; ～際(に) is more formal and used mainly in announcements, written notices, and business or polite contexts.
+      - grammar: ～にあたり・～にあたって
+        level: N2
+        note: Expresses a formal milestone or special occasion when embarking on an important undertaking, whereas ～際(に) is broader and covers ordinary formal procedures too.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/sai-ni
+    Tags: JLPT::N3 JLPT::N3::ch02 needs_review

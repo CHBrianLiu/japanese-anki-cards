@@ -1,0 +1,117 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "120_0001"
+    GrammarPoint: ～てもらいたい・～ていただきたい
+    Level: N3
+    Meaning: to want someone to do ~; would like someone to do ~
+    Formation: "V-て + もらいたい / V-て + いただきたい (negative request: V-ないで + もらいたい / いただきたい; often followed by です or softened with のですが)"
+    Explanation: Expresses the speaker's wish or request for another person to perform an action, literally "want to receive the favor of (someone) doing ~." ～てもらいたい is neutral or somewhat direct and is used toward equals, subordinates, or in general statements; ～ていただきたい is its humble, polite counterpart used toward superiors, guests, or in formal requests (often softened with のですが or と思います). With V-ないで, it asks someone not to do something. The person asked to act is marked with に.
+    Example1: 明日[あした]の 準備[じゅんび]を 友達[ともだち]に<b>手伝[てつだ]ってもらいたいです</b>。
+    Example1_Translation: I want my friend to help me with tomorrow's preparations.
+    Example2: この 映画[えいが]は 面白[おもしろ]いから、みんなにも<b>見[み]てもらいたい</b>。
+    Example2_Translation: This movie is interesting, so I want everyone to watch it too.
+    Example3: 先生[せんせい]、この 作文[さくぶん]を<b>直[なお]していただきたい</b>のですが。
+    Example3_Translation: Teacher, I would like you to correct this essay for me.
+    Example4: 大切[たいせつ]な 会議[かいぎ]だから、 絶対[ぜったい]に<b>遅[おく]れないでもらいたい</b>。
+    Example4_Translation: Since it is an important meeting, I definitely want you not to be late.
+    Example5: 皆[みな]さんにこの 町[まち]の 歴史[れきし]を<b>知[し]っていただきたい</b>と 思[おも]います。
+    Example5_Translation: I would like everyone to learn about the history of this town.
+    Related_Similar:
+      - grammar: ～てほしい
+        level: N4
+        note: Expresses wanting someone to do something more directly and personally, and can also express wishes about uncontrollable events (e.g., 雨が降ってほしい), whereas ～てもらいたい・～ていただきたい requires a person performing a favor and sounds more indirect or polite.
+      - grammar: ～てください
+        level: N5
+        note: Makes a direct request ("please do ~"), whereas ～てもらいたい・～ていただきたい expresses the speaker's wish or formal request from the receiver's perspective.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てもらう・～ていただく
+        level: N4
+        note: States that the speaker receives the favor of someone's action, without the desiderative たい ("want to").
+        contrast: 先生に直していただいた (the teacher kindly corrected it for me) vs. 先生に直していただきたい (I would like the teacher to correct it for me)
+      - grammar: ～させてもらう・～させていただく
+        level: N3
+        note: Uses the causative form (V-(さ)せて) to express the speaker acting with someone's permission, rather than wanting another person to act.
+        contrast: 休ませてもらいたい (I want to be allowed to take a break) vs. 休んでもらいたい (I want you to take a break)
+    Notes:
+    SyllabusRef: n3/te-moraitai-te-itadakitai
+    Tags: JLPT::N3 JLPT::N3::ch20 needs_review
+
+  - GrammarID: "120_0002"
+    GrammarPoint: ～させてもらう・～させていただく
+    Level: N3
+    Meaning: to be allowed to do ~; to have someone let one do ~; humbly doing ~ (with permission)
+    Formation: "V-causative (て-form: ～(さ)せて) + もらう / いただく (う-verb: a-stem + せて, e.g., 休む → 休ませて, 使う → 使わせて; る-verb: ～させて; する → させて; くる → こさせて)"
+    Explanation: Combines the causative て-form (V-(さ)せて) with もらう or its humble equivalent いただく to express receiving permission or an opportunity from someone to perform an action. ～させてもらう is used in everyday situations with family, friends, or colleagues, while ～させていただく is a polite humble form common in business, speeches, and customer service—even when simply announcing one's own action courteously. The potential negative question form (～させてもらえませんか / ～させていただけませんか) is a polite way to ask for permission.
+    Example1: 風邪[かぜ]をひいたので、 今日[きょう]は 会社[かいしゃ]を<b>休[やす]ませてもらいました</b>。
+    Example1_Translation: Since I caught a cold, I was allowed to take the day off from work today.
+    Example2: パソコンが 壊[こわ]れたから、 兄[あに]のパソコンを<b>使[つか]わせてもらった</b>。
+    Example2_Translation: My computer broke, so I was allowed to use my older brother's.
+    Example3: これから 新[あたら]しい 計画[けいかく]について<b>説明[せつめい]させていただきます</b>。
+    Example3_Translation: Allow me to now explain the new plan.
+    Example4: すみませんが、その 資料[しりょう]をちょっと<b>見[み]させていただけませんか</b>。
+    Example4_Translation: Excuse me, could you let me take a quick look at those materials?
+    Example5: 先週[せんしゅう]のイベントに<b>参加[さんか]させていただきました</b>。
+    Example5_Translation: I had the honor of participating in last week's event.
+    Related_Similar:
+      - grammar: ～(さ)せてください
+        level: N4
+        note: Directly asks someone to let the speaker do something ("Please let me ~"), whereas ～させてもらえませんか / ～させていただけませんか is softer and more deferential.
+      - grammar: ～てもいいですか
+        level: N5
+        note: Directly asks for permission ("May I ~?"), whereas ～させてもらえませんか / ～させていただけませんか sounds more deferential and appreciative.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てもらいたい・～ていただきたい
+        level: N3
+        note: Expresses wanting another person to perform an action (non-causative V-て), rather than the speaker acting with someone's permission (causative V-(さ)せて).
+        contrast: 先生に説明していただきたい (I would like the teacher to explain) vs. 私が説明させていただきます (Allow me to explain)
+      - grammar: ～ていただく
+        level: N4
+        note: Expresses humbly receiving another person's action (non-causative V-て), whereas ～させていただく uses the causative so the speaker performs the action with the other person's permission.
+        contrast: 先生に説明していただいた (The teacher kindly explained it for me) vs. 私が説明させていただいた (I had the honor of explaining it)
+      - grammar: ～させる (causative)
+        level: N4
+        note: Describes someone making or letting another person act from the causer's perspective, rather than from the grateful receiver's perspective with もらう or いただく.
+        contrast: 部長は私を休ませた (The manager made/let me rest) vs. 部長に休ませてもらった (I was kindly allowed by the manager to rest)
+    Notes:
+    SyllabusRef: n3/sasete-morau-sasete-itadaku
+    Tags: JLPT::N3 JLPT::N3::ch20 needs_review
+
+  - GrammarID: "120_0003"
+    GrammarPoint: ～ようではないか・～ようじゃないか
+    Level: N3
+    Meaning: let's ~!; why don't we ~! (rallying call or enthusiastic proposal)
+    Formation: "V-volitional (o-stem + う / ～よう) + ではないか / じゃないか (する → しよう, くる → こよう)"
+    Explanation: Attaches ではないか or the more conversational じゃないか to the volitional form of a verb to enthusiastically urge a group to do something together ("Let's ~!"). Compared with ordinary ～よう or ～ましょう, it conveys a rallying, persuasive, or earnest tone rather than a literal question. ～ようではないか is common in speeches, formal appeals, and essays (with ～ようではありませんか as a polite spoken variant), while ～ようじゃないか is used in spirited conversation among friends, teammates, or colleagues.
+    Example1: みんなで 協力[きょうりょく]して、この 問題[もんだい]を<b>解決[かいけつ]しようではないか</b>。
+    Example1_Translation: Let's all cooperate and solve this problem together!
+    Example2: まだ 終[お]わっていない。 最後[さいご]まで<b>頑張[がんば]ろうじゃないか</b>。
+    Example2_Translation: It's not over yet. Let's do our best until the very end!
+    Example3: 地球[ちきゅう]の 未来[みらい]のために、 今[いま]できることを<b>考[かんが]えようではないか</b>。
+    Example3_Translation: For the future of the Earth, let's think about what we can do right now!
+    Example4: せっかく 久[ひさ]しぶりに 会[あ]えたんだから、 今夜[こんや]はゆっくり<b>話[はな]そうじゃないか</b>。
+    Example4_Translation: Since we finally got to meet after such a long time, why don't we have a nice long talk tonight!
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ましょう
+        level: N5
+        note: Standard polite invitation ("let's ~"); ～ようではないか・～ようじゃないか adds strong enthusiasm, persuasion, or a formal rallying tone.
+      - grammar: ～(よ)う
+        level: N4
+        note: Plain volitional form used for casual invitations ("let's ~"); attaching ではないか / じゃないか turns it into an earnest or dramatic call to action.
+      - grammar: ～ませんか
+        level: N5
+        note: Politely invites someone while leaving room to decline ("won't you ~?"), whereas ～ようではないか・～ようじゃないか strongly rallies listeners together.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ではないか・～じゃないか
+        level: N2
+        note: Attaches to nouns, adjectives, or plain verbs (not the volitional form) to express surprise, realization, or seeking confirmation ("isn't it ~!"), rather than proposing a joint action.
+        contrast: もう終わったじゃないか (Hey, it's already over!) vs. 最後まで頑張ろうじゃないか (Let's do our best to the end!)
+    Notes:
+    SyllabusRef: n3/you-dewa-nai-ka-you-ja-nai-ka
+    Tags: JLPT::N3 JLPT::N3::ch20 needs_review

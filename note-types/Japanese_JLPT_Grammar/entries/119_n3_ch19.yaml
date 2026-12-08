@@ -1,0 +1,251 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "119_0001"
+    GrammarPoint: ～べきだ・～べきではない
+    Level: N3
+    Meaning: should ~; ought to ~; should not ~ (moral, social, or logical obligation)
+    Formation: "V-dict + べきだ / べきではない (する → するべき / すべき; also べき + N, べきだった)"
+    Explanation: Expresses a strong sense of obligation, duty, or logical necessity—what someone ought or ought not to do based on common sense, social norms, or moral judgment. It attaches to the dictionary form of verbs, with する allowing either するべき or the slightly more formal すべき. Polite forms use べきです / べきではありません, past regrets use べきだった / べきではなかった (should have / shouldn't have), and べき can directly modify a noun (such as やるべきこと). Because ～べきだ sounds assertive and judgmental, avoid using it directly toward superiors.
+    Example1: 約束[やくそく]は 最後[さいご]まで<b>守[まも]るべきだ</b>。
+    Example1_Translation: You should keep your promises until the end.
+    Example2: そんな 大切[たいせつ]な 秘密[ひみつ]を 簡単[かんたん]に 人[ひと]に<b>話[はな]すべきではない</b>。
+    Example2_Translation: You shouldn't casually tell other people such an important secret.
+    Example3: テストの 前[まえ]に、この 単語[たんご]をしっかり<b>復習[ふくしゅう]すべきです</b>。
+    Example3_Translation: You should thoroughly review these vocabulary words before the test.
+    Example4: 雨[あめ]が 降[ふ]りそうだったから、 傘[かさ]を<b>持[も]って 行[い]くべきだった</b>。
+    Example4_Translation: It looked like it was going to rain, so I should have brought an umbrella.
+    Example5: 体[からだ]の 調子[ちょうし]が 悪[わる]いときは、<b>無理[むり]をするべきではありません</b>。
+    Example5_Translation: When you aren't feeling well, you shouldn't push yourself too hard.
+    Related_Similar:
+      - grammar: ～ほうがいい
+        level: N4
+        note: Gives softer personal advice or a recommendation based on preference or situation, whereas ～べきだ states a stronger moral, social, or logical obligation.
+      - grammar: ～なければならない
+        level: N5
+        note: Expresses a strict external rule or practical necessity (must / have to), whereas ～べきだ reflects the speaker's judgment about what ought to be done.
+      - grammar: ～ことだ (advice)
+        level: N3
+        note: Gives practical advice on what is essential to achieve a goal, sounding more advisory and less morally judgmental than ～べきだ.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～はずだ
+        level: N4
+        note: Expresses logical expectation (is supposed to / surely) rather than obligation (should / ought to).
+        contrast: 彼はもう来るはずだ (He should be arriving soon / I expect him) vs. 彼は来るべきだ (He ought to come)
+    Notes:
+    SyllabusRef: n3/beki-da-beki-dewa-nai
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review
+
+  - GrammarID: "119_0002"
+    GrammarPoint: ～ことだ (advice)
+    Level: N3
+    Meaning: should ~; the key is to ~; you shouldn't ~ (practical advice)
+    Formation: V-dict / V-ない + ことだ
+    Explanation: Used to give practical, down-to-earth advice or point out what is most important in order to achieve a goal or handle a situation well. Unlike ～べきだ, which appeals to moral duty or social norms, ～ことだ focuses on helpful, pragmatic guidance (the thing to do is ~). It is commonly used by teachers, seniors, or peers speaking in a matter-of-fact tone, and is generally not used directly toward superiors. With V-ない + ことだ, it advises avoiding an unhelpful action.
+    Example1: 日本語[にほんご]が 上手[じょうず]になりたければ、 毎日[まいにち]たくさん<b>話[はな]すことだ</b>。
+    Example1_Translation: If you want to get good at Japanese, the key is to speak a lot every day.
+    Example2: 元気[げんき]でいるためには、よく 寝[ね]て、 毎日[まいにち]きちんと<b>食事[しょくじ]をすることです</b>。
+    Example2_Translation: To stay healthy, the important thing is to sleep well and eat proper meals every day.
+    Example3: 失敗[しっぱい]しても、すぐに<b>あきらめないことだ</b>。
+    Example3_Translation: Even if you fail, the key is not to give up right away.
+    Example4: 試験[しけん]のときは、<b>あわてないことです</b>。
+    Example4_Translation: During an exam, the important thing is not to panic.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～べきだ・～べきではない
+        level: N3
+        note: Expresses stronger moral, social, or logical obligation (ought to), whereas ～ことだ gives practical, goal-oriented advice.
+      - grammar: ～ほうがいい
+        level: N4
+        note: Gives direct personal advice or compares options (it's better to ~), while ～ことだ states a general principle or key to success.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～こと (rules)
+        level: N3
+        note: Ends with ～こと (without だ) to state written rules, instructions, or notices rather than conversational advice.
+        contrast: 毎日練習することだ (You should practice every day — advice) vs. テスト中は話さないこと (Do not talk during the test — rule)
+      - grammar: ～ことがある
+        level: N5
+        note: Uses こと with ある to mean have done ~ before (V-た) or sometimes ~ (V-dict), rather than giving advice.
+        contrast: 早く寝ることだ (You should go to bed early) vs. 早く寝ることがある (I sometimes go to bed early)
+    Notes:
+    SyllabusRef: n3/koto-da-advice
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review
+
+  - GrammarID: "119_0003"
+    GrammarPoint: ～こと (rules)
+    Level: N3
+    Meaning: must ~; do not ~ (written rules, instructions, or notices)
+    Formation: V-dict / V-ない + こと
+    Explanation: States an official rule, instruction, or guideline—most commonly in written notices, manuals, exam directions, or school and workplace regulations. Unlike ～ことだ (advice), it ends directly in こと without だ or です, giving it a brisk, authoritative, notice-like tone. It is rarely used in casual spoken conversation except when a parent, teacher, or superior is laying down a strict rule.
+    Example1: 図書館[としょかん]の 本[ほん]は、 決[き]められた 日[ひ]までに<b>返[かえ]すこと</b>。
+    Example1_Translation: Library books must be returned by the designated date.
+    Example2: テストの 時間[じかん]が 終[お]わるまで、 教室[きょうしつ]から<b>出[で]ないこと</b>。
+    Example2_Translation: Do not leave the classroom until the exam time is over.
+    Example3: 部屋[へや]を 出[で]るときは、 電気[でんき]とエアコンを<b>消[け]すこと</b>。
+    Example3_Translation: Turn off the lights and air conditioner when leaving the room.
+    Example4: 美術館[びじゅつかん]の 中[なか]では、 作品[さくひん]に<b>触[さわ]らないこと</b>。
+    Example4_Translation: Do not touch the artworks inside the art museum.
+    Example5: レポートの 上[うえ]に、 必[かなら]ず 自分[じぶん]の 名前[なまえ]を<b>書[か]くこと</b>。
+    Example5_Translation: Be sure to write your own name at the top of the report.
+    Related_Similar:
+      - grammar: ～なければならない
+        level: N5
+        note: States an obligation in ordinary speech or writing, whereas ～こと is a concise, impersonal form used mainly for written rules and notices.
+      - grammar: ～てはいけない
+        level: N5
+        note: Expresses prohibition in speech and general writing, while V-ない + こと is more formal and typical of posted signs or bulleted rules.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ことだ (advice)
+        level: N3
+        note: Includes だ / です to offer practical advice rather than stating a formal rule or written instruction.
+        contrast: レポートは早く出すことだ (It's best to submit reports early — advice) vs. レポートは金曜日までに出すこと (Submit reports by Friday — rule)
+      - grammar: ～こと (nominalizer)
+        level: N5
+        note: Turns a verb phrase into a noun phrase (doing ~) inside a sentence, rather than ending a sentence as a directive.
+        contrast: 泳ぐことが好きだ (I like swimming) vs. プールで走らないこと (Do not run by the pool)
+    Notes:
+    SyllabusRef: n3/koto-rules
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review
+
+  - GrammarID: "119_0004"
+    GrammarPoint: ～ことはない
+    Level: N3
+    Meaning: there is no need to ~; you don't have to ~
+    Formation: "V-dict + ことはない (polite: ことはありません / ことはないです)"
+    Explanation: Expresses reassurance or gentle advice that an action is unnecessary (there is no need to ~). It is often used to comfort someone who is worried, apologizing too much, or trying too hard—similar to ～なくてもいい, but with a warmer, more reassuring nuance. Note that in another context, V-dict + ことはない can also mean never ~, though the no need to ~ advice sense is the core N3 usage here.
+    Example1: まだ 時間[じかん]がありますから、そんなに<b>急[いそ]ぐことはありません</b>。
+    Example1_Translation: We still have time, so there's no need to hurry so much.
+    Example2: 大[おお]きな 問題[もんだい]じゃないから、<b>心配[しんぱい]することはない</b>よ。
+    Example2_Translation: It's not a big problem, so there's no need to worry.
+    Example3: わざわざ 駅[えき]まで<b>迎[むか]えに 来[く]ることはないです</b>よ。
+    Example3_Translation: You don't need to go out of your way to come pick me up at the station.
+    Example4: 君[きみ]が 悪[わる]いんじゃないんだから、<b>謝[あやま]ることはない</b>。
+    Example4_Translation: It's not your fault, so there's no need to apologize.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～なくてもいい
+        level: N5
+        note: The everyday way to say don't have to ~ or grant permission not to do something, whereas ～ことはない often carries a reassuring tone that an action is unnecessary.
+      - grammar: ～必要はない
+        level: N3
+        note: Explicitly states there is no necessity to ~, sounding slightly more formal and objective than ～ことはない.
+    Related_Opposite:
+      - grammar: ～なければならない
+        level: N5
+        note: Expresses necessity or obligation (must / have to) rather than lack of necessity.
+    Related_LookAlike:
+      - grammar: ～たことがない
+        level: N5
+        note: Attaches to the past plain form (V-た) to mean have never done ~ (lack of experience), whereas V-dict + ことはない means there is no need to ~.
+        contrast: そこへ行ったことがない (I have never been there) vs. わざわざそこへ行くことはない (There is no need to go all the way there)
+    Notes:
+    SyllabusRef: n3/koto-wa-nai
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review
+
+  - GrammarID: "119_0005"
+    GrammarPoint: ～しかない
+    Level: N3
+    Meaning: have no choice but to ~; can only ~
+    Formation: "V-dict + しかない (polite: しかありません / しかないです)"
+    Explanation: Expresses resignation or determination when only one course of action remains (there is nothing to do but ~ / have no choice but to ~). It attaches directly to the dictionary form of a verb and implies that other options are unavailable or have already failed. Unlike N + しか + V-ない (which means only N), V-dict + しかない ends with ない directly after しか.
+    Example1: 最後[さいご]の 電車[でんしゃ]が 行[い]ってしまったから、<b>歩[ある]いて 帰[かえ]るしかない</b>。
+    Example1_Translation: The last train already left, so I have no choice but to walk home.
+    Example2: だれも 手伝[てつだ]ってくれないので、 自分[じぶん]で<b>やるしかありません</b>。
+    Example2_Translation: Since nobody will help me, I have no choice but to do it myself.
+    Example3: 試験[しけん]に 合格[ごうかく]したいなら、もっと<b>勉強[べんきょう]するしかない</b>。
+    Example3_Translation: If you want to pass the exam, you have no choice but to study harder.
+    Example4: パソコンが 壊[こわ]れてしまったので、 新[あたら]しいのを<b>買[か]うしかありませんでした</b>。
+    Example4_Translation: My computer broke, so I had no choice but to buy a new one.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ほかない
+        level: N2
+        note: Expresses the same meaning (have no choice but to ~), but sounds more formal and written than ～しかない.
+      - grammar: ～ざるを得ない
+        level: N2
+        note: Means cannot help but ~ or be forced to ~ in formal or written contexts, often emphasizing reluctance under external pressure.
+      - grammar: ～なければならない
+        level: N5
+        note: States general obligation or necessity (must / have to), without necessarily implying that all other options are gone.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～しか～ない
+        level: N4
+        note: Attaches しか to a noun or quantity phrase followed by a negative verb to mean only ~, rather than attaching しかない to a verb to mean have no choice but to ~.
+        contrast: 水しか飲まない (I only drink water) vs. 水を飲むしかない (I have no choice but to drink water)
+    Notes:
+    SyllabusRef: n3/shika-nai
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review
+
+  - GrammarID: "119_0006"
+    GrammarPoint: ～ばいい
+    Level: N3
+    Meaning: should ~; it would be good if ~; just have to ~; what/how should ~?
+    Formation: "V-ば + いい / い-adj (～い → ～ければ) + いい / な-adj・N + ならいい (polite: ～ばいいです / ～ばいいですか)"
+    Explanation: Combines the conditional ～ば form with いい to express advice (you should just ~), wishes (it would be nice if ~), or requests for guidance when paired with a question word (what/how/where should I ~?). Compared to ～べきだ, ～ばいい sounds lighter and more conversational, pointing out a simple or desirable solution. Negative advice uses V-なければいい (you just shouldn't ~).
+    Example1: わからないことがあったら、 先生[せんせい]に<b>聞[き]けばいい</b>よ。
+    Example1_Translation: If there's something you don't understand, you can just ask the teacher.
+    Example2: この 漢字[かんじ]はどう<b>読[よ]めばいいですか</b>。
+    Example2_Translation: How should I read this kanji?
+    Example3: 明日[あした]は<b>晴[は]れればいい</b>なあ。
+    Example3_Translation: I hope it's sunny tomorrow.
+    Example4: もう 少[すこ]し<b>安[やす]ければいい</b>んですが。
+    Example4_Translation: It would be nice if it were a little cheaper.
+    Example5: 行[い]きたくないなら、<b>行[い]かなければいい</b>よ。
+    Example5_Translation: If you don't want to go, you can just not go.
+    Related_Similar:
+      - grammar: ～たらいい
+        level: N4
+        note: Very close in meaning and often interchangeable for advice, wishes, and asking what to do, though ～たらいい sounds slightly more casual and specific to a single situation.
+      - grammar: ～ほうがいい
+        level: N4
+        note: Gives a stronger personal recommendation comparing two options (you'd better ~), whereas ～ばいい suggests a light, sufficient course of action (you can just ~).
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ばよかった
+        level: N3
+        note: Uses the past form よかった instead of いい to express regret (I wish I had ~ / I should have ~) rather than present advice or hope.
+        contrast: 早く寝ればいい (You should just go to bed early) vs. もっと早く寝ればよかった (I wish I had gone to bed earlier)
+    Notes:
+    SyllabusRef: n3/ba-ii
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review
+
+  - GrammarID: "119_0007"
+    GrammarPoint: ～てごらん
+    Level: N3
+    Meaning: try ~ing; go ahead and ~ (gentle command to someone younger or close)
+    Formation: V-て + ごらん (also V-て + ごらんなさい)
+    Explanation: A soft, warm imperative equivalent to ～てみなさい (try doing ~ or go ahead and ~), formed from the て-form plus ごらん (originally from ご覧になる, the honorific verb for to look). Despite its honorific origin, ～てごらん is used only downward or warmly—such as by parents to children, teachers to students, or older people to younger close acquaintances. Adding なさい (～てごらんなさい) makes it slightly firmer or more polite in a nurturing way, and it should never be used toward superiors.
+    Example1: この 料理[りょうり]、おいしいから<b>食[た]べてごらん</b>。
+    Example1_Translation: This dish is delicious, so try eating it.
+    Example2: 外[そと]を<b>見[み]てごらん</b>。 雪[ゆき]が 降[ふ]っているよ。
+    Example2_Translation: Look outside. It's snowing.
+    Example3: もう 一度[いちど]、 自分[じぶん]で<b>考[かんが]えてごらんなさい</b>。
+    Example3_Translation: Try thinking about it by yourself one more time.
+    Example4: この 本[ほん]、とてもおもしろいから<b>読[よ]んでごらん</b>。
+    Example4_Translation: This book is really interesting, so try reading it.
+    Example5: わからない 言葉[ことば]は、 辞書[じしょ]で<b>調[しら]べてごらんなさい</b>。
+    Example5_Translation: Try looking up the words you don't know in the dictionary.
+    Related_Similar:
+      - grammar: ～てみる
+        level: N4
+        note: The general expression for try doing ~ usable in any tense or register, whereas ～てごらん is specifically a gentle command to someone younger or close.
+      - grammar: ～てみなさい
+        level: N4
+        note: Virtually identical in meaning and downward usage (try ~ing), with ～てごらん sounding slightly gentler and warmer.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ご覧になる
+        level: N4
+        note: The respectful honorific verb for to look / see used toward superiors, whereas ～てごらん is a gentle command never used toward superiors.
+        contrast: こちらの資料をご覧ください (Please look at this document — polite to superior) vs. あの空を見てごらん (Look at that sky — warm to a child or close junior)
+    Notes:
+    SyllabusRef: n3/te-goran
+    Tags: JLPT::N3 JLPT::N3::ch19 needs_review

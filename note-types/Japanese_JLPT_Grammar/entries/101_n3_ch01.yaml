@@ -1,0 +1,146 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "101_0001"
+    GrammarPoint: ～うちに・～ないうちに
+    Level: N3
+    Meaning: while ~ (before the situation changes); before ~ (happens)
+    Formation: "V-ている / い-adj / な-adj + な / N + の + うちに ; V-ない + うちに"
+    Explanation: ～うちに means 'while a certain state continues, do something (before that state ends)'. The state in the first clause is expected to change, so the speaker acts now to take advantage of it. ～ないうちに attaches to the negative form and means 'before something happens', urging action before that state arrives. The main clause is normally a deliberate action, advice, or a change that happens during that time.
+    Example1: <b>若[わか]いうちに</b>、いろいろな 国[くに]を 旅行[りょこう]しておきたい。
+    Example1_Translation: While I'm young, I want to travel to lots of different countries.
+    Example2: 雨[あめ]が<b>降[ふ]らないうちに</b> 帰[かえ]りましょう。
+    Example2_Translation: Let's go home before it starts raining, while we still can.
+    Example3: <b>覚[おぼ]えているうちに</b>、ノートにまとめておきます。
+    Example3_Translation: I'll sum it up in my notes while I still remember it.
+    Example4: <b>元気[げんき]なうちに</b>、 祖父[そふ]と 旅行[りょこう]に 行[い]っておきたい。
+    Example4_Translation: While my grandfather is still healthy, I want to go on a trip with him.
+    Example5: <b>学生[がくせい]のうちに</b>、できるだけ 本[ほん]を 読[よ]んでおきたいです。
+    Example5_Translation: While I'm still a student, I want to read as many books as I can.
+    Related_Similar:
+      - grammar: ～間に
+        level: N4
+        note: Also means during a period of time, but it simply marks when something happens. ～うちに adds the nuance that the state will soon change, and ～うちに can also describe a change that gradually occurs while doing something (for example 聞いているうちに上手になった).
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～前に
+        level: N5
+        note: States plain chronological order, with no sense of urgency or of acting before a situation arrives.
+        contrast: 雨が降る前に帰る (go home before it rains) vs. 雨が降らないうちに帰る (hurry home before it starts raining)
+    Notes:
+    SyllabusRef: n3/uchi-ni-nai-uchi-ni
+    Tags: JLPT::N3 JLPT::N3::ch01 needs_review
+
+  - GrammarID: "101_0002"
+    GrammarPoint: ～てからでないと・～てからでなければ
+    Level: N3
+    Meaning: unless ~ first; cannot do ~ until after doing ~
+    Formation: "V-て + からでないと / からでなければ + negative or impossible expression"
+    Explanation: Expresses that the second action is not possible, or not acceptable, unless the first action is completed beforehand. The first clause names a necessary step or condition. The main clause is usually negative, such as a potential negative, ～ない, or ～てはいけない. ～てからでなければ is slightly more formal than ～てからでないと.
+    Example1: 宿題[しゅくだい]を<b>終[お]えてからでないと</b>、 遊[あそ]びに 行[い]けません。
+    Example1_Translation: I can't go out to play unless I finish my homework first.
+    Example2: 医者[いしゃ]に<b>相談[そうだん]してからでなければ</b>、 薬[くすり]は 飲[の]めない。
+    Example2_Translation: I can't take the medicine unless I consult a doctor first.
+    Example3: この 書類[しょるい]は、 内容[ないよう]をよく<b>確認[かくにん]してからでないと</b>サインできません。
+    Example3_Translation: I can't sign this document unless I check the contents carefully first.
+    Example4: 親[おや]に<b>話[はな]してからでないと</b>、 決[き]められない。
+    Example4_Translation: I can't decide unless I talk to my parents first.
+    Example5: 手[て]を<b>洗[あら]ってからでなければ</b>、ご 飯[はん]は 食[た]べられませんよ。
+    Example5_Translation: You can't eat your meal unless you wash your hands first.
+    Related_Similar:
+      - grammar: ～てはじめて
+        level: N3
+        note: Means that only after doing something does a new realization or situation occur. ～てからでないと instead stresses that a prerequisite step is required before the next action is possible.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てから
+        level: N5
+        note: Simply states the order of two actions, with no sense that the first action is a requirement for the second.
+        contrast: 食べてから行く (go after eating) vs. 食べてからでないと行けない (cannot go unless I eat first)
+    Notes:
+    SyllabusRef: n3/te-kara-denaito
+    Tags: JLPT::N3 JLPT::N3::ch01 needs_review
+
+  - GrammarID: "101_0003"
+    GrammarPoint: ～たびに
+    Level: N3
+    Meaning: every time ~; whenever ~
+    Formation: "V-dict + たびに / N + の + たびに"
+    Explanation: Expresses that the same result, feeling, or action occurs every time the first event happens. The main clause often describes a feeling or a repeated change, and it is not usually used for a deliberate one-off action. It attaches to the dictionary form of a verb, or to a noun with の.
+    Example1: この 歌[うた]を<b>聞[き]くたびに</b>、 高校[こうこう]の 頃[ころ]を 思[おも]い 出[だ]します。
+    Example1_Translation: Every time I hear this song, I remember my high school days.
+    Example2: 親戚[しんせき]の 子[こ]は<b>会[あ]うたびに</b> 大[おお]きくなっている。
+    Example2_Translation: My relative's child is bigger every time I see him.
+    Example3: <b>出張[しゅっちょう]のたびに</b>、 家族[かぞく]にお 土産[みやげ]を 買[か]ってきます。
+    Example3_Translation: Every time I go on a business trip, I bring back a souvenir for my family.
+    Example4: 母[はは]に<b>電話[でんわ]するたびに</b>、「 体[からだ]に 気[き]をつけてね」と 言[い]われる。
+    Example4_Translation: Every time I call my mother, she tells me to take care of myself.
+    Example5: 日本[にほん]に<b>来[く]るたびに</b>、 新[あたら]しい 発見[はっけん]があります。
+    Example5_Translation: Every time I come to Japan, I make new discoveries.
+    Related_Similar:
+      - grammar: ～ごとに
+        level: N3
+        note: Means at every interval or each time, and it also works with nouns of time or quantity (for example 三日ごとに, every three days). ～たびに attaches only to V-dict or N + の and focuses on repeated occasions of an event.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/tabi-ni
+    Tags: JLPT::N3 JLPT::N3::ch01 needs_review
+
+  - GrammarID: "101_0004"
+    GrammarPoint: ～ついでに
+    Level: N3
+    Meaning: while at it; taking the opportunity of ~ to also do ~
+    Formation: "V-dict / V-た / N + の + ついでに + another action"
+    Explanation: Expresses that, when doing one action that is already planned, the speaker also takes the chance to do a second, minor action. The first action is the main purpose, and the second action is a convenient extra that needs little additional effort. It attaches to the dictionary form or the past form of a verb, or to a noun with の.
+    Example1: 駅[えき]へ<b>行[い]くついでに</b>、この 手紙[てがみ]を 出[だ]してきます。
+    Example1_Translation: Since I'm going to the station anyway, I'll mail this letter.
+    Example2: 図書館[としょかん]で<b>本[ほん]を 返[かえ]したついでに</b>、 新[あたら]しい 本[ほん]も 借[か]りました。
+    Example2_Translation: Since I was at the library to return a book anyway, I borrowed a new one too.
+    Example3: <b>犬[いぬ]の 散歩[さんぽ]のついでに</b>、コンビニで 牛乳[ぎゅうにゅう]を 買[か]った。
+    Example3_Translation: Since I was out walking the dog anyway, I bought milk at the convenience store too.
+    Example4: 京都[きょうと]へ<b>出張[しゅっちょう]するついでに</b>、お 寺[てら]を 見[み]てきたいです。
+    Example4_Translation: Since I'm going to Kyoto on business anyway, I'd like to see some temples too.
+    Related_Similar:
+      - grammar: ～がてら
+        level: N1
+        note: Also combines two actions in one outing, but it is more formal and literary, attaches to a V-ます-stem or an action noun, and normally needs a movement such as 散歩 or 出かける, unlike ～ついでに.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～たびに
+        level: N3
+        note: Attaches to similar forms (V-dict or N + の) but describes something that happens every time, rather than a single extra action done at the same time.
+        contrast: 駅へ行くついでに手紙を出す (mail it while going once) vs. 駅へ行くたびに手紙を出す (mail one every time I go)
+    Notes:
+    SyllabusRef: n3/tsuide-ni
+    Tags: JLPT::N3 JLPT::N3::ch01 needs_review
+
+  - GrammarID: "101_0005"
+    GrammarPoint: せっかく～のに・せっかく～から
+    Level: N3
+    Meaning: wasted effort on ~ (のに); a rare chance to ~ (から)
+    Formation: "せっかく + V-plain / い-adj / な-adj + な / N + な + のに ; せっかく + plain clause + から / ので ; せっかくの + N + だから / なのに"
+    Explanation: せっかく shows that something was done with effort, or that an opportunity is rare and valuable. With のに, the result goes against expectation, so the speaker expresses regret or disappointment. With から, the speaker says that because the opportunity is precious, they should make full use of it, and the main clause is a suggestion, invitation, request, or intention. The same idea appears as せっかくだから or せっかくなので, and also as せっかくの + noun.
+    Example1: <b>せっかく 作[つく]ったのに</b>、だれも 食[た]べてくれなかった。
+    Example1_Translation: Even though I went to the trouble of cooking, nobody ate it.
+    Example2: <b>せっかく 海[うみ]へ 行[い]ったのに</b>、 雨[あめ]で 泳[およ]げませんでした。
+    Example2_Translation: Even though I made the trip to the beach, I couldn't swim because of the rain.
+    Example3: <b>せっかく 日本[にほん]に 来[き]たから</b>、 温泉[おんせん]に 入[はい]ってみたいです。
+    Example3_Translation: Since I've come all the way to Japan, I'd like to try soaking in a hot spring.
+    Example4: <b>せっかくの 休[やす]みだから</b>、ゆっくり 休[やす]もう。
+    Example4_Translation: Since this is a hard-earned day off, let's take it easy.
+    Example5: <b>せっかく 天気[てんき]がよかったのに</b>、 一日中[いちにちじゅう] 家[いえ]にいました。
+    Example5_Translation: What a waste of such lovely weather, since I stayed home all day.
+    Related_Similar:
+      - grammar: ～のに
+        level: N4
+        note: Expresses a plain contrast or unexpected result. せっかく～のに adds the speaker's feeling that effort or a good opportunity was wasted.
+      - grammar: わざわざ
+        level: N3
+        note: Stresses going out of one's way to do something on purpose, whereas せっかく stresses that the chance or effort is valuable.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/sekkaku-noni-kara
+    Tags: JLPT::N3 JLPT::N3::ch01 needs_review

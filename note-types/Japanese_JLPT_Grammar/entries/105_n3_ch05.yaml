@@ -1,0 +1,243 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "105_0001"
+    GrammarPoint: ～さえ
+    Level: N3
+    Meaning: even ~ (highlighting an extreme or surprising example)
+    Formation: N (+ particle) + さえ (replaces は・が・を; でさえ is also common) / V-ます-stem + さえする
+    Explanation: Emphasizes an extreme or unexpected example ("even ~") to imply that less extreme cases are even more obviously true. It often conveys surprise, disappointment, or frustration at how far a situation goes. It replaces は, が, and を, while attaching after other particles such as に, で, or から (でさえ is commonly used for added emphasis with subjects); with verbs, it also attaches to the ます-stem followed by する (V-ます-stem + さえする).
+    Example1: 忙[いそが]しすぎて、 昼[ひる]ごはん<b>さえ</b> 食[た]べる 時間[じかん]がありませんでした。
+    Example1_Translation: I was so busy that I didn't even have time to eat lunch.
+    Example2: この 漢字[かんじ]は 難[むずか]しくて、 日本人[にほんじん]<b>でさえ</b> 読[よ]めないことがある。
+    Example2_Translation: This kanji is so difficult that even native Japanese people sometimes can't read it.
+    Example3: ひらがな<b>さえ</b>まだ 全部[ぜんぶ]は 覚[おぼ]えていないので、 漢字[かんじ]はまだ 無理[むり]です。
+    Example3_Translation: I haven't even memorized all the hiragana yet, so kanji is still impossible for me.
+    Example4: この 秘密[ひみつ]は、 家族[かぞく]<b>にさえ</b> 話[はな]していない。
+    Example4_Translation: I haven't told this secret even to my own family.
+    Example5: 彼[かれ]はその 手紙[てがみ]を<b>開[あ]けさえ</b>しませんでした。
+    Example5_Translation: He didn't even open that letter.
+    Related_Similar:
+      - grammar: ～も
+        level: N5
+        note: Expresses "also" or a mild "even", whereas ～さえ highlights a much more extreme or surprising case.
+      - grammar: ～すら
+        level: N1
+        note: Also means "even ~" for extreme examples, but sounds more formal and literary than ～さえ.
+      - grammar: ～まで
+        level: N4
+        note: Can mean "even ~" with a focus on how far a range or extent reaches, whereas ～さえ singles out an extreme example to imply everything else.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～さえ～ば・～さえ～なら
+        level: N3
+        note: Pairs さえ with a conditional to mean "if only ~ (that alone is enough)", rather than simply "even ~".
+        contrast: 水さえ飲めない (can't even drink water) vs. 水さえあればいい (as long as there is water, it's fine)
+    Notes:
+    SyllabusRef: n3/sae
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review
+
+  - GrammarID: "105_0002"
+    GrammarPoint: ～こそ
+    Level: N3
+    Meaning: precisely ~; it is ~ that (strong emphasis); for sure
+    Formation: N (+ particle) + こそ (replaces は・が・を) / Clause (plain) + からこそ
+    Explanation: Strongly emphasizes the preceding noun or phrase, singling it out above all others ("precisely ~", "it is ~ that", "especially ~"). It replaces は, が, and を while following other particles such as に, で, or から (as in ～からこそ, "precisely because ~"). It also appears frequently in expressions of determination like 今年こそ ("this year for sure") and polite replies like こちらこそ ("likewise / it is I who should thank you").
+    Example1: 今年[ことし]<b>こそ</b>、 日本語[にほんご]の 試験[しけん]に 合格[ごうかく]したいです。
+    Example1_Translation: This year for sure, I want to pass the Japanese exam.
+    Example2: 「 今日[きょう]は 助[たす]けてくれてありがとう。」「いいえ、こちら<b>こそ</b>いつもありがとう。」
+    Example2_Translation: "\"Thanks for helping me today.\" \"No, it's me who should thank you—thanks as always.\""
+    Example3: 健康[けんこう]<b>こそ</b>、 人生[じんせい]で 何[なに]より 大切[たいせつ]なものだ。
+    Example3_Translation: It is precisely health that is more important than anything else in life.
+    Example4: 失敗[しっぱい]した 経験[けいけん]<b>にこそ</b>、 学[まな]ぶことがたくさんあると 思[おも]います。
+    Example4_Translation: I think it is precisely in our experiences of failure that there is so much to learn.
+    Example5: 友達[ともだち]だから<b>こそ</b>、 本当[ほんとう]のことを 言[い]いたかったんだ。
+    Example5_Translation: It is precisely because we're friends that I wanted to tell you the truth.
+    Related_Similar:
+      - grammar: ～は
+        level: N5
+        note: Marks a general topic or mild contrast, whereas ～こそ singles out one item with strong, emphatic focus.
+      - grammar: ～からこそ
+        level: N3
+        note: Combines から with こそ to strongly emphasize a reason ("precisely because ~").
+      - grammar: ～にほかならない
+        level: N2
+        note: Expresses strong emphasis ("nothing other than ~") in formal written style, whereas ～こそ is versatile across both speech and writing.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～てこそ
+        level: N2
+        note: Attaches こそ to the て-form of a verb to mean "only after doing ~ (can one truly appreciate or achieve something)", rather than directly emphasizing a noun.
+        contrast: 健康こそ大切だ (Health is precisely what matters) vs. 病気になってこそ健康の大切さがわかる (Only after getting sick do you realize the value of health)
+    Notes:
+    SyllabusRef: n3/koso
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review
+
+  - GrammarID: "105_0003"
+    GrammarPoint: ～も～ば～も・～も～なら～も
+    Level: N3
+    Meaning: both ~ and ~; not only ~ but also ~ (listing parallel traits or situations)
+    Formation: A も + V-ば / い-adj-ければ、B も + ～ / A も + な-adj / N + なら、B も + ～
+    Explanation: Lists two parallel qualities, actions, or situations of the same type—both positive, both negative, or both noteworthy—meaning "both ~ and ~" or "not only ~ but also ~". Use the ば-form with verbs and い-adjectives (～ければ), and なら with な-adjectives and nouns. Compared with ～し、～し, it gives a more balanced, emphatic rhythm.
+    Example1: 台風[たいふう]のときは、 雨[あめ]<b>も 降[ふ]れば</b>、 風[かぜ]<b>も</b> 強[つよ]く 吹[ふ]きます。
+    Example1_Translation: During a typhoon, not only does rain fall, the wind blows strongly too.
+    Example2: あのレストランは 値段[ねだん]<b>も 安[やす]ければ</b>、 味[あじ]<b>も</b>いい。
+    Example2_Translation: At that restaurant, not only are the prices cheap, the taste is good too.
+    Example3: このアパートは 交通[こうつう]<b>も</b> 便利[べんり]<b>なら</b>、 周[まわ]り<b>も</b> 静[しず]かです。
+    Example3_Translation: At this apartment, not only is transportation convenient, the surroundings are quiet too.
+    Example4: あの 兄弟[きょうだい]は、 兄[あに]<b>も</b> 医者[いしゃ]<b>なら</b>、 弟[おとうと]<b>も</b> 医者[いしゃ]だ。
+    Example4_Translation: As for those brothers, both the older brother and the younger brother are doctors.
+    Example5: 彼女[かのじょ]は 漢字[かんじ]<b>も 読[よ]めれば</b>、 日本語[にほんご]の 作文[さくぶん]<b>も</b> 書[か]けます。
+    Example5_Translation: Not only can she read kanji, she can write Japanese essays too.
+    Related_Similar:
+      - grammar: ～し、～し
+        level: N4
+        note: Lists multiple reasons or qualities casually, whereas ～も～ば～も・～も～なら～も pairs two parallel items with a stronger, balanced emphasis.
+      - grammar: ～だけでなく・～ばかりでなく
+        level: N3
+        note: Means "not only ~, but also ~", focusing on adding a second point beyond the first rather than presenting two equally parallel statements.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ば・～なら
+        level: N4
+        note: Used on their own, ば and なら express genuine conditions ("if ~"), whereas inside ～も～ば～も・～も～なら～も they lose their conditional meaning and link two coexisting facts.
+        contrast: 安ければ買います (I'll buy it if it's cheap) vs. 値段も安ければ味もいい (Not only are the prices cheap, the taste is good too)
+    Notes:
+    SyllabusRef: n3/mo-ba-mo-mo-nara-mo
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review
+
+  - GrammarID: "105_0004"
+    GrammarPoint: ～だけでなく・～ばかりでなく
+    Level: N3
+    Meaning: not only ~, but also ~
+    Formation: V-plain / い-adj / な-adj + な / N + だけでなく・ばかりでなく (～も)
+    Explanation: Expresses "not only A, but also B", presenting a second fact, quality, or scope in addition to the first (usually paired with も in the following clause). ～だけでなく is the everyday neutral form used in both speech and writing, whereas ～ばかりでなく sounds slightly more formal and emphatic. Both also have casual spoken variants (だけじゃなく, ばかりじゃなく).
+    Example1: この 店[みせ]は 平日[へいじつ]<b>だけでなく</b>、 日曜日[にちようび]も 開[あ]いています。
+    Example1_Translation: This shop is open not only on weekdays, but also on Sundays.
+    Example2: このアプリは 単語[たんご]を 覚[おぼ]える<b>だけでなく</b>、 発音[はつおん]の 練習[れんしゅう]もできる。
+    Example2_Translation: With this app, you can not only memorize vocabulary, but also practice pronunciation.
+    Example3: この 映画[えいが]は 子供[こども]<b>ばかりでなく</b>、 大人[おとな]にも 人気[にんき]があります。
+    Example3_Translation: This movie is popular not only with children, but also with adults.
+    Example4: このパソコンは 軽[かる]い<b>ばかりでなく</b>、 画面[がめん]も 見[み]やすい。
+    Example4_Translation: This computer is not only light, but the screen is easy to see too.
+    Example5: 彼[かれ]は 料理[りょうり]が 上手[じょうず]<b>なだけでなく</b>、 掃除[そうじ]も 得意[とくい]です。
+    Example5_Translation: He is not only good at cooking, he is skilled at cleaning too.
+    Related_Similar:
+      - grammar: ～も～ば～も・～も～なら～も
+        level: N3
+        note: Also expresses "not only ~ but also ~", presenting two equally balanced parallel traits with a rhythmic structure.
+      - grammar: ～上（うえ）に
+        level: N3
+        note: Adds an extra quality or fact ("on top of ~, furthermore ~"), emphasizing accumulation rather than expanding beyond a single scope.
+      - grammar: ～のみならず
+        level: N2
+        note: Formal written equivalent of ～だけでなく・～ばかりでなく ("not only ~, but also ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～だけ・～ばかり
+        level: N4
+        note: Without でなく, だけ means "only" and ばかり means "nothing but", expressing limitation rather than addition.
+        contrast: 英語だけ話せます (I can speak only English) vs. 英語だけでなく日本語も話せます (I can speak not only English, but also Japanese)
+    Notes:
+    SyllabusRef: n3/dake-de-naku-bakari-de-naku
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review
+
+  - GrammarID: "105_0005"
+    GrammarPoint: ～はもちろん
+    Level: N3
+    Meaning: not to mention ~; ~ of course, (and also ~)
+    Formation: N (+ particle) + はもちろん (～も・～まで・～さえ)
+    Explanation: States that the first item is obvious or goes without saying ("A of course / not to mention A") in order to highlight that a second, often broader or more surprising item is also true (commonly paired with も, まで, or さえ). It replaces は, が, and を, while particles like に, で, or から can appear before はもちろん. The longer form ～はもちろんのこと is used in more formal contexts.
+    Example1: このホテルは 食事[しょくじ]<b>はもちろん</b>、サービスも 素晴[すば]らしいです。
+    Example1_Translation: At this hotel, the food is wonderful of course, and the service is great too.
+    Example2: この 歌[うた]は 若[わか]い 人[ひと]<b>はもちろん</b>、お 年寄[としよ]りにもよく 知[し]られている。
+    Example2_Translation: This song is well known among young people of course, as well as older people.
+    Example3: 山田[やまだ]さんはピアノ<b>はもちろん</b>、バイオリンまで 弾[ひ]けます。
+    Example3_Translation: Yamada-san can play the piano of course, and can even play the violin.
+    Example4: このアニメは 日本[にほん]<b>ではもちろん</b>、 海外[かいがい]でも 大人気[だいにんき]だ。
+    Example4_Translation: This anime is hugely popular in Japan of course, and overseas as well.
+    Example5: けがをして、 運動[うんどう]<b>はもちろん</b>、 歩[ある]くことさえ 難[むずか]しくなった。
+    Example5_Translation: After getting injured, exercise was out of the question of course, and even walking became difficult.
+    Related_Similar:
+      - grammar: ～だけでなく・～ばかりでなく
+        level: N3
+        note: Neutral way to say "not only A, but also B", whereas ～はもちろん specifically treats A as obvious or taken for granted.
+      - grammar: ～はもとより
+        level: N2
+        note: Formal written equivalent of ～はもちろん ("needless to say A, and also B").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: もちろん
+        level: N4
+        note: Used standalone as an adverb meaning "of course / certainly", rather than attaching to a noun as ～はもちろん to introduce a second item.
+        contrast: もちろん行きます (Of course I'll go) vs. 私はもちろん、家族もみんな行きます (Not only me, of course, but my whole family is going too)
+    Notes:
+    SyllabusRef: n3/wa-mochiron
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review
+
+  - GrammarID: "105_0006"
+    GrammarPoint: ～をはじめ
+    Level: N3
+    Meaning: starting with ~; ~ and other (representative examples); such as ~
+    Formation: N + をはじめ / N + をはじめとして / N + をはじめとする + N
+    Explanation: Introduces one prominent or representative example ("starting with ~") before referring to a larger group of similar items. It is common in news, announcements, and formal explanations, as well as polite everyday speech. Use をはじめとして before a clause and をはじめとする directly before a noun.
+    Example1: この 動物園[どうぶつえん]では、パンダ<b>をはじめ</b>、いろいろな 動物[どうぶつ]を 見[み]ることができます。
+    Example1_Translation: At this zoo, starting with pandas, you can see many different animals.
+    Example2: 東京[とうきょう]<b>をはじめ</b>、 日本[にほん]の 大都市[だいとし]にはたくさんの 電車[でんしゃ]が 走[はし]っている。
+    Example2_Translation: Starting with Tokyo, many trains run in Japan's major cities.
+    Example3: 校長先生[こうちょうせんせい]<b>をはじめとして</b>、 多[おお]くの 先生方[せんせいがた]が 式[しき]に 出席[しゅっせき]しました。
+    Example3_Translation: Starting with the principal, many teachers attended the ceremony.
+    Example4: サッカー<b>をはじめとする</b>さまざまなスポーツが、 世界中[せかいじゅう]で 楽[たの]しまれている。
+    Example4_Translation: Various sports, starting with soccer, are enjoyed all over the world.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～など
+        level: N5
+        note: Lists examples casually ("~ and so on"), whereas ～をはじめ puts the most prominent or representative example first and sounds more formal.
+      - grammar: ～を中心に
+        level: N3
+        note: Means "centered around ~", focusing on the core or hub of an activity rather than citing a leading example in a group.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 初（はじ）めに・初（はじ）めて
+        level: N5
+        note: Adverbs meaning "at first" or "for the first time", rather than the noun-marking expression ～をはじめ ("starting with ~ as a representative example").
+        contrast: 初めに名前を書いてください (Please write your name first) vs. 田中さんをはじめ、全員が賛成した (Starting with Tanaka-san, everyone agreed)
+    Notes:
+    SyllabusRef: n3/o-hajime
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review
+
+  - GrammarID: "105_0007"
+    GrammarPoint: ～なんか・～なんて
+    Level: N3
+    Meaning: things like ~; such a thing as ~ (often showing surprise, humility, or dismissal)
+    Formation: N + なんか・なんて / Clause (plain) + なんて
+    Explanation: Colloquial expression used to suggest an example lightly ("things like ~"), downplay something with humility or dismissal ("someone/something like ~"), or express surprise and disbelief ("to think that ~"). Both ～なんか and ～なんて attach to nouns (replacing は, が, and を); ～なんて also attaches directly to plain-form clauses to react to a surprising fact or statement.
+    Example1: プレゼントには、 花[はな]<b>なんか</b>どうですか。
+    Example1_Translation: For a present, how about something like flowers?
+    Example2: 私[わたし]<b>なんか</b>、まだまだ 経験[けいけん]が 足[た]りない。
+    Example2_Translation: Someone like me still doesn't have nearly enough experience.
+    Example3: うわさ<b>なんて</b>、 気[き]にしないほうがいいですよ。
+    Example3_Translation: You shouldn't worry about things like rumors.
+    Example4: 彼[かれ]が 会社[かいしゃ]を 辞[や]める<b>なんて</b>、まったく 知[し]らなかった。
+    Example4_Translation: To think he's quitting the company—I had no idea at all.
+    Example5: こんな 場所[ばしょ]にきれいな 喫茶店[きっさてん]がある<b>なんて</b>、 驚[おどろ]きました。
+    Example5_Translation: I was surprised that there is such a nice cafe in a place like this.
+    Related_Similar:
+      - grammar: ～など
+        level: N5
+        note: Neutral and slightly more formal equivalent of ～なんか for giving examples ("things like ~"), without the casual or emotional nuance.
+      - grammar: ～とは
+        level: N1
+        note: Expresses surprise at a fact ("to think that ~"), sounding more formal and written than Clause + なんて.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: 何（なん）か
+        level: N5
+        note: Used as an indefinite pronoun meaning "something" (e.g., 何か食べる), rather than the particle ～なんか attaching to a noun to cite an example or downplay it.
+        contrast: 何か飲みませんか (Won't you drink something?) vs. お茶なんかどうですか (How about something like tea?)
+    Notes:
+    SyllabusRef: n3/nanka-nante
+    Tags: JLPT::N3 JLPT::N3::ch05 needs_review

@@ -1,0 +1,272 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "103_0001"
+    GrammarPoint: ～から～にかけて
+    Level: N3
+    Meaning: from ~ through/to ~ (across an approximate span of time or area)
+    Formation: N1（time / place）+ から + N2（time / place）+ にかけて（modifies nouns as にかけての + N）
+    Explanation: Expresses an approximate range or continuous span of time or physical area over which an event, weather pattern, or state occurs, without emphasizing sharp boundaries. Unlike ～から～まで, which marks clear start and end points, ～から～にかけて conveys a looser sense of "from around ~ through ~" and is commonly used for weather, seasons, and geographic stretches. It can also modify a noun with にかけての.
+    Example1: 今夜[こんや]<b>から</b> 明日[あした]の 朝[あさ]<b>にかけて</b>、 強[つよ]い 雨[あめ]が 降[ふ]るでしょう。
+    Example1_Translation: Heavy rain will likely fall from tonight through tomorrow morning.
+    Example2: 毎年[まいとし]、 三月[さんがつ]の 終[お]わり<b>から</b> 四月[しがつ]の 初[はじ]め<b>にかけて</b>、 桜[さくら]が 咲[さ]きます。
+    Example2_Translation: Every year, cherry blossoms bloom from the end of March through the beginning of April.
+    Example3: 駅[えき]の 前[まえ]<b>から</b> 公園[こうえん]<b>にかけて</b>、 古[ふる]い 店[みせ]が 並[なら]んでいる。
+    Example3_Translation: Old shops line the stretch from in front of the station to the park.
+    Example4: 夏[なつ]<b>から</b> 秋[あき]<b>にかけて</b>の 天気[てんき]は 変[か]わりやすい。
+    Example4_Translation: The weather from summer into autumn changes easily.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～から～まで
+        level: N5
+        note: Marks exact, clearly defined start and end points of a time or distance range, whereas ～から～にかけて describes a looser, approximate span.
+      - grammar: ～にわたって
+        level: N2
+        note: Emphasizes the broad extent or entire duration of a span in formal speech and writing, whereas ～から～にかけて simply links an approximate start and end point.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～にかけては
+        level: N2
+        note: Means "when it comes to ~" (highlighting an area of unmatched skill or quality) rather than expressing a range from A to B.
+        contrast: 春から夏にかけて (from spring through summer) vs. 料理にかけては負けない (unbeatable when it comes to cooking)
+    Notes:
+    SyllabusRef: n3/kara-ni-kakete
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0002"
+    GrammarPoint: ～上で (after)
+    Level: N3
+    Meaning: after doing ~; once ~ has been done (as a necessary step)
+    Formation: V-た + 上（うえ）で / N（verbal noun）+ の + 上（うえ）で
+    Explanation: Indicates that the first action is completed as a necessary step, preparation, or basis before carrying out the second action. It is more formal than ～てから and is frequently used in business, official instructions, and careful decision-making (such as checking, discussing, or consulting before deciding). Connect verbal nouns such as 相談 or 確認 with の上で.
+    Example1: 内容[ないよう]をよく<b>確認[かくにん]した 上[うえ]で</b>、サインしてください。
+    Example1_Translation: Please sign after carefully checking the contents.
+    Example2: 両親[りょうしん]と 十分[じゅうぶん]に<b>話[はな]し 合[あ]った 上[うえ]で</b>、 留学[りゅうがく]を 決[き]めた。
+    Example2_Translation: I decided to study abroad after talking it over thoroughly with my parents.
+    Example3: いくつかの 店[みせ]の 値段[ねだん]を<b>比[くら]べた 上[うえ]で</b>、このパソコンを 買[か]った。
+    Example3_Translation: I bought this laptop after comparing prices at several stores.
+    Example4: 家族[かぞく]と 相談[そうだん]<b>の 上[うえ]で</b>、お 返事[へんじ]します。
+    Example4_Translation: I will reply after consulting with my family.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てから
+        level: N5
+        note: The everyday, neutral way to say "after doing ~", whereas ～上で is more formal and emphasizes that the first action is a deliberate prerequisite for the second.
+      - grammar: ～後で
+        level: N4
+        note: Simply expresses temporal sequence ("after ~") without the nuance of careful preparation or formal procedure.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～上で (in / when)
+        level: N3
+        note: Attaches to V-る (dictionary form) or N + の to mean "in the process of doing ~ / for the purpose of ~", rather than "after completing ~".
+        contrast: 確認した上で決める (decide after confirming) vs. 日本で生活する上で必要なこと (things necessary for living in Japan)
+      - grammar: ～上に
+        level: N3
+        note: Means "in addition to / moreover" (adding a second point on top of the first) and uses に instead of で.
+        contrast: よく考えた上で断った (refused after thinking carefully) vs. 安い上に美味しい (cheap, and on top of that, delicious)
+    Notes:
+    SyllabusRef: n3/ue-de-after
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0003"
+    GrammarPoint: ～次第
+    Level: N3
+    Meaning: as soon as ~; immediately upon ~
+    Formation: V-ます-stem + 次第（しだい） / N（する-verb stem）+ 次第（しだい）
+    Explanation: Expresses that the main action will be carried out immediately once the first event is completed. It is more formal and businesslike than ～たらすぐ, and is commonly used in work emails, announcements, and polite promises. The main clause must express a future intention, plan, request, or scheduled action, rather than a past event or involuntary reaction.
+    Example1: 会議[かいぎ]の 時間[じかん]が<b>決[き]まり 次第[しだい]</b>、メールで 連絡[れんらく]します。
+    Example1_Translation: As soon as the meeting time is decided, I will contact you by email.
+    Example2: 新[あたら]しい 住所[じゅうしょ]が<b>分[わ]かり 次第[しだい]</b>、 教[おし]えてください。
+    Example2_Translation: Please let me know as soon as you find out your new address.
+    Example3: 空港[くうこう]に 到着[とうちゃく]<b>次第[しだい]</b>、 電話[でんわ]します。
+    Example3_Translation: As soon as I arrive at the airport, I will call you.
+    Example4: 準備[じゅんび]が<b>でき 次第[しだい]</b>、 発表[はっぴょう]を 始[はじ]める 予定[よてい]だ。
+    Example4_Translation: We plan to start the presentation as soon as preparations are ready.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～たらすぐ
+        level: N4
+        note: The everyday conversational way to say "as soon as ~", whereas ～次第 is formal and mostly limited to future plans or actions.
+      - grammar: ～たとたん(に)
+        level: N3
+        note: Expresses an immediate, often unexpected result in the past ("the moment ~"), whereas ～次第 expresses a deliberate future action taken right after something finishes.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～次第だ・～次第で
+        level: N2
+        note: Attaches to a noun to mean "depends on ~" (or to a clause as 次第だ meaning "that is how things stand"), rather than "as soon as ~".
+        contrast: 到着次第連絡します (I will contact you as soon as I arrive) vs. 結果はその人の努力次第だ (The result depends on that person's effort)
+    Notes:
+    SyllabusRef: n3/shidai
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0004"
+    GrammarPoint: ～たて
+    Level: N3
+    Meaning: just ~; freshly ~ (still in the fresh state of a just-completed action)
+    Formation: V-ます-stem + たて (modifies nouns as ～たての + N)
+    Explanation: Attaches to the ます-stem of a verb to form a noun or modifier indicating that the action was just completed and its fresh, newly-produced state still lingers (such as freshly baked bread, freshly washed laundry, or a newly opened shop). It is mainly used with verbs that leave a tangible or noticeable fresh state—not with every action verb—and commonly appears as ～たての + N or ～たてだ.
+    Example1: この 店[みせ]では、いつも<b>焼[や]きたて</b>のパンが 買[か]えます。
+    Example1_Translation: You can always buy freshly baked bread at this shop.
+    Example2: <b>洗[あら]いたて</b>のタオルは 気持[きも]ちがいい。
+    Example2_Translation: A freshly washed towel feels great.
+    Example3: この 料理[りょうり]は<b>できたて</b>なので、まだ 熱[あつ]いですよ。
+    Example3_Translation: This dish is freshly made, so it's still hot.
+    Example4: 日本[にほん]に<b>来[き]たて</b>のころは、 電車[でんしゃ]の 乗[の]り 方[かた]もわからなかった。
+    Example4_Translation: When I had just come to Japan, I didn't even know how to ride the train.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～たばかり
+        level: N4
+        note: Also means "just did ~", but reflects the speaker's subjective feeling that little time has passed and works with almost any verb, whereas ～たて emphasizes a lingering fresh state and is limited to certain verbs.
+      - grammar: ～たところ
+        level: N4
+        note: Focuses objectively on the exact moment right after an action finished, without the "freshly made / brand-new state" nuance of ～たて.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/tate
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0005"
+    GrammarPoint: ～かける・～かけ
+    Level: N3
+    Meaning: to begin doing ~; to be halfway through ~ (unfinished); to be on the verge of ~
+    Formation: V-ます-stem + かける / V-ます-stem + かけ（だ・の + N）
+    Explanation: Attaches to the ます-stem of a verb to express an action that has started but remains unfinished, or a change that is on the verge of happening. As a verb (～かける), it describes starting something partway through (often before stopping or being interrupted) or almost reaching a state. As a noun or modifier (～かけ / ～かけの + N), it describes something left half-done, such as a half-drunk drink or a half-read book.
+    Example1: 忙[いそが]しくて、その 約束[やくそく]を<b>忘[わす]れかけていました</b>。
+    Example1_Translation: I was so busy that I was on the verge of forgetting that promise.
+    Example2: 彼[かれ]は 何[なに]か<b>言[い]いかけて</b>、やめた。
+    Example2_Translation: He started to say something, then stopped.
+    Example3: テーブルの 上[うえ]に<b>飲[の]みかけ</b>のコーヒーが 置[お]いてあります。
+    Example3_Translation: A half-drunk cup of coffee is sitting on the table.
+    Example4: この 本[ほん]はまだ<b>読[よ]みかけ</b>だから、ここに 置[お]いておいて。
+    Example4_Translation: I'm still halfway through reading this book, so leave it here.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～始める
+        level: N4
+        note: Focuses neutrally on starting an action, whereas ～かける emphasizes that the action was stopped partway through, remains unfinished, or is right on the brink of happening.
+      - grammar: ～途中で・～途中に
+        level: N3
+        note: Expresses being in the middle of an ongoing action or journey, whereas ～かけ highlights the incomplete state left behind (such as 読みかけの本).
+    Related_Opposite:
+      - grammar: ～終わる
+        level: N4
+        note: Expresses finishing an action completely rather than starting it and leaving it unfinished.
+    Related_LookAlike:
+      - grammar: ～かける (directed at someone)
+        level: N4
+        note: In lexicalized compound verbs such as 話しかける or 呼びかける, かける means directing an action toward someone rather than leaving it unfinished.
+        contrast: 何か言いかけてやめた (started to say something and stopped) vs. 知らない人に話しかけた (spoke to a stranger)
+    Notes:
+    SyllabusRef: n3/kakeru-kake
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0006"
+    GrammarPoint: ～きり (since)
+    Level: N3
+    Meaning: since ~ (and nothing has happened or changed since then)
+    Formation: V-た + きり（casual form uses ～っきり）
+    Explanation: Indicates that after the stated past event occurred, the resulting state has continued unchanged—usually meaning an expected follow-up action never happened, so it is typically paired with a negative predicate. It often carries a nuance of disappointment, surprise, or unfinished business. In casual speech, it is frequently pronounced ～っきり.
+    Example1: 去年[きょねん]の 夏[なつ]に<b>会[あ]ったきり</b>、 彼[かれ]からは 何[なに]も 連絡[れんらく]がありません。
+    Example1_Translation: Since we met last summer, I haven't heard anything from him.
+    Example2: 兄[あに]は 今朝[けさ]、 家[いえ]を<b>出[で]たきり</b>、まだ 帰[かえ]ってこない。
+    Example2_Translation: Since leaving the house this morning, my older brother still hasn't come back.
+    Example3: あの 本[ほん]は<b>買[か]ったきり</b>、 一度[いちど]も 読[よ]んでいません。
+    Example3_Translation: Since buying that book, I haven't read it even once.
+    Example4: 友達[ともだち]に 傘[かさ]を<b>貸[か]したっきり</b>、まだ 返[かえ]してもらっていない。
+    Example4_Translation: Since I lent my umbrella to my friend, I still haven't gotten it back.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～て以来
+        level: N3
+        note: Also means "ever since ~", but is more formal and neutral and can describe ongoing positive or negative states, whereas ～きり emphasizes that nothing further happened afterward (usually paired with a negative).
+      - grammar: ～たまま
+        level: N4
+        note: Describes a state remaining unchanged after an action, whereas ～きり focuses on the passage of time since a one-off event without any follow-up.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～きり (only)
+        level: N3
+        note: Attaches to nouns or counters (such as 二人きり or これきり) to mean "only / just ~" rather than "since doing ~".
+        contrast: 去年会ったきり連絡がない (no contact since we met last year) vs. 二人きりで話す (talk with just the two of us)
+    Notes:
+    SyllabusRef: n3/kiri-since
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0007"
+    GrammarPoint: ～ところだった
+    Level: N3
+    Meaning: almost did ~; was just about to ~ (narrowly avoided an undesirable outcome)
+    Formation: V-る + ところだった（often paired with もう少しで or あぶなく）
+    Explanation: Expresses that something—usually an undesirable event, accident, or mistake—almost happened, but was narrowly avoided at the last moment. It is very commonly paired with adverbs like もう少しで ("just a little more and ~") or あぶなく ("narrowly / nearly"), or with a counterfactual conditional like ～なかったら～ところだった ("if not for ~, I would have ..."), to emphasize the close call.
+    Example1: もう 少[すこ]しで 電車[でんしゃ]に 傘[かさ]を<b>忘[わす]れるところでした</b>。
+    Example1_Translation: I almost forgot my umbrella on the train.
+    Example2: あぶなく 会議[かいぎ]に<b>遅刻[ちこく]するところだった</b>。
+    Example2_Translation: I was almost late for the meeting.
+    Example3: 急[いそ]いでいたので、 間違[まちが]ったバスに<b>乗[の]るところでした</b>。
+    Example3_Translation: Because I was in a hurry, I almost got on the wrong bus.
+    Example4: 友達[ともだち]が 教[おし]えてくれなかったら、 大切[たいせつ]な 書類[しょるい]を<b>捨[す]てるところだった</b>。
+    Example4_Translation: If my friend hadn't told me, I would have thrown away an important document.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～かける
+        level: N3
+        note: Also expresses being on the verge of something happening, but can describe ongoing or started changes (e.g., 忘れかけている), whereas ～ところだった specifically looks back in relief at a close call that did not happen.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ところだ (stage of action)
+        level: N4
+        note: In the non-past (V-る / V-ている / V-た + ところだ), marks the current stage of an action rather than a narrowly avoided past event.
+        contrast: もう少しで忘れるところだった (I almost forgot) vs. 今から出かけるところだ (I am just about to head out)
+      - grammar: ～たところ (discovery)
+        level: N3
+        note: Uses V-た + ところ as a clause connector meaning "when I tried doing ~, I discovered that ...", rather than expressing a close call.
+        contrast: 乗るところだった (I almost got on) vs. 調べてみたところ、間違いが見つかった (When I checked, I found a mistake)
+    Notes:
+    SyllabusRef: n3/tokoro-datta
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review
+
+  - GrammarID: "103_0008"
+    GrammarPoint: ～と…た・～たら…た・～たところ (discovery)
+    Level: N3
+    Meaning: when I did ~, I discovered/found that ~ (unexpected realization or result)
+    Formation: V-る + と + (past realization) / V-たら + (past realization) / V-た + ところ + (past result)
+    Explanation: Expresses a discovery, unexpected observation, or resulting outcome that became clear right after doing the first action. Both ～と and ～たら can introduce a surprising realization in a past narrative (with ～たら feeling slightly more conversational), while ～たところ is more formal and typically follows a deliberate action such as asking, checking, or trying something to report the resulting outcome.
+    Example1: 窓[まど]を<b>開[あ]けると</b>、 外[そと]は 雪[ゆき]だった。
+    Example1_Translation: When I opened the window, there was snow outside.
+    Example2: 家[いえ]に<b>帰[かえ]ると</b>、 机[つくえ]の 上[うえ]に 手紙[てがみ]が 置[お]いてありました。
+    Example2_Translation: When I got home, there was a letter left on the desk.
+    Example3: 駅[えき]に<b>着[つ]いたら</b>、もう 電車[でんしゃ]は 出[で]ていました。
+    Example3_Translation: When I arrived at the station, the train had already left.
+    Example4: 先生[せんせい]に<b>相談[そうだん]したところ</b>、いいアドバイスをもらいました。
+    Example4_Translation: When I consulted the teacher, I received good advice.
+    Example5: もう 一度[いちど]<b>調[しら]べてみたところ</b>、 計算[けいさん]の 間違[まちが]いが 見[み]つかった。
+    Example5_Translation: When I tried checking once more, I found a calculation mistake.
+    Related_Similar:
+      - grammar: ～てみると
+        level: N4
+        note: Also introduces a discovery made after trying an action ("when I tried ~, I found ..."), and is very close in nuance to ～てみたところ.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～と・～たら (conditional)
+        level: N4
+        note: Expresses a general rule, natural consequence, or hypothetical "if/when" condition rather than a past narrative discovery.
+        contrast: 窓を開けると、外は雪だった (When I opened the window, there was snow outside) vs. このボタンを押すと、ドアが開きます (If you press this button, the door opens)
+      - grammar: ～たところだ (just finished)
+        level: N4
+        note: At the end of a sentence with だ/です, means "have just finished doing ~" rather than connecting to a discovered result.
+        contrast: 調べたところ、間違いが見つかった (When I checked, I found a mistake) vs. 今、調べ終わったところだ (I have just finished checking now)
+    Notes:
+    SyllabusRef: n3/to-tara-ta-tokoro-discovery
+    Tags: JLPT::N3 JLPT::N3::ch03 needs_review

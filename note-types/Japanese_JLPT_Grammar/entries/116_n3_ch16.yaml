@@ -1,0 +1,141 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "116_0001"
+    GrammarPoint: ～ものだ
+    Level: N3
+    Meaning: it is natural that ~; should / ought to ~; used to ~ (nostalgia)
+    Formation: "V-plain / い-adj / な-adj + な + ものだ (negative advice: V-dict + ものではない; nostalgic past: V-た + ものだ)"
+    Explanation: "Expresses several related nuances depending on context and verb tense: (1) a general truth, natural tendency, or heartfelt observation about how things are (V-dict / V-ない / い-adj / な-adj + な + ものだ); (2) social common sense or mild moral advice about what one should or shouldn't do (V-dict + ものだ / ものではない); and (3) a nostalgic memory of a past habit meaning \"used to ~\" (V-た + ものだ). It sounds softer and more reflective than direct obligations like ～べきだ."
+    Example1: 子[こ]どもの 成長[せいちょう]は 本当[ほんとう]に 早[はや]い<b>ものです</b>ね。
+    Example1_Translation: It's remarkable how fast children grow up, isn't it?
+    Example2: 人[ひと]との 約束[やくそく]は 必[かなら]ず 守[まも]る<b>ものだ</b>。
+    Example2_Translation: You are supposed to always keep your promises with others.
+    Example3: 人[ひと]の 悪口[わるくち]を 言[い]う<b>ものではありません</b>。
+    Example3_Translation: One shouldn't speak ill of other people.
+    Example4: 子[こ]どものころ、 夏休[なつやす]みにはよく 祖父[そふ]の 家[いえ]へ 行[い]った<b>ものだ</b>。
+    Example4_Translation: When I was a child, I often used to go to my grandfather's house during summer vacation.
+    Example5: 海外[かいがい]で 一人[ひとり]で 暮[く]らすのは 最初[さいしょ]は 不安[ふあん]<b>なものです</b>。
+    Example5_Translation: Living alone abroad is naturally unsettling at first.
+    Related_Similar:
+      - grammar: ～べきだ
+        level: N3
+        note: Expresses a stronger, more direct obligation or recommendation, whereas ～ものだ appeals more gently to general common sense or social norms.
+      - grammar: ～ことだ
+        level: N3
+        note: Gives concrete advice for a specific goal or situation, whereas ～ものだ states broad general truths, social norms, or nostalgic habits.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～もの・～もん (reason)
+        level: N3
+        note: Appears at the end of a casual spoken sentence to give a personal excuse or reason ("because ~"), rather than expressing a general truth, norm, or nostalgia.
+        contrast: 子どもは泣くものだ (It is natural for children to cry) vs. 痛かったんだもの (Because it hurt!)
+      - grammar: ～ものなら
+        level: N2
+        note: Sets up a hypothetical or unlikely condition ("if one possibly could ~"), rather than describing a general truth or past habit.
+        contrast: よく泳いだものだ (used to swim often) vs. 泳げるものなら泳いでみたい (if I could possibly swim, I'd like to try)
+    Notes:
+    SyllabusRef: n3/mono-da
+    Tags: JLPT::N3 JLPT::N3::ch16 needs_review
+
+  - GrammarID: "116_0002"
+    GrammarPoint: ～もの・～もん (reason)
+    Level: N3
+    Meaning: because ~; after all ~ (casual excuse or subjective reason)
+    Formation: "Plain form (V / い-adj / な-adj + だ / N + だ / ～んだ) + もの / もん; soft polite: V-ます / ～です / ～んです + もの (often preceded by だって)"
+    Explanation: Used at the end of a sentence in spoken Japanese to give a personal reason, excuse, or justification from a subjective point of view. It frequently pairs with だって at the beginning of the sentence when defending oneself or complaining slightly. ～もん is casual and intimate (sometimes sounding childish or playful), while ～もの is softer and can also follow polite forms (～ます / ～です / ～んです) in gentle polite conversation, though neither form is used in formal writing.
+    Example1: だって、 昨日[きのう]は 仕事[しごと]が 忙[いそが]しくて 寝[ね]られなかった<b>もの</b>。
+    Example1_Translation: Well, because work was so busy yesterday that I couldn't sleep.
+    Example2: 「どうして 買[か]わなかったの？」「だって、お 金[かね]が 足[た]りなかった<b>もん</b>。」
+    Example2_Translation: "\"Why didn't you buy it?\" \"Well, because I didn't have enough money!\""
+    Example3: 泣[な]いても 仕方[しかた]ないよ。まだ 子[こ]ども<b>だもん</b>。
+    Example3_Translation: You can't help it if they cry. They're still a child, after all.
+    Example4: そんなに 怒[おこ]らないでください。 本当[ほんとう]に 知[し]らなかったんです<b>もの</b>。
+    Example4_Translation: Please don't get so angry. It's because I really didn't know!
+    Example5: コートを 着[き]ていくよ。 外[そと]はすごく 寒[さむ]い<b>もん</b>。
+    Example5_Translation: I'm going to wear a coat. It's freezing outside, after all.
+    Related_Similar:
+      - grammar: ～から
+        level: N5
+        note: The standard, neutral conjunction for stating a cause or reason, whereas ～もの・～もん is spoken, emotional, and sounds like a personal excuse.
+      - grammar: ～ものだから・～ものですから
+        level: N3
+        note: Used mid-sentence to give a humble excuse or explain an unavoidable circumstance; ～ものですから serves as a polite conversational counterpart.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ものだ
+        level: N3
+        note: Expresses a general truth, social norm, or nostalgic past habit rather than a subjective excuse or reason in conversation.
+        contrast: 子どもはよく泣くものだ (Children naturally cry a lot) vs. 痛かったんだもの (Because it hurt!)
+    Notes:
+    SyllabusRef: n3/mono-mon-reason
+    Tags: JLPT::N3 JLPT::N3::ch16 needs_review
+
+  - GrammarID: "116_0003"
+    GrammarPoint: ～のだから
+    Level: N3
+    Meaning: because ~ (as is obvious/known); since ~
+    Formation: "V-plain / い-adj / な-adj + な / N + な + のだから (spoken: ～んだから; polite: ～のですから / ～んですから)"
+    Explanation: Combines the explanatory のだ with から to present a fact that is already obvious or known to both the speaker and listener as the basis for a strong judgment, advice, request, encouragement, or mild reproach in the following clause. Because the premise is treated as indisputable, the main clause commonly expresses what someone should do, ought to feel, or can naturally expect. In everyday speech, ～んだから and ～んですから are widely used.
+    Example1: もう 大人[おとな]<b>なのだから</b>、 自分[じぶん]のことは 自分[じぶん]で 決[き]めなさい。
+    Example1_Translation: Since you're an adult now, make your own decisions.
+    Example2: せっかく 日本[にほん]に 来[き]た<b>のだから</b>、いろいろな 場所[ばしょ]へ 行[い]ってみましょう。
+    Example2_Translation: Since we came all the way to Japan, let's visit various places.
+    Example3: 明日[あした]は 朝[あさ]が 早[はや]い<b>んだから</b>、もう 寝[ね]たほうがいいよ。
+    Example3_Translation: Since you have an early morning tomorrow, you'd better go to sleep now.
+    Example4: まだ 時間[じかん]がある<b>んですから</b>、そんなに 急[いそ]がなくても 大丈夫[だいじょうぶ]ですよ。
+    Example4_Translation: Since we still have time, there's no need to rush so much.
+    Example5: この 道[みち]は 夜[よる]になると 危険[きけん]<b>なのだから</b>、 一人[ひとり]で 歩[ある]かないでください。
+    Example5_Translation: Since this road becomes dangerous at night, please don't walk alone.
+    Related_Similar:
+      - grammar: ～から
+        level: N5
+        note: States a reason neutrally, whereas ～のだから emphasizes a shared or obvious fact to urge, persuade, or mildly criticize the listener.
+      - grammar: ～以上（は）
+        level: N2
+        note: Expresses strong resolve or obligation based on an established commitment ("now that ~"), sounding more formal and resolute than ～のだから.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のことだから
+        level: N3
+        note: Attaches specifically to a person noun (N のことだから) to make a conjecture based on that person's known character, rather than citing a general known fact.
+        contrast: 彼は真面目なのだから合格するはずだ (Since he is diligent, he should pass) vs. 彼のことだから合格するはずだ (Knowing him, he's bound to pass)
+      - grammar: ～ものだから
+        level: N3
+        note: Explains an unavoidable or unintended cause or excuse for an outcome, rather than citing an obvious fact to advise or urge someone.
+        contrast: 雨が降っているのだから傘を持っていこう (Since it's raining, let's take an umbrella) vs. 急に雨が降ってきたものだから濡れてしまった (Because it suddenly started raining, I got wet)
+    Notes:
+    SyllabusRef: n3/no-da-kara
+    Tags: JLPT::N3 JLPT::N3::ch16 needs_review
+
+  - GrammarID: "116_0004"
+    GrammarPoint: ～のことだから
+    Level: N3
+    Meaning: knowing ~; because it's ~ (we're talking about), I'm sure ~
+    Formation: N (person) + のことだから
+    Explanation: Attaches to a noun referring to a specific person (or close group) whose personality or habits the speaker knows well, in order to make a confident guess about what they will do or have probably done. Because it expresses a character-based conjecture, the main clause almost always ends with an inferential or emphatic expression such as ～はずだ, ～に違いない, ～だろう / ～でしょう, or きっと～. It is not used for oneself or for someone the speaker does not know.
+    Example1: 真面目[まじめ]な 田中[たなか]さん<b>のことだから</b>、きっと 時間[じかん]どおりに 来[く]るはずだ。
+    Example1_Translation: Knowing how serious Tanaka is, he's sure to arrive on time.
+    Example2: いつも 遅刻[ちこく]する 弟[おとうと]<b>のことだから</b>、 今日[きょう]も 間[ま]に 合[あ]わないでしょう。
+    Example2_Translation: Knowing my little brother who is always late, he probably won't make it on time today either.
+    Example3: 料理[りょうり]が 得意[とくい]な 母[はは]<b>のことだから</b>、もうおいしい 晩[ばん]ごはんを 作[つく]って 待[ま]っているに 違[ちが]いない。
+    Example3_Translation: Knowing my mother, who is great at cooking, she must be waiting with a delicious dinner already made.
+    Example4: 優[やさ]しい 佐藤[さとう]さん<b>のことだから</b>、 困[こま]ったときにきっと 助[たす]けてくれますよ。
+    Example4_Translation: Knowing how kind Sato is, they will surely help you when you're in trouble.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～のだから
+        level: N3
+        note: Attaches to verbs, adjectives, and nouns (N なのだから) to cite a known fact or situation, whereas ～のことだから attaches only to a person noun to express a character-based guess.
+        contrast: 彼女は優しいのだから相談しよう (Since she is kind, let's consult her) vs. 彼女のことだからきっと手伝ってくれるはずだ (Knowing her, she's sure to help us)
+      - grammar: ～ことから
+        level: N3
+        note: Indicates the factual clue, reason, or origin behind a judgment or name ("from the fact that ~"), rather than making a character-based guess about a person.
+        contrast: 彼のことだから遅れるだろう (Knowing him, he'll probably be late) vs. 道が濡れていることから雨が降ったとわかる (From the fact that the road is wet, you can tell it rained)
+    Notes:
+    SyllabusRef: n3/no-koto-da-kara
+    Tags: JLPT::N3 JLPT::N3::ch16 needs_review

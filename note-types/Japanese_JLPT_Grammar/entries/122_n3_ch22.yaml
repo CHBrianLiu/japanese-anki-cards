@@ -1,0 +1,144 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "122_0001"
+    GrammarPoint: ～合う
+    Level: N3
+    Meaning: do together; do to each other
+    Formation: V-ます-stem + 合う
+    Explanation: Attached to a verb, 合う expresses an action performed mutually or together by two or more participants. The combined verb behaves as a godan verb; the exact sense depends on the verb it joins.
+    Example1: 困[こま]ったときは、 友達[ともだち]と<b>助[たす]け 合[あ]います</b>。
+    Example1_Translation: When we have trouble, my friends and I help each other.
+    Example2: 二人[ふたり]は 顔[かお]を 見合[みあ]わせて、<b>笑[わら]い 合[あ]った</b>。
+    Example2_Translation: The two looked at each other and laughed together.
+    Example3: 家族[かぞく]で 旅行[りょこう]の 予定[よてい]を<b>話[はな]し 合[あ]いました</b>。
+    Example3_Translation: My family discussed our travel plans together.
+    Example4: 久[ひさ]しぶりに 会[あ]った 友人[ゆうじん]と、 写真[しゃしん]を<b>見[み]せ 合[あ]った</b>。
+    Example4_Translation: A friend I hadn't seen in a long time and I showed each other photos.
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/au
+    Tags: JLPT::N3 JLPT::N3::ch22 needs_review
+
+  - GrammarID: "122_0002"
+    GrammarPoint: ～上がる・～上げる
+    Level: N3
+    Meaning: finish; be finished
+    Formation: V-ます-stem + 上がる / 上げる
+    Explanation: These compound verbs often express completion of an action or its resulting finished state. 上げる typically presents an agent finishing something, while 上がる typically describes something becoming finished; not every verb freely combines with both.
+    Example1: 母[はは]は 朝[あさ]までにセーターを<b>編[あ]み 上[あ]げました</b>。
+    Example1_Translation: My mother finished knitting the sweater by morning.
+    Example2: 新[あたら]しい 橋[はし]がやっと<b>出来[でき] 上[あ]がった</b>。
+    Example2_Translation: The new bridge was finally completed.
+    Example3: 原稿[げんこう]を<b>書[か]き 上[あ]げた</b>ので、 先生[せんせい]に 送[おく]った。
+    Example3_Translation: I finished writing the manuscript and sent it to my teacher.
+    Example4: ご 飯[はん]が<b>炊[た]き 上[あ]がりました</b>から、どうぞ 食[た]べてください。
+    Example4_Translation: The rice has finished cooking, so please help yourself.
+    Related_Similar:
+      - grammar: ～切る
+        level: N3
+        note: Emphasizes carrying an action through completely, sometimes despite difficulty; ～上げる often emphasizes producing a finished result.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/agaru-ageru
+    Tags: JLPT::N3 JLPT::N3::ch22 needs_review
+
+  - GrammarID: "122_0003"
+    GrammarPoint: ～切る
+    Level: N3
+    Meaning: do completely; finish doing
+    Formation: V-ます-stem + 切る
+    Explanation: Expresses completing an action fully, often suggesting that doing so takes effort or uses up what is available. In 言い切る it can also mean stating something categorically. It attaches to selected verbs and conjugates as a godan verb.
+    Example1: 長[なが]い 小説[しょうせつ]を 一週間[いっしゅうかん]で<b>読[よ]み 切[き]りました</b>。
+    Example1_Translation: I finished reading the long novel in one week.
+    Example2: 昨日[きのう] 買[か]ったパンはもう 全部[ぜんぶ]<b>食[た]べ 切[き]った</b>。
+    Example2_Translation: I've already eaten all the bread I bought yesterday.
+    Example3: 雨[あめ]の 中[なか]、 最後[さいご]まで<b>走[はし]り 切[き]りました</b>。
+    Example3_Translation: I ran all the way to the end in the rain.
+    Example4: 彼[かれ]は 会議[かいぎ]で 自分[じぶん]の 意見[いけん]を<b>言[い]い 切[き]った</b>。
+    Example4_Translation: At the meeting, he stated his opinion with complete certainty.
+    Related_Similar:
+      - grammar: ～上げる
+        level: N3
+        note: Often emphasizes completing a finished product; ～切る emphasizes doing something completely.
+    Related_Opposite:
+      - grammar: ～切れない
+        level: N3
+        note: Expresses inability to complete an action, often because there is too much to do.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/kiru
+    Tags: JLPT::N3 JLPT::N3::ch22 needs_review
+
+  - GrammarID: "122_0004"
+    GrammarPoint: ～切れない
+    Level: N3
+    Meaning: cannot do completely; cannot finish
+    Formation: V-ます-stem + 切れない
+    Explanation: Expresses inability to finish an action or deal with all of something, often because the quantity is too great. It is the negative potential form of the completion compound ～切る.
+    Example1: 料理[りょうり]が 多[おお]すぎて、 一人[ひとり]では<b>食[た]べ 切[き]れません</b>。
+    Example1_Translation: There's too much food for one person to finish.
+    Example2: 今日[きょう]は 本[ほん]を 全部[ぜんぶ]<b>読[よ]み 切[き]れなかった</b>。
+    Example2_Translation: I couldn't finish reading the whole book today.
+    Example3: この 小[ちい]さなかばんには 荷物[にもつ]を<b>入[い]れ 切[き]れません</b>。
+    Example3_Translation: I can't fit all the luggage into this small bag.
+    Example4: 旅行[りょこう]の 思[おも]い 出[で]は 一言[ひとこと]では<b>話[はな]し 切[き]れない</b>。
+    Example4_Translation: I can't tell you all about my travel memories in a few words.
+    Related_Similar:
+    Related_Opposite:
+      - grammar: ～切る
+        level: N3
+        note: Expresses carrying an action through completely rather than being unable to finish it.
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/kirenai
+    Tags: JLPT::N3 JLPT::N3::ch22 needs_review
+
+  - GrammarID: "122_0005"
+    GrammarPoint: ～込む
+    Level: N3
+    Meaning: go into; do deeply or thoroughly
+    Formation: V-ます-stem + 込む
+    Explanation: Combines with particular verbs to express movement inward, depth, or sustained involvement in an action. The meaning depends on the compound verb, so learn common combinations individually.
+    Example1: 雨[あめ]が 降[ふ]ってきたので、 店[みせ]に<b>駆[か]け 込[こ]みました</b>。
+    Example1_Translation: It started raining, so I rushed into a shop.
+    Example2: 子供[こども]たちは 車[くるま]に<b>乗[の]り 込[こ]んだ</b>。
+    Example2_Translation: The children climbed into the car.
+    Example3: 彼[かれ]は 椅子[いす]に 座[すわ]って、 深[ふか]く<b>考[かんが]え 込[こ]んでいました</b>。
+    Example3_Translation: He was sitting in a chair, deep in thought.
+    Example4: この 辞書[じしょ]を 長年[ながねん]<b>使[つか]い 込[こ]んだ</b>ので、 表紙[ひょうし]が 古[ふる]くなった。
+    Example4_Translation: I used this dictionary extensively over many years, so its cover became worn.
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/komu
+    Tags: JLPT::N3 JLPT::N3::ch22 needs_review
+
+  - GrammarID: "122_0006"
+    GrammarPoint: ～っぱなし
+    Level: N3
+    Meaning: leave as is; keep doing without stopping
+    Formation: V-ます-stem + っぱなし
+    Explanation: Describes an action whose result is left in place, often carelessly, or an action continuing without a break. It is informal and often carries a critical or troublesome nuance.
+    Example1: 窓[まど]を<b>開[あ]けっぱなし</b>で 出[で]かけてしまいました。
+    Example1_Translation: I went out and left the window open.
+    Example2: 弟[おとうと]は 電気[でんき]を<b>つけっぱなし</b>にして 寝[ね]た。
+    Example2_Translation: My younger brother went to sleep leaving the light on.
+    Example3: 朝[あさ]からずっと<b>立[た]ちっぱなし</b>で、 足[あし]が 痛[いた]いです。
+    Example3_Translation: I've been standing continuously since this morning, and my feet hurt.
+    Example4: あの 人[ひと]は 会議中[かいぎちゅう]、ずっと<b>話[はな]しっぱなし</b>だった。
+    Example4_Translation: That person kept talking throughout the meeting.
+    Related_Similar:
+      - grammar: ～たまま
+        level: N4
+        note: Describes a state remaining unchanged; ～っぱなし often suggests neglect or uninterrupted continuation.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/ppanashi
+    Tags: JLPT::N3 JLPT::N3::ch22 needs_review

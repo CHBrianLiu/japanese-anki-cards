@@ -1,0 +1,194 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "121_0001"
+    GrammarPoint: ～ずに
+    Level: N3
+    Meaning: without doing ~
+    Formation: "V-ない-stem + ずに (irregular: する → せずに, 来る → こずに)"
+    Explanation: Means "without doing A, (do B)" and serves as a slightly more formal or written counterpart to ～ないで. It attaches to the ない-stem of a verb, except that する becomes せずに and 来る（くる） becomes 来ずに（こずに）. It commonly expresses skipping an expected preparatory step or doing one action instead of another.
+    Example1: 今朝[けさ]は 朝[あさ]ごはんを<b>食[た]べずに</b>、 会社[かいしゃ]へ 行[い]きました。
+    Example1_Translation: This morning I went to work without eating breakfast.
+    Example2: 辞書[じしょ]を<b>使[つか]わずに</b>この 新聞[しんぶん]を 読[よ]んでみました。
+    Example2_Translation: I tried reading this newspaper without using a dictionary.
+    Example3: 彼[かれ]は 連絡[れんらく]も<b>せずに</b> 急[きゅう]に 帰[かえ]ってしまった。
+    Example3_Translation: He suddenly went home without even getting in touch.
+    Example4: 天気予報[てんきよほう]を 見[み]なかったので、 傘[かさ]を<b>持[も]たずに</b> 出[で]かけた。
+    Example4_Translation: Because I didn't check the weather forecast, I went out without taking an umbrella.
+    Example5: 彼女[かのじょ]は 会議[かいぎ]に<b>来[こ]ずに</b>、メールで 意見[いけん]を 送[おく]ってきました。
+    Example5_Translation: She sent her opinion by email without coming to the meeting.
+    Related_Similar:
+      - grammar: ～ないで
+        level: N4
+        note: Everyday spoken equivalent meaning "without doing ~"; ～ずに sounds slightly more formal or written, and unlike ～ないで, ～ずに cannot be followed by ください.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ずにはいられない
+        level: N3
+        note: Builds on ～ずに with はいられない to express an uncontrollable urge ("cannot help doing ~") rather than doing one action without doing another.
+        contrast: 笑わずに話を聞いた (listened without laughing) vs. 笑わずにはいられなかった (couldn't help laughing)
+    Notes:
+    SyllabusRef: n3/zu-ni
+    Tags: JLPT::N3 JLPT::N3::ch21 needs_review
+
+  - GrammarID: "121_0002"
+    GrammarPoint: ～ずにはいられない
+    Level: N3
+    Meaning: cannot help doing ~; cannot resist doing ~
+    Formation: "V-ない-stem + ずにはいられない (irregular: する → せずにはいられない, 来る → こずにはいられない)"
+    Explanation: Expresses an internal emotional compulsion or strong reaction that makes it impossible to refrain from doing something—literally "cannot stay without doing ~". It pairs with verbs describing natural reactions or irresistible urges (such as laughing, crying, worrying, or speaking up), rather than external rules or physical impossibility. As with ～ずに, する becomes せずにはいられない.
+    Example1: その 映画[えいが]の 最後[さいご]のシーンを 見[み]て、<b>泣[な]かずにはいられませんでした</b>。
+    Example1_Translation: Watching the final scene of that movie, I couldn't help crying.
+    Example2: あんなおもしろい 話[はなし]を 聞[き]いたら、 誰[だれ]でも<b>笑[わら]わずにはいられない</b>。
+    Example2_Translation: Anyone who hears a story that funny can't help laughing.
+    Example3: 夜[よる]になっても 弟[おとうと]が 帰[かえ]らないので、<b>心配[しんぱい]せずにはいられません</b>。
+    Example3_Translation: Even though it has gotten dark, my younger brother hasn't come home, so I can't help worrying.
+    Example4: わからない 言葉[ことば]を 見[み]つけると、すぐ 辞書[じしょ]で<b>調[しら]べずにはいられない</b>。
+    Example4_Translation: Whenever I come across a word I don't know, I can't help looking it up in the dictionary right away.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～ないではいられない
+        level: N2
+        note: Nearly identical meaning ("cannot help doing ~"), but slightly more conversational than ～ずにはいられない.
+      - grammar: ～てたまらない
+        level: N3
+        note: Expresses an unbearable degree of a feeling or physical sensation (typically with adjectives or ～たい), whereas ～ずにはいられない expresses an irresistible urge to perform an action.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ずに
+        level: N3
+        note: Simply means "without doing ~", whereas adding はいられない flips the meaning to "cannot help doing ~" through double negation.
+        contrast: 泣かずに話した (spoke without crying) vs. 泣かずにはいられなかった (couldn't help crying)
+    Notes:
+    SyllabusRef: n3/zu-ni-wa-irarenai
+    Tags: JLPT::N3 JLPT::N3::ch21 needs_review
+
+  - GrammarID: "121_0003"
+    GrammarPoint: ～ようがない
+    Level: N3
+    Meaning: there is no way to ~; it is impossible to ~
+    Formation: "V-ます-stem + ようがない (also ～ようもない; する → しようがない)"
+    Explanation: Means "there is no method or means to do ~" and expresses practical impossibility even if one wants to act. It combines the noun よう ("way/method", similar to ～方（かた）) with がない ("there is no"). The emphatic variant ～ようもない means "not even a way to ~", and しようがない (often contracted to しょうがない in speech) is a common set phrase meaning "it can't be helped".
+    Example1: これだけ 情報[じょうほう]が 少[すく]ないと、 原因[げんいん]を<b>調[しら]べようがありません</b>。
+    Example1_Translation: With this little information, there is no way to investigate the cause.
+    Example2: 鍵[かぎ]をなくしてしまったので、 部屋[へや]に<b>入[はい]りようがない</b>。
+    Example2_Translation: I lost my key, so there is no way to get into the room.
+    Example3: この 景色[けしき]の 美[うつく]しさは、 言葉[ことば]では<b>言[い]いようがありません</b>。
+    Example3_Translation: The beauty of this scenery is impossible to put into words.
+    Example4: こんなに 字[じ]が 小[ちい]さくて 汚[きたな]いと、<b>読[よ]みようもありません</b>。
+    Example4_Translation: When the handwriting is this small and messy, there isn't even a way to read it.
+    Example5: 台風[たいふう]で 試合[しあい]が 中止[ちゅうし]になったのだから、<b>しようがない</b>。
+    Example5_Translation: The match was canceled because of the typhoon, so there is nothing to be done about it.
+    Related_Similar:
+      - grammar: ～わけにはいかない
+        level: N3
+        note: Expresses impossibility due to social rules, obligations, or common sense, whereas ～ようがない means there is literally no practical method or means.
+      - grammar: ～方
+        level: N4
+        note: Shares the V-ます-stem + "way of doing ~" pattern, but ～方 is an everyday noun for methods while ～ようがない specifically negates the existence of any possible way.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～ようとする
+        level: N3
+        note: Attaches to the volitional form (～よう) to mean "try to ~" or "be about to ~", whereas ～ようがない attaches to the V-ます-stem to mean "no way to ~".
+        contrast: 調べようとする (try to investigate) vs. 調べようがない (no way to investigate)
+    Notes:
+    SyllabusRef: n3/you-ga-nai
+    Tags: JLPT::N3 JLPT::N3::ch21 needs_review
+
+  - GrammarID: "121_0004"
+    GrammarPoint: ～っこない
+    Level: N3
+    Meaning: there is no way ~; definitely cannot ~; not a chance of ~
+    Formation: V-ます-stem + っこない (potential verb stems are also common)
+    Explanation: A casual, spoken expression used to strongly deny the possibility of something happening based on the speaker's own conviction ("no way that could happen"). It attaches to the ます-stem of a verb and conjugates like an い-adjective (for example, ～っこなかった or ～っこないよ). Because it sounds blunt and colloquial, it belongs in informal conversation rather than formal writing or polite speech to superiors.
+    Example1: そんな 難[むずか]しい 仕事[しごと]、 一人[ひとり]では<b>できっこない</b>よ。
+    Example1_Translation: There's no way one person can do such a difficult job.
+    Example2: まだ 始[はじ]めたばかりなんだから、プロの 選手[せんしゅ]に<b>勝[か]てっこない</b>。
+    Example2_Translation: Since I've only just started, there's no way I can beat a professional player.
+    Example3: 道[みち]がこんなに 混[こ]んでいるから、 九時[くじ]までに<b>間[ま]に 合[あ]いっこない</b>。
+    Example3_Translation: The road is this crowded, so there's no chance we'll make it by nine.
+    Example4: あんなに 怒[おこ]っていたから、 彼[かれ]は 今日[きょう]の 集[あつ]まりに<b>現[あらわ]れっこない</b>と 思[おも]いますよ。
+    Example4_Translation: Because he was that angry, I think there's no way he'll show up at today's gathering.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～はずがない
+        level: N4
+        note: Expresses the speaker's judgment that something is impossible and works in a broader range of registers than the casual, emphatic ～っこない.
+      - grammar: ～わけがない
+        level: N3
+        note: Strongly denies a possibility based on the speaker's judgment and is more neutral in register than the colloquial ～っこない.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/kko-nai
+    Tags: JLPT::N3 JLPT::N3::ch21 needs_review
+
+  - GrammarID: "121_0005"
+    GrammarPoint: ～ようとする
+    Level: N3
+    Meaning: to try to ~; to be about to ~
+    Formation: V-volitional (～おう・～よう) + とする
+    Explanation: Has two core uses depending on the verb and context. With intentional action verbs, it means "try to do ~" or "make an effort to do ~" (often describing an attempt that is interrupted or ongoing). With non-volitional verbs or time-sensitive moments—especially as ～ようとしている or ～ようとしたとき—it means "be about to ~" or "be on the verge of ~".
+    Example1: 家[いえ]を<b>出[で]ようとした</b>とき、 急[きゅう]に 雨[あめ]が 降[ふ]り 出[だ]しました。
+    Example1_Translation: Just as I was about to leave the house, it suddenly started to rain.
+    Example2: 重[おも]い 荷物[にもつ]を 一人[ひとり]で<b>持[も]ち 上[あ]げようとした</b>が、 動[うご]かなかった。
+    Example2_Translation: I tried to lift the heavy luggage by myself, but it wouldn't budge.
+    Example3: 春[はる]になり、 公園[こうえん]の 桜[さくら]がもうすぐ<b>咲[さ]こうとしています</b>。
+    Example3_Translation: Spring has arrived, and the cherry blossoms in the park are just about to bloom.
+    Example4: 彼女[かのじょ]はいつも 相手[あいて]の 気持[きも]ちを<b>理解[りかい]しようとしている</b>。
+    Example4_Translation: She is always trying to understand the other person's feelings.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～てみる
+        level: N4
+        note: Means "try doing ~ to see what happens" (actually performing the action as a test), whereas ～ようとする means attempting or intending to do something without necessarily succeeding.
+    Related_Opposite:
+      - grammar: ～ようとしない
+        level: N3
+        note: Negative counterpart expressing a deliberate refusal or complete lack of effort to do something ("does not even try to ~").
+    Related_LookAlike:
+      - grammar: ～ようがない
+        level: N3
+        note: Attaches to the V-ます-stem to mean "there is no way to ~", whereas ～ようとする attaches to the volitional form to mean "try to ~" or "be about to ~".
+        contrast: 答えようとした (tried to answer) vs. 答えようがない (no way to answer)
+    Notes:
+    SyllabusRef: n3/you-to-suru
+    Tags: JLPT::N3 JLPT::N3::ch21 needs_review
+
+  - GrammarID: "121_0006"
+    GrammarPoint: ～ようとしない
+    Level: N3
+    Meaning: not try to ~; refuse to ~; show no willingness to ~
+    Formation: V-volitional (～おう・～よう) + としない (often ～ようともしない for emphasis)
+    Explanation: The negative counterpart of ～ようとする, expressing that someone makes no effort to do something or refuses to do it even when expected. Adding も (～ようともしない) strengthens the nuance to "won't even try to ~". Because it describes an observed lack of willingness from an outside perspective, it is typically used for third parties rather than the speaker's own current actions.
+    Example1: 何度[なんど] 注意[ちゅうい]しても、 弟[おとうと]は 自分[じぶん]の 部屋[へや]を<b>片付[かたづ]けようとしない</b>。
+    Example1_Translation: No matter how many times I warn him, my younger brother makes no effort to tidy up his room.
+    Example2: 彼[かれ]は 誰[だれ]の 意見[いけん]も<b>聞[き]こうとしません</b>。
+    Example2_Translation: He refuses to listen to anyone's opinion.
+    Example3: 彼[かれ]は 失敗[しっぱい]しても 理由[りゆう]を<b>説明[せつめい]しようともしなかった</b>。
+    Example3_Translation: Even when he failed, he didn't even try to explain the reason.
+    Example4: 病院[びょういん]に 行[い]ったほうがいいと 言[い]ったのに、 父[ちち]は<b>行[い]こうとしませんでした</b>。
+    Example4_Translation: Even though I told him he should go to the hospital, my father refused to go.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～つもりはない
+        level: N4
+        note: States a lack of intention (frequently used for the speaker's own firm stance), whereas ～ようとしない describes observing someone else's refusal or lack of effort.
+    Related_Opposite:
+      - grammar: ～ようとする
+        level: N3
+        note: Affirmative counterpart meaning "try to ~" or "make an effort to ~" (as well as "be about to ~").
+    Related_LookAlike:
+      - grammar: ～たくない
+        level: N5
+        note: Expresses an internal feeling of not wanting to do something (primarily first-person), whereas ～ようとしない describes an observable refusal to even attempt the action.
+        contrast: 食べたくない (I don't want to eat) vs. 食べようとしない (he/she refuses to eat)
+    Notes:
+    SyllabusRef: n3/you-to-shinai
+    Tags: JLPT::N3 JLPT::N3::ch21 needs_review

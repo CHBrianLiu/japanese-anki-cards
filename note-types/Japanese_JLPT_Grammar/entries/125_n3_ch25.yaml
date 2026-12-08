@@ -1,0 +1,72 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "125_0001"
+    GrammarPoint: である
+    Level: N3
+    Meaning: is; are (formal written style)
+    Formation: N / な-adj (stem) + である
+    Explanation: A formal copula used especially in essays, reports, and academic writing, where it corresponds to plain だ. Its negative is ではない; keep the surrounding writing style consistent rather than mixing it casually with です and ます.
+    Example1: この 建物[たてもの]は 百年前[ひゃくねんまえ]に 建[た]てられた<b>学校[がっこう]である</b>。
+    Example1_Translation: This building is a school that was built a hundred years ago.
+    Example2: 水[みず]は 生[い]き 物[もの]にとって<b>大切[たいせつ]である</b>。
+    Example2_Translation: Water is essential to living things.
+    Example3: これは 個人[こじん]の<b>問題[もんだい]だけではない</b>。
+    Example3_Translation: This is not merely an individual problem.
+    Example4: この 町[まち]の 主[おも]な 産業[さんぎょう]は<b>農業[のうぎょう]である</b>。
+    Example4_Translation: The main industry in this town is agriculture.
+    Related_Similar:
+      - grammar: ～だ
+        level: N5
+        note: Plain copula used in both speech and writing; である is more formal and characteristic of written prose.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/de-aru
+    Tags: JLPT::N3 JLPT::N3::ch25 needs_review
+
+  - GrammarID: "125_0002"
+    GrammarPoint: Verb stem + continuation (formal linking)
+    Level: N3
+    Meaning: and; connecting actions in formal writing
+    Formation: V-ます-stem + next clause
+    Explanation: A verb's ます-stem can link one clause to the next, much like the て-form, especially in formal writing and announcements. The relationship between the clauses depends on context; the sentence's final predicate typically supplies the overall tense, though context can establish different times.
+    Example1: 委員会[いいんかい]は 計画[けいかく]を<b>調[しら]べ</b>、 結果[けっか]を 報告[ほうこく]した。
+    Example1_Translation: The committee examined the plan and reported the results.
+    Example2: この 店[みせ]では 野菜[やさい]を<b>売[う]り</b>、 花[はな]も 育[そだ]てている。
+    Example2_Translation: This shop sells vegetables and also grows flowers.
+    Example3: 申[もう]し 込[こ]み 用紙[ようし]に 名前[なまえ]を<b>書[か]き</b>、 受付[うけつけ]に 出[だ]してください。
+    Example3_Translation: Write your name on the application form and hand it in at reception.
+    Example4: 私[わたし]たちは 川[かわ]を<b>渡[わた]り</b>、 山[やま]へ 向[む]かった。
+    Example4_Translation: We crossed the river and headed toward the mountains.
+    Related_Similar:
+      - grammar: ～て
+        level: N5
+        note: Also connects clauses, but is more common in everyday conversation than the stem-linking style.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/verb-stem-continuation
+    Tags: JLPT::N3 JLPT::N3::ch25 needs_review
+
+  - GrammarID: "125_0003"
+    GrammarPoint: ～的
+    Level: N3
+    Meaning: relating to; characteristic of
+    Formation: N + 的（てき） + な + N / に + V
+    Explanation: Added to selected nouns, 的 forms a な-adjective expressing a quality, perspective, or characteristic associated with that noun. Use な before a noun and に when modifying a verb; the meaning of each compound depends on the noun.
+    Example1: 彼[かれ]は<b>具体的[ぐたいてき]な</b> 例[れい]を 一[ひと]つ 挙[あ]げました。
+    Example1_Translation: He gave one concrete example.
+    Example2: 先生[せんせい]は 問題[もんだい]を<b>具体的[ぐたいてき]に</b> 説明[せつめい]した。
+    Example2_Translation: The teacher explained the problem in specific terms.
+    Example3: この 町[まち]には<b>歴史的[れきしてき]な</b> 建物[たてもの]が 多[おお]いです。
+    Example3_Translation: There are many historic buildings in this town.
+    Example4: 二人[ふたり]は<b>定期的[ていきてき]に</b> 会[あ]って 話[はな]している。
+    Example4_Translation: The two meet and talk regularly.
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/teki
+    Tags: JLPT::N3 JLPT::N3::ch25 needs_review

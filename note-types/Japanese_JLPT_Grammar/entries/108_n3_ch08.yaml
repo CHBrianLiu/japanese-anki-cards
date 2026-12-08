@@ -1,0 +1,328 @@
+notetype: Japanese_JLPT_Grammar
+deck: Japanese::JLPT::N3::Grammar
+
+entries:
+  - GrammarID: "108_0001"
+    GrammarPoint: ～向け
+    Level: N3
+    Meaning: aimed at ~; intended for ~; designed for ~
+    Formation: N + 向け（むけ）(だ / に / の + N)
+    Explanation: Indicates that something was deliberately created, designed, or prepared with a specific target audience or group in mind. It attaches directly to a noun referring to that target group (such as children, foreigners, or beginners) and can modify a noun with の (～向けのN), modify a verb with に (～向けに), or serve as a predicate (～向けだ).
+    Example1: この 辞書[じしょ]は 初心者[しょしんしゃ]<b>向[む]けに</b> 作[つく]られました。
+    Example1_Translation: This dictionary was made specifically for beginners.
+    Example2: 最近[さいきん]、 外国人[がいこくじん]<b>向[む]けの</b> 案内[あんない]が 増[ふ]えています。
+    Example2_Translation: Recently, information guides intended for foreigners have been increasing.
+    Example3: このアニメは 子供[こども]<b>向[む]けだ</b>から、 言葉[ことば]が 簡単[かんたん]だ。
+    Example3_Translation: Because this anime is intended for children, the language is simple.
+    Example4: その 雑誌[ざっし]は 若者[わかもの]<b>向[む]け</b>なので、 流行[りゅうこう]の 記事[きじ]が 多[おお]い。
+    Example4_Translation: That magazine is aimed at young people, so it has many articles on trends.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～のために
+        level: N4
+        note: Expresses general purpose or benefit ("for the sake of ~"), whereas ～向け specifically identifies the intended audience or target demographic of a product, service, or content.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～向き
+        level: N3
+        note: Uses the same kanji 向 and attaches to nouns, but means "suitable for ~" based on natural qualities rather than "designed for ~" a target audience.
+        contrast: 初心者向けの教科書 (a textbook designed for beginners) vs. 初心者向きの山 (a mountain suitable for beginners)
+      - grammar: ～に向けて
+        level: N3
+        note: Means "toward" a goal, event, or deadline (such as preparing for an exam) rather than designating the intended audience of something.
+        contrast: 外国人向けの案内 (guides intended for foreigners) vs. 試験に向けて勉強する (study toward the exam)
+    Notes:
+    SyllabusRef: n3/muke
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0002"
+    GrammarPoint: ～向き
+    Level: N3
+    Meaning: suitable for ~; well suited to ~; appropriate for ~
+    Formation: N + 向き（むき）(だ / の + N)
+    Explanation: Indicates that something naturally fits or is well suited for a particular person, group, season, or purpose because of its qualities, even if it was not specifically designed for them. It attaches directly to nouns and is commonly used before a noun with の (～向きのN), as a predicate (～向きだ), or in negative form (～向きではない / ～向きじゃない, "not suited for ~").
+    Example1: この 山[やま]は 高[たか]くないので、 初心者[しょしんしゃ]<b>向[む]き</b>です。
+    Example1_Translation: This mountain isn't high, so it's suitable for beginners.
+    Example2: 夏[なつ]<b>向[む]きの</b> 涼[すず]しい 服[ふく]を 買[か]いました。
+    Example2_Translation: I bought cool clothes suitable for summer.
+    Example3: この 店[みせ]は 狭[せま]いから、 家族[かぞく]<b>向[む]きじゃない</b>。
+    Example3_Translation: This shop is cramped, so it's not suited for families.
+    Example4: このかばんは 軽[かる]くて 丈夫[じょうぶ]だから、 旅行[りょこう]<b>向[む]きだ</b>。
+    Example4_Translation: This bag is light and sturdy, so it's well suited for travel.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～に適している
+        level: N3
+        note: Expresses more formally that something is suitable or fit for a purpose, whereas ～向き is a compact noun suffix widely used in everyday speech.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～向け
+        level: N3
+        note: Focuses on the creator's intention ("designed/aimed for ~") rather than natural suitability ("well suited for ~").
+        contrast: 子供向けのアニメ (an anime created for children) vs. 子供向きの料理 (a dish suitable for children)
+      - grammar: 向き（むき）
+        level: N3
+        note: Used as an independent noun to mean physical direction or orientation (such as the direction a room or wind faces).
+        contrast: 家族向きの部屋 (a room suitable for families) vs. 部屋の向き (the direction a room faces)
+    Notes:
+    SyllabusRef: n3/muki
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0003"
+    GrammarPoint: ～に合わせて・～に合った
+    Level: N3
+    Meaning: in accordance with ~; to match ~; suited to ~
+    Formation: N + に合わせて（あわせて）+ V / N + に合った（あった）+ N
+    Explanation: Both expressions relate something to a standard, condition, or preference, but they differ in grammatical role and nuance. N に合わせて (from the transitive verb 合わせる, "to adjust/match") acts adverbially to express deliberately adjusting an action to match a rhythm, budget, or situation. N に合った (from the intransitive verb 合う, "to fit/suit") modifies a following noun to describe something that naturally matches or suits that standard.
+    Example1: みんなで 音楽[おんがく]<b>に 合[あ]わせて</b> 歌[うた]いました。
+    Example1_Translation: Everyone sang in time with the music.
+    Example2: 予算[よさん]<b>に 合[あ]わせて</b>、 旅行[りょこう]の 計画[けいかく]を 立[た]てた。
+    Example2_Translation: I made the travel plan to match my budget.
+    Example3: 自分[じぶん]<b>に 合[あ]った</b> 仕事[しごと]を 探[さが]しています。
+    Example3_Translation: I am looking for a job that suits me.
+    Example4: 季節[きせつ]<b>に 合[あ]った</b> 服[ふく]を 選[えら]んだほうがいいよ。
+    Example4_Translation: You should choose clothes suited to the season.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～に応じて
+        level: N2
+        note: Means "in response to / according to ~" and is more formal and written than ～に合わせて.
+      - grammar: ～向き
+        level: N3
+        note: Attaches as a noun suffix meaning "suitable for ~", whereas ～に合った uses a relative clause to modify a noun ("that suits ~").
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～によって
+        level: N3
+        note: Expresses variation across cases ("depending on ~") or means/cause, whereas ～に合わせて emphasizes deliberately adjusting an action to match a standard.
+        contrast: 季節によって服が違う (clothes differ depending on the season) vs. 季節に合わせて服を選ぶ (choose clothes to match the season)
+    Notes:
+    SyllabusRef: n3/ni-awasete-ni-atta
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0004"
+    GrammarPoint: ～にかわって・～にかわり
+    Level: N3
+    Meaning: on behalf of ~; in place of ~; replacing ~
+    Formation: N + にかわって（に代わって） / N + にかわり（に代わり）
+    Explanation: Indicates that someone acts on behalf of or in place of another person, or that one thing replaces another in its role or function. It attaches only to nouns (never verbs). ～にかわり shares the same meaning as ～にかわって but sounds more formal and is common in speeches, business settings, and written language.
+    Example1: 今日[きょう]は 病気[びょうき]の 先生[せんせい]<b>にかわって</b>、 私[わたし]が 授業[じゅぎょう]をします。
+    Example1_Translation: Today, I will teach the class in place of the teacher who is sick.
+    Example2: 最近[さいきん]は 手紙[てがみ]<b>にかわって</b>、メールがよく 使[つか]われるようになった。
+    Example2_Translation: Recently, email has come to be widely used in place of letters.
+    Example3: 社長[しゃちょう]<b>にかわり</b>、 部長[ぶちょう]が 会議[かいぎ]に 出席[しゅっせき]しました。
+    Example3_Translation: On behalf of the company president, the department manager attended the meeting.
+    Example4: 現在[げんざい]では 現金[げんきん]<b>にかわり</b>、クレジットカードが 広[ひろ]く 使[つか]われている。
+    Example4_Translation: Nowadays, credit cards are widely used in place of cash.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～かわりに
+        level: N3
+        note: Shares the same verb root かわる, but ～にかわって・～にかわり attaches only to nouns and focuses on taking over someone's or something's role, whereas ～かわりに also attaches to verbs and adjectives and covers alternative actions, exchanges, and trade-offs.
+        contrast: 先生にかわって授業をする (teach class on behalf of the teacher) vs. 映画を見るかわりに本を読む (read a book instead of watching a movie)
+    Notes:
+    SyllabusRef: n3/ni-kawatte-ni-kawari
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0005"
+    GrammarPoint: ～かわりに
+    Level: N3
+    Meaning: instead of ~; in exchange for ~; in return for ~; although ~ (on the other hand)
+    Formation: V-plain / い-adj / な-adj + な / N + の + かわりに（代わりに）
+    Explanation: "Expresses three closely related ideas depending on context: (1) substitution, doing one thing instead of another (N のかわりに / V-dictionary かわりに); (2) exchange, doing something in return for another action; and (3) a compensating trade-off, where one drawback is balanced by an advantage (often with adjectives or verbs). Unlike ～にかわって, it freely attaches to verbs and adjectives as well as nouns."
+    Example1: 肉[にく]<b>のかわりに</b>、 豆腐[とうふ]を 使[つか]いました。
+    Example1_Translation: I used tofu instead of meat.
+    Example2: 今日[きょう]は 映画[えいが]を 見[み]る<b>かわりに</b>、 家[いえ]で 本[ほん]を 読[よ]んだ。
+    Example2_Translation: Today, instead of watching a movie, I read a book at home.
+    Example3: 日本語[にほんご]を 教[おし]える<b>かわりに</b>、 英語[えいご]を 教[おし]えてほしい。
+    Example3_Translation: In exchange for me teaching you Japanese, I want you to teach me English.
+    Example4: このアパートは 駅[えき]から 遠[とお]い<b>かわりに</b>、 家賃[やちん]が 安[やす]いです。
+    Example4_Translation: This apartment is far from the station, but on the other hand, the rent is cheap.
+    Example5: この 仕事[しごと]は 大変[たいへん]<b>なかわりに</b>、 給料[きゅうりょう]が 高[たか]いです。
+    Example5_Translation: This job is tough, but in return, the salary is high.
+    Related_Similar:
+      - grammar: ～反面
+        level: N3
+        note: Expresses a contrasting two-sided trade-off ("on the other hand"), similar to the trade-off use of ～かわりに, but is more formal and mainly used in writing.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～にかわって・～にかわり
+        level: N3
+        note: Attaches only to nouns and focuses on one person or thing taking over the role of another, rather than alternative actions, exchanges, or trade-offs.
+        contrast: 社長にかわり出席する (attend on behalf of the president) vs. 肉のかわりに豆腐を使う (use tofu instead of meat)
+    Notes:
+    SyllabusRef: n3/kawari-ni
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0006"
+    GrammarPoint: ～に反して
+    Level: N3
+    Meaning: contrary to ~; against ~; in violation of ~
+    Formation: N + に反して（にはんして） / N + に反し（にはんし・formal） / N + に反する（にはんする）+ N
+    Explanation: Expresses that a result, situation, or action goes against expectations, predictions, hopes, or rules. It attaches directly to nouns such as 予想 (prediction), 期待 (expectation), or ルール (rules). Use ～に反して (or the formal written stem ～に反し) before a verb or clause, and ～に反する when modifying a following noun.
+    Example1: 天気予報[てんきよほう]<b>に 反[はん]して</b>、 午後[ごご]から 雨[あめ]が 降[ふ]りました。
+    Example1_Translation: Contrary to the weather forecast, it started raining in the afternoon.
+    Example2: 予想[よそう]<b>に 反[はん]して</b>、その 映画[えいが]はとても 面白[おもしろ]かった。
+    Example2_Translation: Contrary to my expectation, that movie was very interesting.
+    Example3: 親[おや]の 期待[きたい]<b>に 反[はん]して</b>、 兄[あに]は 会社[かいしゃ]を 辞[や]めた。
+    Example3_Translation: Against our parents' expectations, my older brother left his company.
+    Example4: ルール<b>に 反[はん]する</b> 行動[こうどう]は 許[ゆる]されません。
+    Example4_Translation: Actions that go against the rules are not permitted.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+    Related_Opposite:
+      - grammar: ～とおり(に)・～どおり(に)
+        level: N3
+        note: Expresses that something happens just as expected or according to a plan or prediction rather than going against it.
+      - grammar: ～にしたがって (following)
+        level: N3
+        note: Expresses acting in obedience to or following rules, instructions, or advice rather than violating them.
+    Related_LookAlike:
+      - grammar: ～に対して
+        level: N3
+        note: Means "toward ~" or "in contrast to ~" when comparing two things, whereas ～に反して specifically means going against an expectation, wish, or rule.
+        contrast: 予想に反して雨が降った (contrary to predictions, it rained) vs. 兄に対して弟は静かだ (in contrast to the older brother, the younger brother is quiet)
+    Notes:
+    SyllabusRef: n3/ni-hanshite
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0007"
+    GrammarPoint: ～にしたがって (following)
+    Level: N3
+    Meaning: according to ~; following ~; in accordance with ~ (instructions, rules, plans)
+    Formation: N + にしたがって（に従って）
+    Explanation: Indicates acting in obedience to or in accordance with instructions, rules, laws, advice, or manuals. It attaches directly to nouns referring to authoritative guidance or standards (such as 指示, 規則, アドバイス, or 説明書). Unlike the parallel-change usage of ～にしたがって, this usage always takes a noun and describes deliberately following a directive or standard.
+    Example1: 係員[かかりいん]の 指示[しじ]<b>にしたがって</b>、 静[しず]かに 並[なら]んでください。
+    Example1_Translation: Please line up quietly following the staff member's instructions.
+    Example2: 病院[びょういん]の 規則[きそく]<b>にしたがって</b>、 夜[よる]の 九時[くじ]に 電気[でんき]を 消[け]します。
+    Example2_Translation: In accordance with the hospital rules, we turn off the lights at 9 p.m.
+    Example3: 医者[いしゃ]のアドバイス<b>にしたがって</b>、 食後[しょくご]に 薬[くすり]を 飲[の]んでいる。
+    Example3_Translation: Following the doctor's advice, I take my medicine after meals.
+    Example4: 説明書[せつめいしょ]<b>にしたがって</b>、この 機械[きかい]を 動[うご]かした。
+    Example4_Translation: I operated this machine in accordance with the instruction manual.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～とおり(に)・～どおり(に)
+        level: N3
+        note: Means "just as / in the exact way ~" and attaches to both verbs and nouns, whereas ～にしたがって attaches only to nouns and emphasizes obeying rules or instructions.
+      - grammar: ～に基づいて・～に基づく
+        level: N3
+        note: Means "based on ~" (data, facts, research, or principles), whereas ～にしたがって means following directives, rules, or procedures.
+    Related_Opposite:
+      - grammar: ～に反して
+        level: N3
+        note: Means "contrary to / against ~" (violating rules or going against expectations) rather than following them.
+    Related_LookAlike:
+      - grammar: ～にしたがって・～につれて (change)
+        level: N3
+        note: Uses the exact same form にしたがって, but attaches to verbs or change-related nouns to express one gradual change occurring alongside another ("as ~, ...").
+        contrast: 指示にしたがって行動する (act following instructions) vs. 時間がたつにしたがって忘れる (forget as time passes)
+    Notes:
+    SyllabusRef: n3/ni-shitagatte-following
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0008"
+    GrammarPoint: ～とおり(に)・～どおり(に)
+    Level: N3
+    Meaning: just as ~; in the same way as ~; as expected / according to ~
+    Formation: V-dict / V-た / N + の + とおり（に） / N + どおり（に）
+    Explanation: Expresses that an action is done in the exact same way as a model, statement, or instruction, or that an outcome turns out just as planned or predicted. Attach とおり(に) after a verb (dictionary or た-form) or N の, and attach どおり(に) directly after a noun without の (such as 計画どおり or 天気予報どおり). The particle に is used when modifying a following verb and can be omitted at clause breaks or before だ.
+    Example1: 先生[せんせい]が 説明[せつめい]した<b>とおりに</b> 作[つく]ってみました。
+    Example1_Translation: I tried making it just as the teacher explained.
+    Example2: 私[わたし]が 言[い]う<b>とおりに</b> 書[か]いてください。
+    Example2_Translation: Please write it down just as I say.
+    Example3: 地図[ちず]<b>のとおりに</b> 歩[ある]いたら、すぐ 駅[えき]に 着[つ]いた。
+    Example3_Translation: When I walked according to the map, I arrived at the station right away.
+    Example4: 旅行[りょこう]は 計画[けいかく]<b>どおりに</b> 進[すす]みました。
+    Example4_Translation: The trip went according to plan.
+    Example5: 天気予報[てんきよほう]<b>どおり</b>、 夕方[ゆうがた]から 雪[ゆき]が 降[ふ]り 始[はじ]めた。
+    Example5_Translation: Just as the weather forecast predicted, it started snowing in the evening.
+    Related_Similar:
+      - grammar: ～にしたがって (following)
+        level: N3
+        note: Attaches only to nouns and emphasizes obeying rules or instructions, whereas ～とおり(に)・～どおり(に) attaches to both verbs and nouns and focuses on matching a model, plan, or expectation.
+    Related_Opposite:
+      - grammar: ～に反して
+        level: N3
+        note: Expresses that an outcome goes against expectations, predictions, or rules rather than matching them.
+    Related_LookAlike:
+      - grammar: 通り（とおり）
+        level: N4
+        note: Used as an independent noun meaning "street/avenue" or a counter for "ways/types", rather than the grammar pattern meaning "just as ~".
+        contrast: 計画どおりに進む (proceed according to plan) vs. 広い通りを歩く (walk along a wide street)
+    Notes:
+    SyllabusRef: n3/toori-doori
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0009"
+    GrammarPoint: ～にしたがって・～につれて (change)
+    Level: N3
+    Meaning: as ~; along with ~ (one change accompanied by another)
+    Formation: V-dict / N (expressing change) + にしたがって（に従って） / につれて（に連れて）
+    Explanation: Expresses that as one change progresses, a second change naturally happens in parallel. Both attach to dictionary-form verbs indicating change (such as 慣れる or 近づく) or nouns denoting gradual progression (such as 発展 or 変化). Neither can be paired with volitional actions such as requests or intentions in the second clause. ～にしたがって sounds slightly more formal and written than ～につれて, while ～につれて emphasizes natural, one-way progression.
+    Example1: 日本[にほん]の 生活[せいかつ]に 慣[な]れる<b>にしたがって</b>、 毎日[まいにち]が 楽[たの]しくなりました。
+    Example1_Translation: As I got used to life in Japan, every day became more enjoyable.
+    Example2: 都市[とし]の 発展[はってん]<b>にしたがって</b>、 人口[じんこう]も 増[ふ]えていった。
+    Example2_Translation: As the city developed, its population also grew.
+    Example3: 試験[しけん]の 日[ひ]が 近[ちか]づく<b>につれて</b>、だんだん 緊張[きんちょう]してきた。
+    Example3_Translation: As the exam day approaches, I have gradually been getting nervous.
+    Example4: 季節[きせつ]の 変化[へんか]<b>につれて</b>、 山[やま]の 色[いろ]が 変[か]わります。
+    Example4_Translation: As the seasons change, the colors of the mountains change.
+    Example5:
+    Example5_Translation:
+    Related_Similar:
+      - grammar: ～とともに
+        level: N3
+        note: Also expresses a parallel change ("along with ~"), especially in formal contexts, and additionally expresses doing something together with someone or holding two qualities simultaneously.
+      - grammar: ～ば～ほど
+        level: N3
+        note: Expresses proportional degree ("the more ~, the more ~") and works with adjectives as well as verbs, whereas ～にしたがって・～につれて describes gradual one-way progression.
+    Related_Opposite:
+    Related_LookAlike:
+      - grammar: ～にしたがって (following)
+        level: N3
+        note: Uses the same form にしたがって, but attaches only to nouns such as rules or instructions to mean "following / in accordance with ~" rather than a parallel change.
+        contrast: 試験が近づくにしたがって緊張する (get nervous as the exam approaches) vs. 規則にしたがって行動する (act following the rules)
+    Notes:
+    SyllabusRef: n3/ni-shitagatte-ni-tsurete-change
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
+
+  - GrammarID: "108_0010"
+    GrammarPoint: ～とともに
+    Level: N3
+    Meaning: together with ~; at the same time as ~; as ~ (along with a change)
+    Formation: N + とともに / V-dict + とともに / い-adj + とともに / な-adj・N + である + とともに
+    Explanation: "A formal expression with three main uses: (1) doing something together with a person or group (a formal counterpart to ～といっしょに); (2) a parallel change occurring alongside another change or event (as ~, ...); and (3) two qualities, feelings, or actions existing at the same time (at the same time as ~; both ~ and ...). Because of its formal tone, it is common in speeches, news, and written prose."
+    Example1: これからも 仲間[なかま]<b>とともに</b>、 目標[もくひょう]に 向[む]かって 努力[どりょく]していきたいです。
+    Example1_Translation: Going forward, I want to continue working hard toward our goal together with my teammates.
+    Example2: 年[とし]を 取[と]る<b>とともに</b>、 体[からだ]の 調子[ちょうし]が 変[か]わってきた。
+    Example2_Translation: As I grow older, my physical condition has been changing.
+    Example3: 時代[じだい]の 変化[へんか]<b>とともに</b>、 人々[ひとびと]の 考[かんが]え 方[かた]も 変[か]わる。
+    Example3_Translation: Along with the changing of the times, people's ways of thinking also change.
+    Example4: 合格[ごうかく]の 知[し]らせを 聞[き]いて、うれしい<b>とともに</b> 安心[あんしん]しました。
+    Example4_Translation: Hearing the news that I passed, I felt happy and relieved at the same time.
+    Example5: この 町[まち]は 交通[こうつう]が 便利[べんり]<b>であるとともに</b>、 自然[しぜん]も 豊[ゆた]かです。
+    Example5_Translation: This town is convenient for transportation, and at the same time, it is rich in nature.
+    Related_Similar:
+      - grammar: ～といっしょに
+        level: N5
+        note: The everyday, conversational equivalent of the "together with (someone)" meaning of ～とともに.
+      - grammar: ～にしたがって・～につれて (change)
+        level: N3
+        note: Also expresses parallel change ("as ~, ..."), but unlike ～とともに, cannot express doing something together with someone or holding two qualities simultaneously.
+      - grammar: ～と同時に
+        level: N3
+        note: Means "at the same time as ~" for simultaneous events or coexisting qualities, closely overlapping with the simultaneous meaning of ～とともに.
+    Related_Opposite:
+    Related_LookAlike:
+    Notes:
+    SyllabusRef: n3/to-tomo-ni
+    Tags: JLPT::N3 JLPT::N3::ch08 needs_review
