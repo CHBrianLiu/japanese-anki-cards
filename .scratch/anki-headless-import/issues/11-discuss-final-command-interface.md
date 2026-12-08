@@ -1,6 +1,6 @@
 # 11: Discuss the final headless import command interface
 
-**Status:** needs-triage
+**Status:** resolved
 
 **Purpose:** Discuss and agree on the final user-facing command interface after the guided walkthrough. This is a discussion ticket, not an implementation-ready specification.
 
@@ -29,3 +29,12 @@ Revisit after the walkthrough. Do not implement a CLI, choose final syntax, or s
 
 - 2026-11-17: The user asked whether updating a single Deck was supported, noting that the walkthrough selected an entire Note Type for a change in one YAML file. The current command reads all entry YAML files for each selected Note Type.
 - 2026-11-17: After discussing narrower selection and shared-change concerns, the user requested only a ticket to discuss the final interface: “the image in my mind is a unified command, like `python headless-import [subcommand]` (not a final decision).”
+- 2026-12-08: Design resolved with user:
+  - Unified CLI entrypoint (`tools/headless_import/cli.py`, also runnable via `python -m headless_import`) with resource subcommands: `notes`, `note-types`, `delete`, and `sandbox create`.
+  - Mutating subcommands (`notes`, `note-types`, `delete`) default to dry-run/rehearsal and apply with boolean `--approve` (Terraform-style, no copy-paste token; see ticket 15).
+  - `notes` accepts repeatable `--file`, `--note-type`, and `--deck` selectors, always validates duplicate custom IDs across all YAML files of the affected Note Types, automatically creates missing normal Decks (ticket 09), and never silently mutates Note Types/Templates/CSS (errors point to `note-types`).
+  - `note-types` manages Note Type creation, retained Card Type Templates, and shared `style.css` for `--note-type` selections, disclosing Note Type-wide impact on managed and unrelated Notes.
+  - `delete` handles Collection-first tagged Note deletion followed by verified YAML cleanup (ticket 12).
+  - Default human-readable reports with `--full` and opt-in `--json` (ticket 13).
+  - Target selection supports `--sandbox <name>` and optional `--profile <name>` defaulting to Anki Desktop's auto-opened Profile (ticket 15).
+  - Consolidate `tools/headless_import/` around this unified CLI and retire redundant standalone scripts (`preview.py`, `apply_yaml.py`, `update_collection.py`, `import_yaml.py`) once migrated and verified.
