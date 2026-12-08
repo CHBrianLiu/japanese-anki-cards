@@ -1,0 +1,137 @@
+<div class="card-front" data-grammar-id="{{GrammarID}}">
+  <div class="sentence" id="jlpt-back-sentence">{{furigana:Example1}}</div>
+  <div class="hero-translation" id="jlpt-back-translation">{{Example1_Translation}}</div>
+</div>
+
+<hr class="divider">
+
+<div class="card-back">
+  <div class="answer-panel">
+    <div class="primary-header">
+      <span class="primary-answer">{{GrammarPoint}}</span>
+      <span class="level-badge">{{Level}}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="info-label">Meaning</span>
+      <span class="info-value">{{Meaning}}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="info-label">Formation</span>
+      <span class="info-value formation-value">{{Formation}}</span>
+    </div>
+
+    <div class="info-row">
+      <span class="info-label">Explanation</span>
+      <span class="info-value">{{Explanation}}</span>
+    </div>
+  </div>
+
+  <div class="section-card">
+    <div class="section-heading">Examples</div>
+    <div class="examples-list" id="jlpt-examples-list">
+      {{#Example1}}
+      <div class="example-item" data-slot="1">
+        <div class="example-ja">{{furigana:Example1}}</div>
+        <div class="example-en">{{Example1_Translation}}</div>
+      </div>
+      {{/Example1}}
+      {{#Example2}}
+      <div class="example-item" data-slot="2">
+        <div class="example-ja">{{furigana:Example2}}</div>
+        <div class="example-en">{{Example2_Translation}}</div>
+      </div>
+      {{/Example2}}
+      {{#Example3}}
+      <div class="example-item" data-slot="3">
+        <div class="example-ja">{{furigana:Example3}}</div>
+        <div class="example-en">{{Example3_Translation}}</div>
+      </div>
+      {{/Example3}}
+      {{#Example4}}
+      <div class="example-item" data-slot="4">
+        <div class="example-ja">{{furigana:Example4}}</div>
+        <div class="example-en">{{Example4_Translation}}</div>
+      </div>
+      {{/Example4}}
+      {{#Example5}}
+      <div class="example-item" data-slot="5">
+        <div class="example-ja">{{furigana:Example5}}</div>
+        <div class="example-en">{{Example5_Translation}}</div>
+      </div>
+      {{/Example5}}
+    </div>
+  </div>
+
+  <div class="extra-blocks">
+    {{#Related_Similar}}
+    <details class="collapsible" open>
+      <summary>Similar Grammar</summary>
+      <div class="collapsible-content related-content">{{Related_Similar}}</div>
+    </details>
+    {{/Related_Similar}}
+
+    {{#Related_Opposite}}
+    <details class="collapsible" open>
+      <summary>Opposite / Contrast</summary>
+      <div class="collapsible-content related-content">{{Related_Opposite}}</div>
+    </details>
+    {{/Related_Opposite}}
+
+    {{#Related_LookAlike}}
+    <details class="collapsible" open>
+      <summary>Look-Alike Grammar</summary>
+      <div class="collapsible-content related-content">{{Related_LookAlike}}</div>
+    </details>
+    {{/Related_LookAlike}}
+
+    {{#Notes}}
+    <details class="collapsible">
+      <summary>Notes</summary>
+      <div class="collapsible-content">{{Notes}}</div>
+    </details>
+    {{/Notes}}
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector(".card-front[data-grammar-id]");
+  var items = document.querySelectorAll("#jlpt-examples-list .example-item");
+  var sentenceEl = document.getElementById("jlpt-back-sentence");
+  var transEl = document.getElementById("jlpt-back-translation");
+  if (!root || !items.length || !sentenceEl || !transEl) return;
+
+  var gid = root.getAttribute("data-grammar-id") || "";
+  var idx = -1;
+
+  try {
+    var stored = sessionStorage.getItem("jlpt_grammar_slot::comp::" + gid);
+    if (stored !== null) {
+      var parsed = parseInt(stored, 10);
+      if (!isNaN(parsed) && parsed >= 0 && parsed < items.length) {
+        idx = parsed;
+      }
+    }
+  } catch (e) {}
+
+  if (idx === -1) {
+    var now = new Date();
+    var localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+    var hash = 2166136261;
+    for (var i = 0; i < gid.length; i++) {
+      hash ^= gid.charCodeAt(i);
+      hash = Math.imul(hash, 16777619) >>> 0;
+    }
+    idx = ((localDay + hash) >>> 0) % items.length;
+  }
+
+  var active = items[idx];
+  var ja = active.querySelector(".example-ja");
+  var en = active.querySelector(".example-en");
+  if (ja) sentenceEl.innerHTML = ja.innerHTML;
+  if (en) transEl.innerHTML = en.innerHTML;
+  active.classList.add("is-active");
+})();
+</script>

@@ -39,11 +39,22 @@ class RepositoryTemplateTests(unittest.TestCase):
                         self.assertIn(field, fields | special_fields)
 
 
+def _apply_anki_filter(kind, value):
+    # Minimal emulation of Anki's {{kanji:}} and {{furigana:}} filters for headless Chrome tests.
+    if kind == "kanji":
+        return re.sub(r" ?([^\s<>]+?)\[[^\[\]]+\]", r"\1", value)
+    if kind == "furigana":
+        return re.sub(r" ?([^\s<>]+?)\[([^\[\]]+)\]", r"<ruby><rb>\1</rb><rt>\2</rt></ruby>", value)
+    return value
+
+
 def render(note_type, card_type, side, fields, expression):
     directory = ROOT / "note-types" / note_type
     template = (directory / "card-types" / card_type / f"{side}.html").read_text()
     for name, value in fields.items():
         template = re.sub(r"{{#" + re.escape(name) + r"}}(.*?){{/" + re.escape(name) + r"}}", lambda m: m.group(1) if value else "", template, flags=re.S)
+        template = template.replace("{{kanji:" + name + "}}", _apply_anki_filter("kanji", value))
+        template = template.replace("{{furigana:" + name + "}}", _apply_anki_filter("furigana", value))
         template = template.replace("{{" + name + "}}", value)
     css = (directory / "style.css").read_text()
     page = f"""<!doctype html><html><head><style>{css}</style></head>
@@ -109,6 +120,61 @@ class SharedStylingPresentationTests(unittest.TestCase):
                     self.assertEqual(result["color"], "rgb(26, 110, 189)")
                     self.assertEqual(result["hint"], "when" if card_type == "Production" else None)
                     self.assertEqual(result["labels"], [] if side == "front" else (["Meaning", "Formation"] if card_type == "Comprehension" else ["Formation"]))
+
+    def test_jlpt_grammar_front_back_furigana_and_rotation_sync(self):
+        fields = {
+            "GrammarID": "001_0001",
+            "GrammarPoint": "～く・～に (adverbs)",
+            "Level": "N4",
+            "Meaning": "adverbial form of adjectives",
+            "Formation": "い-adj (～い→～く) / な-adj + に",
+            "Explanation": "Modifies a verb to describe how an action is done.",
+            "Example1": "明日[あした]はテストがあるので、<b>早[はや]く</b> 寝[ね]ます。",
+            "Example1_Translation": "I have a test tomorrow, so I will go to bed early.",
+            "Example2": "図書室[としょしつ]では<b>静[しず]かに</b> 勉強[べんきょう]してください。",
+            "Example2_Translation": "Please study quietly in the library.",
+            "Example3": "黒板[こくばん]の 字[じ]を<b>大[おお]きく</b> 書[か]いた。",
+            "Example3_Translation": "I wrote the letters on the blackboard large.",
+            "Example4": "部屋[へや]を<b>きれいに</b> 掃除[そうじ]しました。",
+            "Example4_Translation": "I cleaned the room neatly.",
+            "Example5": "",
+            "Example5_Translation": "",
+            "Related_Similar": "",
+            "Related_Opposite": "",
+            "Related_LookAlike": "<ul><li><b>～くする</b> (N4) — Changes a state deliberately.</li></ul>",
+            "Notes": "",
+            "SyllabusRef": "n4/ku-ni-adverbs",
+        }
+        expression = """({
+          margin: getComputedStyle(document.querySelector('.sentence')).marginBottom,
+          boldsNoRt: Array.from(document.querySelectorAll('.sentence b'), b => {
+            const clone = b.cloneNode(true);
+            clone.querySelectorAll('rt').forEach(rt => rt.remove());
+            return clone.textContent;
+          }),
+          hasRubyInSentence: !!document.querySelector('.sentence ruby'),
+          hint: document.querySelector('.hint')?.textContent ?? null,
+          exampleCount: document.querySelectorAll('#jlpt-examples-list .example-item').length,
+          activeCount: document.querySelectorAll('#jlpt-examples-list .example-item.is-active').length,
+          level: document.querySelector('.level-badge')?.textContent ?? null
+        })"""
+        for card_type, margin in (("Comprehension", "4px"), ("Production", "8px")):
+            front = render("Japanese_JLPT_Grammar", card_type, "front", fields, expression)
+            back = render("Japanese_JLPT_Grammar", card_type, "back", fields, expression)
+            with self.subTest(card_type=card_type):
+                self.assertEqual(front["margin"], margin)
+                self.assertEqual(back["margin"], margin)
+                self.assertFalse(front["hasRubyInSentence"])
+                self.assertTrue(back["hasRubyInSentence"])
+                self.assertEqual(front["boldsNoRt"], ["＿＿＿"] if card_type == "Production" else back["boldsNoRt"])
+                if card_type == "Production":
+                    self.assertIsNotNone(front["hint"])
+                    self.assertEqual(front["hint"], back["hint"])
+                else:
+                    self.assertIsNone(front["hint"])
+                self.assertEqual(back["exampleCount"], 4)
+                self.assertEqual(back["activeCount"], 1)
+                self.assertEqual(back["level"], "N4")
 
     def test_single_card_types_render_front_and_back(self):
         cases = (

@@ -1,0 +1,54 @@
+notetype: Japanese_JLPT_Grammar
+
+# Fields in the order they appear as Anki Note Fields and CSV columns.
+# The first field (GrammarID) is the stable ID field used for idempotent Anki imports;
+# it must be a quoted string and never empty.
+# Tags is native Note metadata (legacy CSV column 22, mapped via #tags column:22).
+fields:
+  - name: GrammarID
+    required: true
+  - name: GrammarPoint
+    required: true
+  - name: Level
+    required: true
+  - name: Meaning
+    required: true
+  - name: Formation
+    required: true
+  - name: Explanation
+    required: true
+  - name: Example1
+    required: true
+  - name: Example1_Translation
+    required: true
+  - name: Example2
+    required: true
+  - name: Example2_Translation
+    required: true
+  - name: Example3
+    required: true
+  - name: Example3_Translation
+    required: true
+  - name: Example4
+    required: true
+  - name: Example4_Translation
+    required: true
+  - name: Example5
+    required: false
+  - name: Example5_Translation
+    required: false
+  - name: Related_Similar
+    required: false
+    format: html_list
+  - name: Related_Opposite
+    required: false
+    format: html_list
+  - name: Related_LookAlike
+    required: false
+    format: html_list
+  - name: Notes
+    required: false
+  - name: SyllabusRef
+    required: true
+  - name: Tags
+    required: false

@@ -1,0 +1,37 @@
+<div class="card-front" data-grammar-id="{{GrammarID}}">
+  <div class="sentence" id="jlpt-front-sentence">{{kanji:Example1}}</div>
+</div>
+
+<div id="jlpt-front-slots" hidden>
+  {{#Example1}}<div class="jlpt-slot" data-slot="1">{{kanji:Example1}}</div>{{/Example1}}
+  {{#Example2}}<div class="jlpt-slot" data-slot="2">{{kanji:Example2}}</div>{{/Example2}}
+  {{#Example3}}<div class="jlpt-slot" data-slot="3">{{kanji:Example3}}</div>{{/Example3}}
+  {{#Example4}}<div class="jlpt-slot" data-slot="4">{{kanji:Example4}}</div>{{/Example4}}
+  {{#Example5}}<div class="jlpt-slot" data-slot="5">{{kanji:Example5}}</div>{{/Example5}}
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector(".card-front[data-grammar-id]");
+  var slots = document.querySelectorAll("#jlpt-front-slots .jlpt-slot");
+  var target = document.getElementById("jlpt-front-sentence");
+  if (!root || !slots.length || !target) return;
+
+  var gid = root.getAttribute("data-grammar-id") || "";
+  var now = new Date();
+  var localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+
+  var hash = 2166136261;
+  for (var i = 0; i < gid.length; i++) {
+    hash ^= gid.charCodeAt(i);
+    hash = Math.imul(hash, 16777619) >>> 0;
+  }
+
+  var idx = ((localDay + hash) >>> 0) % slots.length;
+  try {
+    sessionStorage.setItem("jlpt_grammar_slot::comp::" + gid, String(idx));
+  } catch (e) {}
+
+  target.innerHTML = slots[idx].innerHTML;
+})();
+</script>

@@ -1,0 +1,89 @@
+<div class="card-front production" data-grammar-id="{{GrammarID}}">
+  <div class="sentence" id="jlpt-prod-sentence">{{kanji:Example1}}</div>
+  <div class="hint-label">Translation Hint</div>
+  <div class="hint" id="jlpt-prod-hint">{{Example1_Translation}}</div>
+</div>
+
+<noscript>
+  <style>
+    #jlpt-prod-sentence b {
+      font-size: 0;
+      visibility: hidden;
+    }
+    #jlpt-prod-sentence b::after {
+      content: "＿＿＿";
+      font-size: 1.45rem;
+      visibility: visible;
+    }
+  </style>
+</noscript>
+
+<div id="jlpt-front-slots" hidden>
+  {{#Example1}}
+  <div class="jlpt-slot" data-slot="1">
+    <div class="jlpt-slot-ja">{{kanji:Example1}}</div>
+    <div class="jlpt-slot-en">{{Example1_Translation}}</div>
+  </div>
+  {{/Example1}}
+  {{#Example2}}
+  <div class="jlpt-slot" data-slot="2">
+    <div class="jlpt-slot-ja">{{kanji:Example2}}</div>
+    <div class="jlpt-slot-en">{{Example2_Translation}}</div>
+  </div>
+  {{/Example2}}
+  {{#Example3}}
+  <div class="jlpt-slot" data-slot="3">
+    <div class="jlpt-slot-ja">{{kanji:Example3}}</div>
+    <div class="jlpt-slot-en">{{Example3_Translation}}</div>
+  </div>
+  {{/Example3}}
+  {{#Example4}}
+  <div class="jlpt-slot" data-slot="4">
+    <div class="jlpt-slot-ja">{{kanji:Example4}}</div>
+    <div class="jlpt-slot-en">{{Example4_Translation}}</div>
+  </div>
+  {{/Example4}}
+  {{#Example5}}
+  <div class="jlpt-slot" data-slot="5">
+    <div class="jlpt-slot-ja">{{kanji:Example5}}</div>
+    <div class="jlpt-slot-en">{{Example5_Translation}}</div>
+  </div>
+  {{/Example5}}
+</div>
+
+<script>
+(function () {
+  var root = document.querySelector(".card-front[data-grammar-id]");
+  var slots = document.querySelectorAll("#jlpt-front-slots .jlpt-slot");
+  var sentenceEl = document.getElementById("jlpt-prod-sentence");
+  var hintEl = document.getElementById("jlpt-prod-hint");
+  if (!root || !sentenceEl || !hintEl) return;
+
+  if (slots.length) {
+    var gid = root.getAttribute("data-grammar-id") || "";
+    var now = new Date();
+    var localDay = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+
+    var hash = 2166136261;
+    for (var i = 0; i < gid.length; i++) {
+      hash ^= gid.charCodeAt(i);
+      hash = Math.imul(hash, 16777619) >>> 0;
+    }
+
+    var idx = ((localDay + hash) >>> 0) % slots.length;
+    try {
+      sessionStorage.setItem("jlpt_grammar_slot::prod::" + gid, String(idx));
+    } catch (e) {}
+
+    var ja = slots[idx].querySelector(".jlpt-slot-ja");
+    var en = slots[idx].querySelector(".jlpt-slot-en");
+    if (ja) sentenceEl.innerHTML = ja.innerHTML;
+    if (en) hintEl.innerHTML = en.innerHTML;
+  }
+
+  var bolds = sentenceEl.querySelectorAll("b");
+  for (var j = 0; j < bolds.length; j++) {
+    bolds[j].textContent = "＿＿＿";
+  }
+})();
+</script>

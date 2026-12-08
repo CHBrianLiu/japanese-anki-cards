@@ -1,0 +1,344 @@
+/* ============================================================
+   Shared styling — Japanese_JLPT_Grammar
+   ============================================================ */
+
+.card {
+  font-family: "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #1a1a1a;
+  background-color: #fafafa;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+  text-align: left;
+}
+
+/* ---------- Front / Hero sentence ---------- */
+
+.card-front {
+  text-align: center;
+}
+
+.sentence {
+  font-size: 1.45rem;
+  line-height: 1.95;
+  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.sentence b {
+  color: #1a6ebd;
+  font-weight: 700;
+}
+
+.sentence ruby rt,
+.example-ja ruby rt {
+  font-size: 0.56em;
+  color: #666;
+  font-weight: 400;
+}
+
+.hero-translation {
+  text-align: center;
+  font-size: 0.98rem;
+  color: #555;
+  margin-top: 0.35rem;
+}
+
+/* Production-scoped rules (independent of Card Type order) */
+.production .sentence {
+  margin-bottom: 0.5rem;
+}
+
+.production .hint-label {
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.65rem;
+}
+
+.production .hint {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  font-style: italic;
+  margin-top: 0.2rem;
+}
+
+/* ---------- Divider ---------- */
+
+.divider {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 1.15rem 0;
+}
+
+/* ---------- Back answer panel ---------- */
+
+.answer-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 0.95rem;
+}
+
+.primary-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-bottom: 0.15rem;
+}
+
+.primary-answer {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.level-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background-color: #e8f1fb;
+  color: #1a6ebd;
+  border: 1px solid #c6def7;
+}
+
+.info-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.info-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #7a7a7a;
+}
+
+.info-value {
+  font-size: 0.98rem;
+  color: #2b2b2b;
+  line-height: 1.65;
+}
+
+.formation-value {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+/* ---------- Examples list ---------- */
+
+.section-card {
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  background: #fff;
+  padding: 0.75rem 0.9rem;
+  margin-bottom: 0.85rem;
+}
+
+.section-heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #7a7a7a;
+  margin-bottom: 0.5rem;
+}
+
+.examples-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.example-item {
+  padding: 0.45rem 0.65rem;
+  border-left: 3px solid #e5e5e5;
+  border-radius: 0 6px 6px 0;
+  background: #fcfcfc;
+}
+
+.example-item.is-active {
+  border-left-color: #1a6ebd;
+  background: #f4f8fd;
+}
+
+.example-ja {
+  font-size: 1.08rem;
+  line-height: 1.9;
+  color: #1a1a1a;
+}
+
+.example-ja b {
+  color: #1a6ebd;
+  font-weight: 700;
+}
+
+.example-en {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0.1rem;
+  line-height: 1.5;
+}
+
+/* ---------- Collapsible / Related / Notes blocks ---------- */
+
+.extra-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.collapsible {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.collapsible summary {
+  cursor: pointer;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #555;
+  user-select: none;
+  list-style: none;
+}
+
+.collapsible summary::-webkit-details-marker {
+  display: none;
+}
+
+.collapsible summary::before {
+  content: "▶  ";
+  font-size: 0.68rem;
+  color: #999;
+  display: inline-block;
+}
+
+.collapsible[open] summary::before {
+  content: "▼  ";
+  color: #555;
+}
+
+.collapsible-content {
+  padding: 0.55rem 0.85rem 0.75rem;
+  font-size: 0.94rem;
+  color: #333;
+  border-top: 1px solid #eee;
+  line-height: 1.65;
+}
+
+.related-content ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.related-content li {
+  margin-bottom: 0.4rem;
+}
+
+.related-content li:last-child {
+  margin-bottom: 0;
+}
+
+.related-content b {
+  color: #1a1a1a;
+}
+
+/* ---------- Dark mode (Anki Desktop & AnkiMobile .nightMode) ---------- */
+
+.nightMode.card,
+.nightMode .card {
+  color: #ececec;
+  background-color: #1e1e1e;
+}
+
+.nightMode .sentence b,
+.nightMode .example-ja b {
+  color: #6ab0ff;
+}
+
+.nightMode .sentence ruby rt,
+.nightMode .example-ja ruby rt {
+  color: #a8a8a8;
+}
+
+.nightMode .hero-translation,
+.nightMode .production .hint,
+.nightMode .example-en {
+  color: #b5b5b5;
+}
+
+.nightMode .production .hint-label,
+.nightMode .info-label,
+.nightMode .section-heading {
+  color: #9a9a9a;
+}
+
+.nightMode .divider {
+  border-top-color: #3a3a3a;
+}
+
+.nightMode .primary-answer,
+.nightMode .formation-value,
+.nightMode .example-ja,
+.nightMode .related-content b {
+  color: #f3f3f3;
+}
+
+.nightMode .level-badge {
+  background-color: #1f334a;
+  color: #7cc0ff;
+  border-color: #2f4f73;
+}
+
+.nightMode .info-row,
+.nightMode .section-card,
+.nightMode .collapsible {
+  background: #272727;
+  border-color: #3a3a3a;
+}
+
+.nightMode .info-value,
+.nightMode .collapsible-content {
+  color: #dcdcdc;
+}
+
+.nightMode .example-item {
+  background: #2c2c2c;
+  border-left-color: #444;
+}
+
+.nightMode .example-item.is-active {
+  background: #1f2d3d;
+  border-left-color: #6ab0ff;
+}
+
+.nightMode .collapsible summary {
+  color: #ccc;
+}
+
+.nightMode .collapsible-content {
+  border-top-color: #3a3a3a;
+}
