@@ -4,13 +4,13 @@ Linter for Japanese_JLPT_Grammar entries and .scratch/jlpt-grammar/related-map.y
 
 Usage:
     # Check relationship map (reciprocity + target validity)
-    tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py --check-related-map
+    tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/lint.py --check-related-map
 
     # Lint one chapter YAML file (static + Anki native render smoke check)
-    tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py --file note-types/Japanese_JLPT_Grammar/entries/001_n4_ch01.yaml
+    tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/lint.py --file note-types/Japanese_JLPT_Grammar/entries/001_n4_ch01.yaml
 
     # Lint all chapter YAML files under note-types/Japanese_JLPT_Grammar/entries/
-    tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py
+    tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/lint.py
 """
 
 from __future__ import annotations
@@ -34,10 +34,11 @@ except ImportError:
     AnkiCollection = None
 
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+NOTE_TYPE_DIR = Path(__file__).resolve().parents[2]
+REPO_ROOT = NOTE_TYPE_DIR.parents[1]
 DEFAULT_SYLLABUS = REPO_ROOT / ".scratch/jlpt-grammar/syllabus.yaml"
 DEFAULT_RELATED_MAP = REPO_ROOT / ".scratch/jlpt-grammar/related-map.yaml"
-DEFAULT_ENTRIES_DIR = REPO_ROOT / "note-types/Japanese_JLPT_Grammar/entries"
+DEFAULT_ENTRIES_DIR = NOTE_TYPE_DIR / "entries"
 NOTETYPE_NAME = "Japanese_JLPT_Grammar"
 
 KANJI_RE = re.compile(r"[\u4e00-\u9fff\u3400-\u4dbf々]")

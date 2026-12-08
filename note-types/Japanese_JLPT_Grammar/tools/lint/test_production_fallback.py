@@ -1,6 +1,6 @@
 """Offline regression test for the Production Front Template without JavaScript.
 
-Run with tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/test_production_fallback.py.
+Run with tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/test_production_fallback.py.
 Requires a local Chrome installation and pdftotext.
 """
 
@@ -14,8 +14,7 @@ from pathlib import Path
 from anki.collection import Collection
 
 
-ROOT = Path(__file__).resolve().parents[2]
-NOTE_TYPE = ROOT / "note-types/Japanese_JLPT_Grammar"
+NOTE_TYPE = Path(__file__).resolve().parents[2]
 CHROME = os.environ.get(
     "CHROME_BIN", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 )

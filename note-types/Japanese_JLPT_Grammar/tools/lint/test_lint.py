@@ -1,7 +1,7 @@
-"""Unit tests for tools/jlpt_grammar_lint/lint.py.
+"""Unit tests for note-types/Japanese_JLPT_Grammar/tools/lint/lint.py.
 
 Run with:
-    tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/test_lint.py
+    tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/test_lint.py
 """
 
 from __future__ import annotations

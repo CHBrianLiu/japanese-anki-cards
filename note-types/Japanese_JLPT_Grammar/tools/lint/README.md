@@ -8,13 +8,13 @@ Run with `tools/headless_import/.venv/bin/python` to enable both static validati
 
 ```bash
 # Validate the relationship map (reciprocity + target validity)
-tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py --check-related-map
+tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/lint.py --check-related-map
 
 # Lint a single chapter YAML file
-tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py --file note-types/Japanese_JLPT_Grammar/entries/001_n4_ch01.yaml
+tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/lint.py --file note-types/Japanese_JLPT_Grammar/entries/001_n4_ch01.yaml
 
 # Lint all Japanese_JLPT_Grammar chapter YAML files
-tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py
+tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/lint.py
 ```
 
 ## Checks
@@ -28,14 +28,14 @@ tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/lint.py
 ## Tests
 
 ```bash
-tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/test_lint.py
+tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/test_lint.py
 ```
 
 The Production no-JavaScript fallback regression also requires local Chrome and
 `pdftotext`. Set `CHROME_BIN` if Chrome is not at the macOS default path:
 
 ```bash
-tools/headless_import/.venv/bin/python tools/jlpt_grammar_lint/test_production_fallback.py
+tools/headless_import/.venv/bin/python note-types/Japanese_JLPT_Grammar/tools/lint/test_production_fallback.py
 ```
 
 This tests rendered synthetic Notes in Chrome, not an Anki Desktop or mobile client.

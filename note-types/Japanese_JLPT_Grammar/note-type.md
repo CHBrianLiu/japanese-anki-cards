@@ -81,7 +81,7 @@ Use the Front and Back Templates under each `card-types/` directory and the shar
 - **Structured YAML arrays for Related Fields:** `Related_Similar`, `Related_Opposite`, and `Related_LookAlike` are configured with `format: html_list` in `entries-config.yaml`. Author them as YAML arrays of `{grammar, level, note}` objects (plus `contrast` for `Related_LookAlike`); `tools/yaml_to_csv/yaml_to_csv.py` renders them into single-line `<ul><li>...</li></ul>` HTML automatically.
 - **User-owned `Notes`:** Always leave `Notes:` empty in authored YAML files. The generated CSV therefore contains an empty `Notes` column; do not assume an import will preserve existing personal content.
 - **Media:** This Note Type uses no audio and no images.
-- **Validation & CSV workflow:** After each entry YAML edit, run `tools/jlpt_grammar_lint/lint.py` and regenerate the relevant CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file ...`, then import in Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md).
+- **Validation & CSV workflow:** After each entry YAML edit, run `note-types/Japanese_JLPT_Grammar/tools/lint/lint.py` (see [linter README](tools/lint/README.md)) and regenerate the relevant CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file ...`, then import in Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md).
 - **Deletion:** Add `REPO_DELETE` to YAML `Tags`, regenerate and import CSV, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup and regenerate CSV again.
 
 ## Desktop import checklist
