@@ -25,9 +25,9 @@ The repository follows a nested structure where Card Types and Note Entries belo
     note-type.md             ← Schema and ID strategy definition
     style.css                ← Shared styling for all Card Types of this Note Type
     /entries/
-      entries-config.yaml    ← Ordered ordinary Fields and legacy CSV columns
+      entries-config.yaml    ← Ordered ordinary Fields and optional CSV fallback columns
       {deck-name}.yaml       ← Human-edited Note entry source file
-      {deck-name}.csv        ← Generated Anki import file (do not hand-edit)
+      {deck-name}.csv        ← Optional generated CSV fallback file (do not hand-edit)
     /card-types/
       {CardTypeName}/
         front.html           ← Front template
@@ -49,8 +49,8 @@ Every Note Type must have a `note-type.md` document that serves as the source of
 - **Design Document:** Each Card Type requires a `design.md` explaining the learning intention, field mappings (e.g., `{{FieldName}}`), and any conditional logic (e.g., `{{#FieldName}}` / `{{^FieldName}}`).
 
 ## 5. Note Entries & Idempotent Import Workflow
-The default workflow is UTF-8 YAML authoring, CSV conversion, then Anki Desktop import. Follow `tools/yaml_to_csv/README.md`. The optional guarded YAML-to-Collection command supports only tool-created sandboxes; its final integration and future default transition are tracked in ticket 14.
-- **YAML Source of Truth:** Human edits belong in `entries/*.yaml`. Regenerate the relevant `entries/*.csv` after each entry edit; generated imports must not be hand-edited or assumed current.
+The default workflow is **UTF-8 YAML authoring → unified headless YAML-to-Collection CLI (`tools/headless_import/cli.py`)** with Anki Desktop completely closed. Follow `tools/headless_import/README.md`. The CSV conversion and Desktop import path (`tools/yaml_to_csv/README.md`) remains supported as an optional fallback.
+- **YAML Source of Truth:** Human edits belong in `entries/*.yaml`. Existing generated CSV files and root `entries/` symlinks are preserved for the optional CSV fallback; do not hand-edit them or assume they are current without regenerating them.
 - **Shared Media Directory:** Repository-managed audio and image assets belong in the project-root `media/` directory. This directory is a shared flat namespace intended to mirror Anki's media folder.
 - **Anki Media References:** When a Field references media, store only the basename that Anki expects, such as `[sound:spanish_survival_phrase__001_0001__audio.mp3]` or `<img src="japanese_mined_vocab__003_0007__image_01.jpg">`. Do not include the `media/` path inside Field values.
 - **Media Naming Convention:** Name every media file using the pattern `{notetype-slug}__{note-id}__{role}[__{index}].{ext}`.
@@ -61,38 +61,30 @@ The default workflow is UTF-8 YAML authoring, CSV conversion, then Anki Desktop 
   - Use only lowercase ASCII letters, digits, underscores, hyphens, and periods in media filenames. Do not use spaces or additional punctuation.
   - Examples: `spanish_survival_phrase__001_0001__audio.mp3`, `spanish_survival_phrase__001_0001__image_01.jpg`, `japanese_mined_vocab__003_0007__audio.mp3`.
 - **Media Stability Rule:** Media filenames are part of the repository's stable references. Do not rename or replace a media file in a way that changes its meaning without also updating every Field that references it.
-- **Per-Directory Config:** Every `entries/` directory must contain an `entries-config.yaml` that defines the ordered ordinary Fields, required values, Note Type name, and legacy CSV column layout for its entry YAML files. `Tags` is native Note metadata, not an ordinary Field; its config entry preserves the legacy CSV column.
-- **Canonical Workflow:** Edit YAML, validate and regenerate the relevant CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file path/to/file.yaml`, then import in Anki Desktop. Verify the Note Type's Fields, Card Types, Templates, shared styling, media availability, and import mappings/settings using `tools/yaml_to_csv/README.md`.
-- **Optional Guarded Workflow:** For explicitly requested sandbox work, follow `tools/headless_import/README.md` for preview, rehearsal, approval, and application with Desktop closed. Select the tool-created sandbox separately from YAML `deck`, which requests an approved existing normal Deck for new managed Cards only; existing Cards stay in place.
-- **Headless Repository-Wins Policy:** In the guarded workflow, managed Fields and native tags replace Collection values, including personal tags. Retained Templates and shared Note Type styling affect every Note sharing that Note Type and require ownership approval when changed. Ordinary Field values are trimmed, CRLF/LF normalized to `<br>`, and Unicode normalized according to the Collection setting; native tags use NFC. Desktop CSV import follows its own settings; do not assume identical tag-replacement behavior.
+- **Per-Directory Config:** Every `entries/` directory must contain an `entries-config.yaml` that defines the ordered ordinary Fields, required values, optional Field formats (such as `format: html_list`), Note Type name, and legacy CSV column layout for its entry YAML files. `Tags` is native Note metadata, not an ordinary Field; its config entry preserves the optional CSV fallback's `#tags column` mapping.
+- **Canonical Workflow (Headless YAML CLI):** With Anki Desktop completely closed, run `tools/headless_import/.venv/bin/python tools/headless_import/cli.py <subcommand>`:
+  - `note-types --note-type <Name>`: Preview (default dry-run) or apply (`--approve`) Note Type creation, retained Front/Back Template updates, and shared `style.css`. Discloses affected managed and unrelated Notes; rejects structural Field/Card Type additions, removals, renames, or reorderings.
+  - `notes [--file ...] [--note-type ...] [--deck ...]`: Preview (default dry-run) or apply (`--approve`) YAML Note entries. Validates custom-ID uniqueness across all YAML files of every affected Note Type, automatically creates missing normal Decks (including parent hierarchies) from YAML `deck` for newly generated managed Cards, and leaves existing Cards' Deck placement and scheduling untouched. Never silently creates or edits Note Types, Templates, or shared `style.css`.
+  - **Target Selection:** `--sandbox <sandbox-NAME>` targets a tool-created sandbox (`sandbox create`) for tests and experiments; `--profile <Name>` targets a specific Desktop Profile; omitting both resolves Anki Desktop's auto-opened Profile. Never access or mutate a user's personal Collection during automated tests or development.
+  - **Output:** Human-readable sectioned tables by default (`--full` for untruncated Field diffs); pass `--json` for pure machine-readable JSON on stdout.
+- **Headless Repository-Wins Policy:** In the headless workflow, managed Fields and native `Tags` replace Collection values, including personal tags; absent, null, or empty `Tags` clears the complete native tag set. Ordinary Field values are trimmed, CRLF/LF normalized to `<br>` (or rendered to `<ul><li>...</li></ul>` when `format: html_list` is configured), and Unicode normalized according to the Collection setting; native tags use NFC. Referenced media must already exist in `collection.media` (the CLI validates presence but never uploads, renames, or deletes media).
+- **Deletion Workflow (Collection-First Tagged Deletion):**
+  - Removing a YAML entry alone does not delete a Note in the Collection.
+  - To delete a Note, add `REPO_DELETE` (or a custom `--tag`) to the entry's `Tags` metadata in YAML, sync the tag via `notes --approve` (or tag the Note in Anki), then run `delete` (dry-run first, then `--approve`) scoped by `--deck`, `--file`, or `--note-type`.
+  - `delete` removes matched Notes from the Collection first, independently reopens to verify persistence, and only then removes those verified entries from YAML (preserving comments/formatting and allowing `entries: []`). `notes` refuses to recreate absent entries carrying `REPO_DELETE`.
+- **Optional CSV Fallback Workflow:** When using Anki Desktop CSV import instead of the headless CLI, follow `tools/yaml_to_csv/README.md`: regenerate the relevant CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file path/to/file.yaml`, verify Note Type Fields/Templates/styling and `collection.media` manually, and import via **File -> Import** with **"Update existing notes where first field matches"** and Note Type match scope. Generated CSVs include Anki file headers (`#notetype`, `#deck`, `#separator:Comma`, `#html:true`, and `#tags column:<N>` matching `entries-config.yaml`). Desktop CSV import follows its own tag-handling settings (do not assume identical full-tag-replacement semantics) and requires manual `tag:REPO_DELETE` deletion in Anki Desktop before removing YAML entries and regenerating the CSV.
 - **Python Environment Workflow:** Before running a tool, use its own existing virtual environment if available; for a Note Type-specific tool, prefer the virtual environment in its Note Type folder (e.g., `note-types/{NoteTypeName}/.venv/` or `note-types/{NoteTypeName}/tools/.venv/`). Otherwise use an existing virtual environment in the project root or `tools/`. If none exists, ask the user to prepare an environment instead of installing packages system-wide. Tool-specific setup is documented in its README.
-- **File Headers:** Every generated CSV must include Anki file headers mapping to the Note Type's ID strategy:
-  ```text
-  #notetype:YourNoteTypeName
-  #deck:YourDeckName
-  #separator:Comma
-  #html:true
-  #tags column:5
-  ```
-- **Field Order:** The field order in `entries-config.yaml` determines the generated CSV column order. The first field is always the stable ID field used for idempotent imports and must never be empty.
-- **Tags metadata:** If `entries-config.yaml` includes a `Tags` column, its 1-based position determines the generated `#tags column:<N>` header. Review native tag mapping and Desktop import behavior. The guarded command replaces the complete native tag set; absent, null, or empty values mean no tags on that path.
-- **Repeatable Imports:** Import CSV via Anki's **File -> Import**, updating existing Notes where the first Field matches with Note Type match scope. Respect the ID Strategy in `note-type.md`. The optional guarded command matches the Note Type and stable first Field.
+- **Field Order:** The ordinary Field order in `entries-config.yaml` matches `note-type.md` (and determines optional CSV column order). The first Field is always the stable ID Field used for idempotent matching and must never be empty.
 - **YAML ID Quoting:** The first Field in each entry must be a quoted YAML string such as `VocabID: "001_0001"`. Unquoted IDs like `001_0001` may be parsed as numbers and are invalid.
-- **Deletion Workflow (Tagging Workaround):** 
-  - Removing an entry does not delete a Note in the Collection.
-  - To delete a Note, do not remove the YAML entry immediately.
-  - Instead, add a deletion tag such as `REPO_DELETE` to the entry's `Tags` metadata in YAML.
-  - Regenerate and import the CSV, then search for `tag:REPO_DELETE` and manually delete the matching Notes in Anki. For explicitly requested sandbox work, the guarded workflow can apply the tag instead.
-  - Only after that cleanup is complete may the YAML entry be removed. Regenerate its CSV again before the next Desktop import.
 
 ## 6. Active Validation & Linting
 To minimize errors, you must actively validate the consistency of the repository whenever creating or modifying files:
 1. **Card Type Field Validation:** Ensure every Field referenced in a Card Type's `front.html` or `back.html` (e.g., `{{Concept}}`) is explicitly declared in the parent `note-type.md`.
-2. **Entry Config Validation:** Ensure every ordinary Field used in an entry YAML file is declared in the sibling `entries-config.yaml`, and its ordinary Field order matches the parent `note-type.md` schema. Native `Tags` metadata need not appear in the config except to map its legacy CSV column.
-3. **CSV Alignment:** When generating a CSV, verify its columns and order match the legacy column list in `entries-config.yaml`.
-4. **ID Strategy Compliance:** If the `note-type.md` mandates a first-field custom ID, ensure the first configured Field is never empty and contains stable identifiers in every YAML entry. The ID value must remain a quoted string in YAML. If it mandates a GUID, ensure the generated CSV includes the required `#guid column` header.
-5. **Entry File Validation:** Ensure each entry YAML file declares the correct `notetype`, includes a `deck`, includes at least one entry under `entries`, and satisfies all `required: true` Field constraints from `entries-config.yaml`.
-6. **Workflow Compliance:** After entry YAML edits, validate and regenerate the relevant CSV for the default Desktop-import workflow. For explicitly requested headless sandbox application, use the guarded preview and approval workflow instead. Do not manually edit generated CSV files unless the user explicitly asks for repository repair work on the generated artifact itself.
+2. **Entry Config Validation:** Ensure every ordinary Field used in an entry YAML file is declared in the sibling `entries-config.yaml`, and its ordinary Field order matches the parent `note-type.md` schema. Native `Tags` metadata need not appear in the config except to map its optional CSV fallback column.
+3. **CSV Fallback Alignment:** When regenerating a CSV for the optional CSV fallback, verify its columns and order match `entries-config.yaml`.
+4. **ID Strategy Compliance:** If the `note-type.md` mandates a first-field custom ID, ensure the first configured Field is never empty and contains stable, unique identifiers across all YAML files of that Note Type. The ID value must remain a quoted string in YAML. If a Note Type mandates a GUID, ensure any optional CSV includes `#guid column`.
+5. **Entry File Validation:** Ensure each entry YAML file declares the correct `notetype`, includes a `deck`, includes an `entries` list (which may be empty `[]` after automated `delete` cleanup), and satisfies all `required: true` Field constraints from `entries-config.yaml`.
+6. **Workflow Compliance:** After entry YAML or Template/styling edits, validate and preview with the default headless CLI (`tools/headless_import/cli.py`, dry-run first; use `--sandbox` for tests and never touch a user's personal Collection unprompted). Only regenerate CSV files when using the optional CSV fallback workflow; do not manually edit generated CSV files unless the user explicitly asks for repository repair work on the generated artifact itself.
 7. **Error Reporting:** If the user requests a change that breaks this consistency, such as adding data for a Field that is not declared in `entries-config.yaml` or `note-type.md`, you must block the action, explain the discrepancy, and ask how to proceed.
 
 ## Agent skills

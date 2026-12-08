@@ -2,10 +2,13 @@
 
 Shared tools that operate across Note Types:
 
-- [YAML to CSV](yaml_to_csv/README.md) — default workflow: validate Note entry
-  YAML, generate CSV files and root-level import symlinks, then import in Anki Desktop.
-- [YAML-to-Collection workflow](headless_import/README.md) — optional sandbox-only
-  path to validate, rehearse, and apply YAML directly; integration is not yet the default.
+- [Unified Headless YAML-to-Collection CLI](headless_import/README.md) — **default
+  workflow**: preview (dry-run) and apply (`--approve`) Note Types, Templates,
+  shared styling, YAML Note entries, automatic normal Deck creation, and
+  Collection-first tagged Note deletion directly with Anki Desktop closed.
+- [YAML to CSV](yaml_to_csv/README.md) — **optional fallback**: validate Note
+  entry YAML, generate CSV files and root-level import symlinks, then import
+  manually in Anki Desktop.
 - [Shared styling checks](shared_styling/README.md) — verify Template
   Fields and render Card Types with their Note Type stylesheet.
 

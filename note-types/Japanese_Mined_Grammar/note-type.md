@@ -8,11 +8,13 @@ This Note Type is designed for sentence-mined Japanese grammar. Each Note captur
 
 ## Target Deck
 
-Entry YAML's `deck` supplies the generated CSV's `#deck` header for new Cards;
-updating existing Notes does not move their Cards. For optional guarded sandbox
-updates, the Deck must already exist and the Collection is selected separately. Current entries
-target `Japanese::Tadoku::<title>` Decks; `Japanese::Grammar` is intended context,
-not an override of entry declarations.
+Entry YAML's `deck` is authoritative for newly generated managed Cards in the
+default [headless YAML workflow](../../tools/headless_import/README.md) (missing
+normal Decks, including parent hierarchies, are created automatically on
+`notes --approve`; updating existing Notes does not move their Cards). In the
+optional CSV fallback, YAML `deck` supplies the generated CSV's `#deck` header.
+Current entries target `Japanese::Tadoku::<title>` Decks; `Japanese::Grammar` is
+intended context, not an override of entry declarations.
 
 ---
 
@@ -22,7 +24,7 @@ not an override of entry declarations.
 
 - Each entry YAML file must be prefixed with a 3-digit index (e.g. `001_明日は遠足.yaml`).
 - Each Note must have a stable ID following the format `{FileIndex}_{Sequence}` (e.g. `001_0001`, `001_0152`).
-- Import generated CSV with "Update existing notes where first field matches" and Note Type match scope to match on `GrammarID`. The optional guarded sandbox workflow matches by Note Type plus normalized `GrammarID`.
+- The default headless CLI matches existing Notes by Note Type plus normalized `GrammarID`. For the optional CSV fallback, import with "Update existing notes where first field matches" and Note Type match scope to match on `GrammarID`.
 - Never leave `GrammarID` empty. Never reuse or reassign an ID once created.
 
 ---
@@ -41,9 +43,10 @@ not an override of entry declarations.
 
 ### Native tags metadata
 
-Entry YAML `Tags` is native Note metadata, not an eighth ordinary Field. API
-import replaces the complete tag set; absent, null, or empty values clear it.
-`REPO_DELETE` remains a manual-deletion marker. Templates can use `{{Tags}}`.
+Entry YAML `Tags` is native Note metadata, not an eighth ordinary Field. The
+headless CLI replaces the complete native tag set; absent, null, or empty values
+clear it. `REPO_DELETE` marks Notes for Collection-first deletion via `delete`
+(or manual deletion in the optional CSV fallback). Templates can use `{{Tags}}`.
 The unchanged legacy config retains `Tags` as CSV column 8, mapped by
 `#tags column:8`; only its first seven columns are ordinary Anki Fields.
 
@@ -70,5 +73,5 @@ rules are scoped to its Template's `production` class, independent of order.
 - `Notes` is optional. Leave it empty if there is nothing worth calling out.
 - `Tags` is optional. Use it for Anki tags and repository workflow markers.
 - `GrammarID` values must be quoted strings in YAML, for example `GrammarID: "001_0001"`.
-- After each entry YAML edit, validate and regenerate its CSV, then import in Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md). The [guarded sandbox workflow](../../tools/headless_import/README.md) is optional.
-- For deletion, add `REPO_DELETE` in YAML `Tags`, regenerate and import CSV, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup and regenerate CSV again.
+- After each entry YAML edit, preview and apply directly with Anki Desktop closed using the default [headless YAML workflow](../../tools/headless_import/README.md) (`note-types` for schema/Template/CSS changes, `notes` for entries). The [CSV conversion workflow](../../tools/yaml_to_csv/README.md) remains available as an optional fallback.
+- For deletion, add `REPO_DELETE` in YAML `Tags`, sync the tag via `notes --approve` (or tag in Anki), then run `delete` (dry-run, then `--approve`) for Collection-first deletion and YAML cleanup. (If using the optional CSV fallback, regenerate and import CSV, delete `tag:REPO_DELETE` manually in Anki, then remove the YAML entry and regenerate CSV.)

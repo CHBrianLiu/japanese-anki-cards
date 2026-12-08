@@ -16,11 +16,12 @@ Instead, it supports proficiency-list entries (such as JLPT word lists) where tr
 - `Japanese::JLPT::N4`
 - Other proficiency-list or textbook-list decks as needed.
 
-YAML `deck` supplies the generated CSV's `#deck` header for new Cards; updating
-existing Notes does not move their Cards. For optional guarded sandbox updates,
-the Deck must already exist and the Collection is selected separately.
-The requested Deck may differ from the source list or
-schema-level intended scope.
+Entry YAML's `deck` is authoritative for newly generated managed Cards in the
+default [headless YAML workflow](../../tools/headless_import/README.md) (missing
+normal Decks, including parent hierarchies, are created automatically on
+`notes --approve`; updating existing Notes does not move their Cards). In the
+optional CSV fallback, YAML `deck` supplies the generated CSV's `#deck` header.
+The requested Deck may differ from the source list or schema-level intended scope.
 
 ---
 
@@ -30,7 +31,7 @@ schema-level intended scope.
 
 - Each entry YAML file must be prefixed with a 3-digit index (e.g. `005_JLPT_N5.yaml`).
 - Each Note must have a stable ID following the format `{FileIndex}_{Sequence}` (e.g. `005_0001`, `005_0152`).
-- Import generated CSV with **Update existing notes where first field matches** and Note Type match scope to match on `WordID`. The optional guarded sandbox workflow matches by Note Type plus normalized `WordID`.
+- The default headless CLI matches existing Notes by Note Type plus normalized `WordID`. For the optional CSV fallback, import with **Update existing notes where first field matches** and Note Type match scope.
 - Never leave `WordID` empty. Never reuse or reassign an ID once created.
 
 ---
@@ -50,9 +51,10 @@ schema-level intended scope.
 
 ### Native tags metadata
 
-Entry YAML `Tags` is native Note metadata, not a ninth ordinary Field. API import
-replaces the complete tag set; absent, null, or empty values clear it.
-`REPO_DELETE` remains a manual-deletion marker. Templates can use `{{Tags}}`.
+Entry YAML `Tags` is native Note metadata, not a ninth ordinary Field. The
+headless CLI replaces the complete native tag set; absent, null, or empty values
+clear it. `REPO_DELETE` marks Notes for Collection-first deletion via `delete`
+(or manual deletion in the optional CSV fallback). Templates can use `{{Tags}}`.
 The unchanged legacy config retains `Tags` as CSV column 9, mapped by
 `#tags column:9`; only its first eight columns are ordinary Anki Fields.
 
@@ -90,5 +92,5 @@ When importing from a proficiency-list source, apply light normalization to prod
 - `Meaning` may be left empty when translations are unavailable.
 - `Tags` is optional. Use it for Anki tags and repository workflow markers.
 - `WordID` values must be quoted strings in YAML, for example `WordID: "005_0001"`.
-- After each entry YAML edit, validate and regenerate its CSV, then import in Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md). The [guarded sandbox workflow](../../tools/headless_import/README.md) is optional.
-- For deletion, add `REPO_DELETE` in YAML `Tags`, regenerate and import CSV, manually delete matching Notes in Anki, then remove their YAML entries only after cleanup and regenerate CSV again.
+- After each entry YAML edit, preview and apply directly with Anki Desktop closed using the default [headless YAML workflow](../../tools/headless_import/README.md) (`note-types` for schema/Template/CSS changes, `notes` for entries). The [CSV conversion workflow](../../tools/yaml_to_csv/README.md) remains available as an optional fallback.
+- For deletion, add `REPO_DELETE` in YAML `Tags`, sync the tag via `notes --approve` (or tag in Anki), then run `delete` (dry-run, then `--approve`) to remove the Note from the Collection, verify persistence, and clean up the YAML entry automatically. (If using the optional CSV fallback, regenerate and import CSV, delete `tag:REPO_DELETE` manually in Anki, then remove the YAML entry and regenerate CSV.)

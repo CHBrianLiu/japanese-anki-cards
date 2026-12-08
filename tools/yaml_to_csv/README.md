@@ -1,15 +1,10 @@
-# YAML to CSV
+# YAML to CSV (Optional Fallback)
 
 Converts Anki entry YAML files into Anki-importable CSV files.
 
-The default workflow is **edit YAML → convert to CSV → import in Anki Desktop**.
-YAML is the human-editable source of truth. Regenerate the relevant CSV after
-every entry YAML edit; existing CSV files and import symlinks may be stale.
-CSV files are generated artifacts; do not hand-edit them.
+This tool is an **optional fallback workflow** for manual Anki Desktop **File → Import**. The repository's default workflow is the [unified headless YAML-to-Collection CLI](../headless_import/README.md), which applies Note Types, Templates, styling, YAML Note entries, automatic normal Deck creation, and Collection-first `REPO_DELETE` cleanup directly without generating CSV files.
 
-The [guarded YAML-to-Collection workflow](../headless_import/README.md) is an
-optional sandbox-only path pending final integration and a future default-workflow
-transition tracked in [ticket 14](../../.scratch/anki-headless-import/issues/14-finalize-headless-integration-and-default-workflow.md).
+YAML remains the human-editable source of truth. Existing CSV files and root `entries/` symlinks are preserved for fallback use, may be stale until regenerated, and must never be hand-edited. Note that Anki Desktop CSV import has different semantics from the headless CLI: it does not install Note Types/Templates/styling, does not automatically delete `REPO_DELETE` Notes, and follows Desktop's own tag-import settings rather than headless full-tag-set replacement.
 
 ---
 

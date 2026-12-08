@@ -9,9 +9,11 @@ valid translations are welcome; there is no automatic grading or exact-match che
 ## Target Deck
 
 `Japanese::Sentence Production` is intended context. Each entry YAML file's
-`deck` supplies the generated CSV's `#deck` header for new Cards; updating existing
-Notes does not move their Cards. For optional guarded sandbox updates, the Deck
-must already exist and the Collection is selected separately.
+`deck` is authoritative for newly generated managed Cards in the default
+[headless YAML workflow](../../tools/headless_import/README.md) (missing normal
+Decks, including parent hierarchies, are created automatically on
+`notes --approve`; updating existing Notes does not move their Cards). In the
+optional CSV fallback, YAML `deck` supplies the generated CSV's `#deck` header.
 
 Source-specific subdecks:
 
@@ -27,9 +29,9 @@ User-defined stable identifier in the first Field, `SentenceID`.
 - Prefix entry filenames with a three-digit file index, such as `001_practice.yaml`.
 - Use `{FileIndex}_{Sequence}` IDs, such as `001_0001`. Never reuse or reassign IDs.
 - IDs must be nonempty, quoted YAML strings: `SentenceID: "001_0001"`.
-- Import generated CSV with **Update existing notes where first field matches**
-  and Note Type match scope to match on `SentenceID`. The optional guarded
-  sandbox workflow matches by Note Type plus normalized `SentenceID`.
+- The default headless CLI matches existing Notes by Note Type plus normalized
+  `SentenceID`. For the optional CSV fallback, import with **Update existing
+  notes where first field matches** and Note Type match scope.
 
 ## Fields
 
@@ -55,18 +57,25 @@ new managed Card placement; targets above describe intended scope.
 
 ## Setup and Data Entry
 
-1. Create or verify this Note Type in Anki with the Fields above, the `Production`
-   Card Type's Front/Back Templates, and shared `style.css` for Styling.
+1. Create or update this Note Type, its `Production` Card Type Templates, and
+   shared `style.css` using the default
+   [headless YAML workflow](../../tools/headless_import/README.md)
+   (`note-types --note-type Japanese_Sentence_Production`, dry-run then
+   `--approve` with Anki Desktop closed).
 2. Author Notes in `entries/*.yaml`, using the Field order in `entries-config.yaml`.
-3. After each entry YAML edit, validate and regenerate its CSV, then import in
-   Anki Desktop using the [default CSV workflow](../../tools/yaml_to_csv/README.md).
-   CSV import does not install Templates or styling.
+3. Preview and apply entry YAML edits with Anki Desktop closed using the default
+   [headless YAML workflow](../../tools/headless_import/README.md) (`notes`,
+   dry-run then `--approve`).
 
-The [guarded sandbox workflow](../../tools/headless_import/README.md) is optional.
+The [CSV conversion workflow](../../tools/yaml_to_csv/README.md) remains
+available as an optional fallback (note that CSV import does not install
+Templates or styling and follows Desktop's own tag-import settings).
 
-To delete a Note, add `REPO_DELETE` in YAML `Tags`, regenerate and import CSV,
-search for `tag:REPO_DELETE`, and manually delete matching Notes in Anki.
-Remove YAML entries only after cleanup, then regenerate CSV again.
+To delete a Note, add `REPO_DELETE` in YAML `Tags`, sync the tag via
+`notes --approve` (or tag in Anki), then run `delete` (dry-run, then `--approve`)
+for Collection-first deletion and YAML cleanup. (If using the optional CSV
+fallback, regenerate and import CSV, search for `tag:REPO_DELETE`, delete
+matching Notes manually in Anki, then remove YAML entries and regenerate CSV.)
 
 Typed responses are temporary review state, not Note Fields. See the Card Type's
 `design.md` for storage behavior and cross-client testing requirements.
