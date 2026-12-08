@@ -1,6 +1,12 @@
 <div class="card-front" data-grammar-id="{{GrammarID}}">
   <div class="sentence" id="jlpt-back-sentence">{{furigana:Example1}}</div>
   <div class="hero-translation" id="jlpt-back-translation">{{Example1_Translation}}</div>
+  <div class="hero-audio">
+    <button type="button" class="tts-hero-btn tappable" id="jlpt-hero-tts" aria-label="Play example audio" hidden>
+      <svg class="tts-hero-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+      <span>Listen</span>
+    </button>
+  </div>
 </div>
 
 <hr class="divider">
@@ -33,31 +39,46 @@
     <div class="examples-list" id="jlpt-examples-list">
       {{#Example1}}
       <div class="example-item" data-slot="1">
-        <div class="example-ja">{{furigana:Example1}}</div>
+        <div class="example-ja-row">
+          <div class="example-ja">{{furigana:Example1}}</div>
+          <span class="example-tts">{{tts ja_JP voices=Apple_Otoya_(Enhanced),Apple_Otoya:kanji:Example1}}</span>
+        </div>
         <div class="example-en">{{Example1_Translation}}</div>
       </div>
       {{/Example1}}
       {{#Example2}}
       <div class="example-item" data-slot="2">
-        <div class="example-ja">{{furigana:Example2}}</div>
+        <div class="example-ja-row">
+          <div class="example-ja">{{furigana:Example2}}</div>
+          <span class="example-tts">{{tts ja_JP voices=Apple_Otoya_(Enhanced),Apple_Otoya:kanji:Example2}}</span>
+        </div>
         <div class="example-en">{{Example2_Translation}}</div>
       </div>
       {{/Example2}}
       {{#Example3}}
       <div class="example-item" data-slot="3">
-        <div class="example-ja">{{furigana:Example3}}</div>
+        <div class="example-ja-row">
+          <div class="example-ja">{{furigana:Example3}}</div>
+          <span class="example-tts">{{tts ja_JP voices=Apple_Otoya_(Enhanced),Apple_Otoya:kanji:Example3}}</span>
+        </div>
         <div class="example-en">{{Example3_Translation}}</div>
       </div>
       {{/Example3}}
       {{#Example4}}
       <div class="example-item" data-slot="4">
-        <div class="example-ja">{{furigana:Example4}}</div>
+        <div class="example-ja-row">
+          <div class="example-ja">{{furigana:Example4}}</div>
+          <span class="example-tts">{{tts ja_JP voices=Apple_Otoya_(Enhanced),Apple_Otoya:kanji:Example4}}</span>
+        </div>
         <div class="example-en">{{Example4_Translation}}</div>
       </div>
       {{/Example4}}
       {{#Example5}}
       <div class="example-item" data-slot="5">
-        <div class="example-ja">{{furigana:Example5}}</div>
+        <div class="example-ja-row">
+          <div class="example-ja">{{furigana:Example5}}</div>
+          <span class="example-tts">{{tts ja_JP voices=Apple_Otoya_(Enhanced),Apple_Otoya:kanji:Example5}}</span>
+        </div>
         <div class="example-en">{{Example5_Translation}}</div>
       </div>
       {{/Example5}}
@@ -133,5 +154,14 @@
   if (ja) sentenceEl.innerHTML = ja.innerHTML;
   if (en) transEl.innerHTML = en.innerHTML;
   active.classList.add("is-active");
+
+  var heroBtn = document.getElementById("jlpt-hero-tts");
+  var activeReplay = active.querySelector(".example-tts .replay-button, .example-tts .replaybutton, .example-tts .soundLink");
+  if (heroBtn && activeReplay) {
+    heroBtn.hidden = false;
+    heroBtn.onclick = function () {
+      activeReplay.click();
+    };
+  }
 })();
 </script>

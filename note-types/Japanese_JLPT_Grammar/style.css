@@ -46,6 +46,45 @@
   margin-top: 0.35rem;
 }
 
+.hero-audio {
+  margin-top: 0.55rem;
+  display: flex;
+  justify-content: center;
+}
+
+.tts-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.28rem 0.78rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #1a6ebd;
+  background-color: #e8f1fb;
+  border: 1px solid #c6def7;
+  border-radius: 999px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tts-hero-btn:hover,
+.tts-hero-btn:active {
+  background-color: #d8e8f9;
+}
+
+.tts-hero-btn[hidden] {
+  display: none;
+}
+
+.tts-hero-icon {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
 /* Production-scoped rules (independent of Card Type order) */
 .production .sentence {
   margin-bottom: 0.5rem;
@@ -180,10 +219,40 @@
   background: #f4f8fd;
 }
 
+.example-ja-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.55rem;
+}
+
 .example-ja {
+  flex: 1 1 auto;
+  min-width: 0;
   font-size: 1.08rem;
   line-height: 1.9;
   color: #1a1a1a;
+}
+
+.example-tts {
+  flex-shrink: 0;
+  margin-top: 0.32rem;
+}
+
+.example-tts .replay-button,
+.example-tts .replaybutton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.2rem;
+  text-decoration: none;
+}
+
+.example-tts .replay-button svg,
+.example-tts .replaybutton svg {
+  width: 1.45rem;
+  height: 1.45rem;
+  display: block;
 }
 
 .example-ja b {
@@ -311,6 +380,17 @@
   background-color: #1f334a;
   color: #7cc0ff;
   border-color: #2f4f73;
+}
+
+.nightMode .tts-hero-btn {
+  background-color: #1f334a;
+  color: #7cc0ff;
+  border-color: #2f4f73;
+}
+
+.nightMode .tts-hero-btn:hover,
+.nightMode .tts-hero-btn:active {
+  background-color: #284260;
 }
 
 .nightMode .info-row,
