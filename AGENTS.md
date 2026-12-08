@@ -19,6 +19,7 @@ The repository follows a nested structure where Card Types and Note Entries belo
 
 ```text
 /media/                    ← Shared flat media namespace aligned with Anki's media folder
+/tools/                    ← Shared tools that operate across Note Types
 /note-types/
   {NoteTypeName}/
     note-type.md             ← Schema and ID strategy definition
@@ -32,6 +33,7 @@ The repository follows a nested structure where Card Types and Note Entries belo
         front.html           ← Front template
         back.html            ← Back template
         design.md            ← Card Type design rationale
+    /tools/                  ← Optional tools specific to this Note Type
 ```
 
 ## 3. Note Type Architecture
@@ -63,7 +65,7 @@ The default workflow is UTF-8 YAML authoring, CSV conversion, then Anki Desktop 
 - **Canonical Workflow:** Edit YAML, validate and regenerate the relevant CSV with `tools/yaml_to_csv/.venv/bin/python tools/yaml_to_csv/yaml_to_csv.py --file path/to/file.yaml`, then import in Anki Desktop. Verify the Note Type's Fields, Card Types, Templates, shared styling, media availability, and import mappings/settings using `tools/yaml_to_csv/README.md`.
 - **Optional Guarded Workflow:** For explicitly requested sandbox work, follow `tools/headless_import/README.md` for preview, rehearsal, approval, and application with Desktop closed. Select the tool-created sandbox separately from YAML `deck`, which requests an approved existing normal Deck for new managed Cards only; existing Cards stay in place.
 - **Headless Repository-Wins Policy:** In the guarded workflow, managed Fields and native tags replace Collection values, including personal tags. Retained Templates and shared Note Type styling affect every Note sharing that Note Type and require ownership approval when changed. Ordinary Field values are trimmed, CRLF/LF normalized to `<br>`, and Unicode normalized according to the Collection setting; native tags use NFC. Desktop CSV import follows its own settings; do not assume identical tag-replacement behavior.
-- **Python Environment Workflow:** Before running a tool, use its own existing virtual environment if available; otherwise look for one in the project root or `tools/` and use it. If none exists, ask the user to prepare an environment instead of installing packages system-wide. Tool-specific setup is documented in its README.
+- **Python Environment Workflow:** Before running a tool, use its own existing virtual environment if available; for a Note Type-specific tool, prefer the virtual environment in its Note Type folder (e.g., `note-types/{NoteTypeName}/.venv/` or `note-types/{NoteTypeName}/tools/.venv/`). Otherwise use an existing virtual environment in the project root or `tools/`. If none exists, ask the user to prepare an environment instead of installing packages system-wide. Tool-specific setup is documented in its README.
 - **File Headers:** Every generated CSV must include Anki file headers mapping to the Note Type's ID strategy:
   ```text
   #notetype:YourNoteTypeName

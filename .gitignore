@@ -9,4 +9,7 @@
 Session.vim
 tools/.venv/
 tools/*/.venv/
+note-types/*/.venv/
+note-types/*/tools/.venv/
+note-types/*/tools/*/.venv/
 *.pyc
